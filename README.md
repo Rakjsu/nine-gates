@@ -1,9 +1,10 @@
 <p align="center"><img src="docs/banner-pack.png" width="880" alt="Nine Gates: every dimension is an era. Hardcore modpack for Minecraft 1.21.1"></p>
 
 <p align="center">
-<a href="https://www.curseforge.com/minecraft/modpacks/nine-gates"><img src="docs/btn-curseforge.png" width="200" alt="CurseForge"></a>
-<a href="https://github.com/Rakjsu/nine-gates/issues"><img src="docs/btn-bugs.png" width="200" alt="Report a bug"></a>
-<a href="https://discord.gg/yPHehdCnrg"><img src="docs/btn-discord.png" width="200" alt="Discord"></a>
+<a href="https://www.curseforge.com/minecraft/modpacks/nine-gates"><img src="docs/btn-curseforge.png" width="190" alt="CurseForge"></a>
+<a href="https://rakjsu.github.io/nine-gates-wiki/"><img src="docs/btn-wiki.png" width="190" alt="Wiki"></a>
+<a href="https://github.com/Rakjsu/nine-gates/issues"><img src="docs/btn-bugs.png" width="190" alt="Report a bug"></a>
+<a href="https://discord.gg/yPHehdCnrg"><img src="docs/btn-discord.png" width="190" alt="Discord"></a>
 </p>
 
 <p align="center"><b>A large, hardcore NeoForge 1.21.1 modpack with one clear road through it. Beat the boss, craft the seal, open the next gate.</b></p>
