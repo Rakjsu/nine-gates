@@ -1,0 +1,196 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "aetherfundo"
+	group: "0C3F209E53D9BA76"
+	icon: {
+		count: 1
+		id: "deep_aether:skyjade"
+	}
+	id: "698FA02FF79ACCA1"
+	order_index: 48
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2D27439505B4B7EB"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "deep_aether:roseroot_sapling"
+			}
+			tasks: [
+				{
+					id: "73F3629551B698B3"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "7EE088A47538AAC2"
+					type: "xp"
+					xp: 340
+				}
+				{
+					id: "557932510F6A1C0B"
+					type: "choice"
+					table_id: 8177843876078299619L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"163AA28FAC53B7ED"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "4A6F19395E68275E"
+			x: 2.0d
+			y: -0.75d
+			icon: {
+				count: 1
+				id: "deep_aether:skyjade"
+			}
+			tasks: [
+				{
+					id: "20724D1D36D554BA"
+					type: "item"
+					item: {
+						count: 1
+						id: "deep_aether:skyjade"
+					}
+					count: 6
+				}
+			]
+			rewards: [
+				{
+					id: "6D75C2F54729D537"
+					type: "xp"
+					xp: 340
+				}
+				{
+					id: "219DA6DD61E9EA8B"
+					type: "choice"
+					table_id: 8177843876078299619L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"2D27439505B4B7EB"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "44C07CE115DDA08B"
+			x: 2.0d
+			y: 0.75d
+			icon: {
+				count: 1
+				id: "deep_aether:combiner"
+			}
+			tasks: [
+				{
+					id: "215EB217EED480B7"
+					type: "item"
+					item: {
+						count: 1
+						id: "deep_aether:combiner"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "387DAD81A85962C1"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "1754178B2026570E"
+					type: "item"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					count: 6
+				}
+			]
+			dependencies: [
+				"2D27439505B4B7EB"
+			]
+		}
+		{
+			id: "1E7A2E69ABB63F4F"
+			x: 4.0d
+			y: -0.75d
+			icon: {
+				count: 1
+				id: "deep_aether:storm_sword"
+			}
+			tasks: [
+				{
+					id: "27D177187CC62E14"
+					type: "advancement"
+					advancement: "deep_aether:brass_dungeon"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "13A628EBB941B794"
+					type: "xp"
+					xp: 340
+				}
+				{
+					id: "64CE55C1ABF512B2"
+					type: "choice"
+					table_id: 8177843876078299619L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"4A6F19395E68275E"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "027E2A37C59F9714"
+			x: 6.0d
+			y: -0.75d
+			icon: {
+				count: 1
+				id: "deep_aether:stormforged_chestplate"
+			}
+			tasks: [
+				{
+					id: "41EBB0BBC346D9F8"
+					type: "item"
+					item: {
+						count: 1
+						id: "deep_aether:stormforged_chestplate"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3CB036E676BB467B"
+					type: "xp"
+					xp: 340
+				}
+				{
+					id: "3AD46D5FF7D10D94"
+					type: "choice"
+					table_id: 8177843876078299619L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"1E7A2E69ABB63F4F"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+	]
+}

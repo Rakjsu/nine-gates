@@ -1,0 +1,390 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mundo"
+	group: ""
+	icon: {
+		count: 1
+		id: "create:andesite_alloy"
+	}
+	id: "18250A75E70383F9"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "01F187C00B38AAEC"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "create:andesite_alloy"
+			}
+			tasks: [
+				{
+					id: "488BF2C999779E09"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:andesite_alloy"
+					}
+					count: 16
+				}
+			]
+			rewards: [
+				{
+					id: "7B5FB43D628FACFC"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "3512619C68533C96"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					count: 6
+				}
+			]
+		}
+		{
+			id: "0208EAE44B7B12B0"
+			x: 2.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "create:water_wheel"
+			}
+			tasks: [
+				{
+					id: "1F9F849BE15E6AA2"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:water_wheel"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "67A2D77324B26EBE"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "7DBA89D9B48C585F"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:arrow"
+					}
+					count: 16
+				}
+			]
+			dependencies: [
+				"01F187C00B38AAEC"
+			]
+		}
+		{
+			id: "5ED6099879471951"
+			x: 4.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "create:mechanical_press"
+			}
+			tasks: [
+				{
+					id: "6B1D2850A77C8DBB"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:mechanical_press"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "69AA67B7AF3E4213"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "671448C71C5A84C5"
+					type: "item"
+					item: {
+						count: 1
+						id: "waystones:return_scroll"
+					}
+				}
+			]
+			dependencies: [
+				"0208EAE44B7B12B0"
+			]
+		}
+		{
+			id: "06C2A35FE9E937FC"
+			x: 6.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "create:mechanical_mixer"
+			}
+			tasks: [
+				{
+					id: "47CCE5F5FD800434"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:mechanical_mixer"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6F05AFF9FA1271A5"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "3CEF4C355A6622C1"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:vegetable_soup"
+					}
+					count: 2
+				}
+			]
+			dependencies: [
+				"5ED6099879471951"
+			]
+		}
+		{
+			id: "62CD14996EA1CE1F"
+			x: 0.0d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "ars_nouveau:novice_spell_book"
+			}
+			tasks: [
+				{
+					id: "7040E0A308E21A42"
+					type: "item"
+					item: {
+						count: 1
+						id: "ars_nouveau:novice_spell_book"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "53E82D267186EB56"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "23DF75B5FD00CC66"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "75A84B929D0F3D10"
+			x: 2.0d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "ars_nouveau:imbuement_chamber"
+			}
+			tasks: [
+				{
+					id: "52B44189791409E0"
+					type: "item"
+					item: {
+						count: 1
+						id: "ars_nouveau:imbuement_chamber"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "77E6119B0C5F36C1"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "7A2160991C931A96"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					count: 16
+				}
+			]
+			dependencies: [
+				"62CD14996EA1CE1F"
+			]
+		}
+		{
+			id: "011789A7B1421220"
+			x: 4.0d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "ars_nouveau:source_gem"
+			}
+			tasks: [
+				{
+					id: "6E7AB964E957EF0D"
+					type: "item"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					count: 8
+				}
+			]
+			rewards: [
+				{
+					id: "5477EBE81D384A29"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "33F3ED5A9C1BA622"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					count: 6
+				}
+			]
+			dependencies: [
+				"75A84B929D0F3D10"
+			]
+		}
+		{
+			id: "7B9F25A0CE0BCABA"
+			x: 6.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "explorerscompass:explorerscompass"
+			}
+			tasks: [
+				{
+					id: "0C1D375FAEF1A14E"
+					type: "item"
+					item: {
+						count: 1
+						id: "explorerscompass:explorerscompass"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0D2401C821555EFA"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "7EAAA64B84C22E96"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:arrow"
+					}
+					count: 16
+				}
+			]
+			dependencies: [
+				"5ED6099879471951"
+				"62CD14996EA1CE1F"
+			]
+		}
+		{
+			id: "7ED2ED5E489EF7F9"
+			x: 8.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "mowziesmobs:wrought_helmet"
+			}
+			tasks: [
+				{
+					id: "4191965579EA4832"
+					type: "item"
+					item: {
+						count: 1
+						id: "mowziesmobs:wrought_helmet"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "67F22ABD73374A93"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "1F61217546A8D896"
+					type: "choice"
+					table_id: 3623651113321104102L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"7B9F25A0CE0BCABA"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "737B5706866AFACF"
+			x: 11.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "ninegates:twilight_seal"
+			}
+			tasks: [
+				{
+					id: "02AE01B63BAAAF29"
+					type: "item"
+					item: {
+						count: 1
+						id: "ninegates:twilight_seal"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "240036AF2AEA1628"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4ACD52AE8A0B73D5"
+					type: "choice"
+					table_id: 3623651113321104102L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"7ED2ED5E489EF7F9"
+				"011789A7B1421220"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+	]
+}

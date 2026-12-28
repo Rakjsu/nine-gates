@@ -1,0 +1,234 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "reliquias"
+	group: "0C3F209E53D9BA76"
+	icon: {
+		count: 1
+		id: "relics:chef_hat"
+	}
+	id: "6CC6A72BBF1CCD81"
+	order_index: 45
+	quest_links: [ ]
+	quests: [
+		{
+			id: "17E46884623C9DE8"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "relics:roller_skate"
+			}
+			tasks: [
+				{
+					id: "76848DFC2CF23496"
+					type: "item"
+					item: {
+						count: 1
+						id: "relics:roller_skate"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "40D27654420CCF8C"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3AA38021EA3A3481"
+					type: "choice"
+					table_id: 3623651113321104102L
+					exclude_from_claim_all: true
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "47C63A5C5CC07E74"
+			x: 2.0d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "relics:relic_experience_bottle"
+			}
+			tasks: [
+				{
+					id: "25B6C1D30F1228E2"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "54E5CF75CCABCED7"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "23625EB926073F9B"
+					type: "item"
+					item: {
+						count: 1
+						id: "waystones:return_scroll"
+					}
+				}
+			]
+			dependencies: [
+				"17E46884623C9DE8"
+			]
+		}
+		{
+			id: "6047F562A8ABB3ED"
+			x: 2.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "relics:chef_hat"
+			}
+			tasks: [
+				{
+					id: "67C1738F4F7BB6B8"
+					type: "item"
+					item: {
+						count: 1
+						id: "relics:chef_hat"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "33B2002B03269D47"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "1CBC0CAFEFE72CCB"
+					type: "item"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					count: 3
+				}
+			]
+			dependencies: [
+				"17E46884623C9DE8"
+			]
+		}
+		{
+			id: "43972B0B047F5BCE"
+			x: 2.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "relics:springy_boot"
+			}
+			tasks: [
+				{
+					id: "4854150D5D015E89"
+					type: "item"
+					item: {
+						count: 1
+						id: "relics:springy_boot"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "733181ED873C2889"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "12B9E430651CDE8A"
+					type: "item"
+					item: {
+						count: 1
+						id: "supplementaries:bomb"
+					}
+					count: 2
+				}
+			]
+			dependencies: [
+				"17E46884623C9DE8"
+			]
+		}
+		{
+			id: "544130DCF85DB29F"
+			x: 4.0d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "relics:piglin_mask"
+			}
+			tasks: [
+				{
+					id: "39B9EBF2E1399BE4"
+					type: "item"
+					item: {
+						count: 1
+						id: "relics:piglin_mask"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "41F210C75CFE2639"
+					type: "xp"
+					xp: 220
+				}
+				{
+					id: "255C36EB0A6456BF"
+					type: "choice"
+					table_id: 164152651572666034L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"47C63A5C5CC07E74"
+				"164069148918A3AE"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "268CB942D3A2866D"
+			x: 6.0d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "relics:chorus_staff"
+			}
+			tasks: [
+				{
+					id: "0C3173494929FB11"
+					type: "item"
+					item: {
+						count: 1
+						id: "relics:chorus_staff"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "046BC1964A0D9D20"
+					type: "xp"
+					xp: 460
+				}
+				{
+					id: "0075AEECECC71DE9"
+					type: "choice"
+					table_id: 4109344386741439436L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"544130DCF85DB29F"
+				"0635D2F3981013D8"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+	]
+}

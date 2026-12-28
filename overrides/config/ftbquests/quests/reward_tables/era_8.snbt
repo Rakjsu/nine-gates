@@ -1,0 +1,50 @@
+{
+	id: "2557E8602253503A"
+	loot_size: 1
+	order_index: 7
+	icon: {
+		count: 1
+		id: "minecraft:chest"
+	}
+	rewards: [
+		{
+			id: "639BEB9035CB5BD4"
+			item: {
+				count: 1
+				id: "minecraft:enchanted_golden_apple"
+			}
+		}
+		{
+			id: "0F75F02E8908E929"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			count: 16
+		}
+		{
+			id: "559703B375215F8D"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			count: 64
+		}
+		{
+			id: "773C7BEDB3A6C967"
+			item: {
+				count: 1
+				id: "minecraft:netherite_scrap"
+			}
+			count: 4
+		}
+		{
+			id: "6EC4459817AAE215"
+			item: {
+				count: 1
+				id: "avaritia:neutron_pile"
+			}
+			count: 6
+		}
+	]
+}

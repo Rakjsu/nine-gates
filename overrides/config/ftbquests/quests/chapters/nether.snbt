@@ -1,0 +1,514 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "nether"
+	group: ""
+	icon: {
+		count: 1
+		id: "ninegates:nether_core"
+	}
+	id: "3DB014500D7C4B78"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			id: "10C59FF1FB0F462A"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "minecraft:netherrack"
+			}
+			tasks: [
+				{
+					id: "5296F51134BAE6C1"
+					type: "dimension"
+					dimension: "minecraft:the_nether"
+				}
+			]
+			rewards: [
+				{
+					id: "257703C2BA654F9D"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "3E2414E906CEA908"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:spectral_arrow"
+					}
+					count: 12
+				}
+			]
+			dependencies: [
+				"164069148918A3AE"
+			]
+		}
+		{
+			id: "289B28D53443429B"
+			x: 2.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "minecraft:blaze_rod"
+			}
+			tasks: [
+				{
+					id: "300CAA03122C7CEE"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:blaze_rod"
+					}
+					count: 8
+				}
+			]
+			rewards: [
+				{
+					id: "047AB39D456A42D4"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "5299C4765E98AC36"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					count: 6
+				}
+			]
+			dependencies: [
+				"10C59FF1FB0F462A"
+			]
+		}
+		{
+			id: "63619F7CF0479A55"
+			x: 0.0d
+			y: 2.0d
+			icon: {
+				count: 1
+				id: "immersiveengineering:coke_oven"
+			}
+			tasks: [
+				{
+					id: "35C230C0218F70BF"
+					type: "item"
+					item: {
+						count: 1
+						id: "immersiveengineering:coal_coke"
+					}
+					count: 8
+				}
+			]
+			rewards: [
+				{
+					id: "7C4E3DC6A7210EF9"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "04CA7E23F2CB8927"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:blaze_powder"
+					}
+					count: 3
+				}
+			]
+			dependencies: [
+				"10C59FF1FB0F462A"
+			]
+		}
+		{
+			id: "32A559FFB193AE9C"
+			x: 2.0d
+			y: 2.0d
+			icon: {
+				count: 1
+				id: "immersiveengineering:ingot_steel"
+			}
+			tasks: [
+				{
+					id: "71246BD95B111E40"
+					type: "item"
+					item: {
+						count: 1
+						id: "immersiveengineering:ingot_steel"
+					}
+					count: 16
+				}
+			]
+			rewards: [
+				{
+					id: "20E1233995182C8E"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "180C2EE3CCB0B2C3"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:ender_pearl"
+					}
+					count: 2
+				}
+			]
+			dependencies: [
+				"63619F7CF0479A55"
+			]
+		}
+		{
+			id: "5A732CCD7E47485A"
+			x: 2.0d
+			y: -2.0d
+			icon: {
+				count: 1
+				id: "occultism:spirit_attuned_gem"
+			}
+			tasks: [
+				{
+					id: "659802E916B50B43"
+					type: "item"
+					item: {
+						count: 1
+						id: "occultism:spirit_attuned_gem"
+					}
+					count: 2
+				}
+			]
+			rewards: [
+				{
+					id: "380B0C83396C8F8C"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "15137B4A9DDDBD80"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:golden_carrot"
+					}
+					count: 6
+				}
+			]
+			dependencies: [
+				"10C59FF1FB0F462A"
+			]
+		}
+		{
+			id: "028611A9388184E9"
+			x: 4.5d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "ninegates:nether_core"
+			}
+			tasks: [
+				{
+					id: "77B70E646317220F"
+					type: "item"
+					item: {
+						count: 1
+						id: "ninegates:nether_core"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6D258A48870D752D"
+					type: "xp"
+					xp: 220
+				}
+				{
+					id: "3D1A45C08439C54B"
+					type: "choice"
+					table_id: 164152651572666034L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"289B28D53443429B"
+				"32A559FFB193AE9C"
+				"5A732CCD7E47485A"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "1E79F193A2C52C91"
+			x: 7.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "extendedcrafting:advanced_table"
+			}
+			tasks: [
+				{
+					id: "488F3FC72B1678F5"
+					type: "item"
+					item: {
+						count: 1
+						id: "extendedcrafting:advanced_table"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4C741CF416556BCF"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "6DB7633E5E4EFEEF"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:spectral_arrow"
+					}
+					count: 12
+				}
+			]
+			dependencies: [
+				"028611A9388184E9"
+			]
+		}
+		{
+			id: "60EC69AE463AFC49"
+			x: 6.5d
+			y: 2.0d
+			icon: {
+				count: 1
+				id: "immersiveengineering:craftingtable"
+			}
+			tasks: [
+				{
+					id: "1242E0FA8373DDAB"
+					type: "item"
+					item: {
+						count: 1
+						id: "immersiveengineering:craftingtable"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "325B68BA93A9D17E"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "7C9417F7587D8314"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					count: 6
+				}
+			]
+			dependencies: [
+				"028611A9388184E9"
+			]
+		}
+		{
+			id: "46BDFAC9732AE9A6"
+			x: 9.0d
+			y: 2.0d
+			icon: {
+				count: 1
+				id: "immersiveengineering:component_electronic_adv"
+			}
+			tasks: [
+				{
+					id: "24A0A135A78384FB"
+					type: "item"
+					item: {
+						count: 1
+						id: "immersiveengineering:component_electronic_adv"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "3936A4AA6D2C3D36"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "33704502063FE297"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:blaze_powder"
+					}
+					count: 3
+				}
+			]
+			dependencies: [
+				"60EC69AE463AFC49"
+			]
+		}
+		{
+			id: "47F8CE6ABF69E6AF"
+			x: 6.5d
+			y: -2.0d
+			icon: {
+				count: 1
+				id: "occultism:chalk_purple"
+			}
+			tasks: [
+				{
+					id: "4FD357B5377DC9A7"
+					type: "item"
+					item: {
+						count: 1
+						id: "occultism:chalk_purple"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3D7D738346CBC6DB"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "793A8132C53136E1"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:ender_pearl"
+					}
+					count: 2
+				}
+			]
+			dependencies: [
+				"028611A9388184E9"
+			]
+		}
+		{
+			id: "4479512B0A282E4D"
+			x: 9.0d
+			y: -2.0d
+			icon: {
+				count: 1
+				id: "occultism:dimensional_matrix"
+			}
+			tasks: [
+				{
+					id: "52CCC38D337D33D0"
+					type: "item"
+					item: {
+						count: 1
+						id: "occultism:dimensional_matrix"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "08F4E409BE56125F"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "1F28FA37E1EDC362"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:golden_carrot"
+					}
+					count: 6
+				}
+			]
+			dependencies: [
+				"47F8CE6ABF69E6AF"
+			]
+		}
+		{
+			id: "64FB0F22E303C7CF"
+			x: 9.5d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "cataclysm:monstrous_horn"
+			}
+			tasks: [
+				{
+					id: "239658A21660DDDB"
+					type: "item"
+					item: {
+						count: 1
+						id: "cataclysm:monstrous_horn"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "694EB1C1102B2A36"
+					type: "xp"
+					xp: 220
+				}
+				{
+					id: "313C48CF6A664622"
+					type: "choice"
+					table_id: 164152651572666034L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"028611A9388184E9"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "61ACDAE11984E52C"
+			x: 12.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "ninegates:undergarden_seal"
+			}
+			tasks: [
+				{
+					id: "571EA450A21617AC"
+					type: "item"
+					item: {
+						count: 1
+						id: "ninegates:undergarden_seal"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5BC3B238F3ADA469"
+					type: "xp"
+					xp: 220
+				}
+				{
+					id: "09D30AB4F82385E9"
+					type: "choice"
+					table_id: 164152651572666034L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"64FB0F22E303C7CF"
+				"1E79F193A2C52C91"
+				"46BDFAC9732AE9A6"
+				"4479512B0A282E4D"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+	]
+}

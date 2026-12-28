@@ -1,0 +1,22 @@
+name: Bug report
+description: A crash, a broken quest, or something locked or open by mistake
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected and what you saw instead. A screenshot helps.
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes: { label: Pack version, placeholder: 0.10.4 }
+    validations: { required: true }
+  - type: input
+    id: era
+    attributes: { label: Era you are in, placeholder: "3" }
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: Drag `logs/latest.log` here, or the crash report.

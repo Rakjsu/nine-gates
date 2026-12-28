@@ -1,0 +1,41 @@
+{
+  "era": 4,
+  "mods": [
+    "mekanism",
+    "mekanismgenerators",
+    "mekanismtools",
+    "theurgy",
+    "pneumaticcraft",
+    "industrialforegoing",
+    "enderio",
+    "powah",
+    "buildinggadgets2",
+    "mifa",
+    "enderstorage"
+  ],
+  "items": [
+    "apothic_enchanting:deepshelf",
+    "apothic_enchanting:dormant_deepshelf",
+    "apothic_enchanting:echoing_deepshelf",
+    "apothic_enchanting:soul_touched_deepshelf",
+    "neovitae:blood_orb_apprentice",
+    "neovitae:sigil_lava",
+    "neovitae:sigil_void",
+    "neovitae:sigil_air",
+    "neovitae:sigil_fast_miner",
+    "neovitae:sigil_green_grove",
+    "neovitae:sigil_blood_light",
+    "mysticalagriculture:sal_ammoniac_seeds",
+    "mysticalagriculture:sal_ammoniac_essence",
+    "mysticalagriculture:cloggrum_seeds",
+    "mysticalagriculture:cloggrum_essence",
+    "mysticalagriculture:froststeel_seeds",
+    "mysticalagriculture:froststeel_essence",
+    "mysticalagriculture:utherium_seeds",
+    "mysticalagriculture:utherium_essence",
+    "mysticalagriculture:regalium_seeds",
+    "mysticalagriculture:regalium_essence",
+    "mysticalagriculture:rogdorium_seeds",
+    "mysticalagriculture:rogdorium_essence"
+  ]
+}

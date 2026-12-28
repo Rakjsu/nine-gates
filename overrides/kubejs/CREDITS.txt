@@ -1,0 +1,4 @@
+Some interface images in this folder are recolored from other mods, under their licenses:
+- Just Enough Items (assets/jei), by mezz. MIT License: https://github.com/mezz/JustEnoughItems/blob/1.21.1/LICENSE.txt
+- Inventory Tweaks Refoxed (assets/invtweaks), maintained by LobsterJonn. Apache License 2.0: https://www.apache.org/licenses/LICENSE-2.0
+Gray was changed to purple; nothing else was modified.

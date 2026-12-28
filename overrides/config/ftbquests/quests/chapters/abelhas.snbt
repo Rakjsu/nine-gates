@@ -1,0 +1,661 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "abelhas"
+	group: "3C06CA7592CF94C9"
+	icon: {
+		count: 1
+		id: "productivebees:advanced_oak_beehive"
+	}
+	id: "49928DF6811452F1"
+	order_index: 55
+	quest_links: [ ]
+	quests: [
+		{
+			id: "268077FED1548356"
+			x: 0.0d
+			y: -1.75d
+			icon: {
+				count: 1
+				id: "productivebees:bee_cage"
+			}
+			tasks: [
+				{
+					id: "26B9DCE4333EE98E"
+					type: "item"
+					item: {
+						count: 1
+						id: "productivebees:bee_cage"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "335463EF4AA71F8C"
+					type: "xp"
+					xp: 220
+				}
+				{
+					id: "56D089A771D3D1EC"
+					type: "choice"
+					table_id: 164152651572666034L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"164069148918A3AE"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "46B8B038586BA09D"
+			x: 2.0d
+			y: -3.75d
+			icon: {
+				count: 1
+				id: "productivebees:honey_treat"
+			}
+			tasks: [
+				{
+					id: "043C2D8D8A3B3BD4"
+					type: "item"
+					item: {
+						count: 1
+						id: "productivebees:honey_treat"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "549EF4828A9E3146"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "284F9D85486059B5"
+					type: "item"
+					item: {
+						count: 1
+						id: "mysticalagriculture:mystical_fertilizer"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"268077FED1548356"
+			]
+		}
+		{
+			id: "7FF2D890B9A68AB8"
+			x: 4.0d
+			y: -3.75d
+			icon: {
+				count: 1
+				id: "productivebees:nest_locator"
+			}
+			tasks: [
+				{
+					id: "1B06BE7EBB134BAB"
+					type: "item"
+					item: {
+						count: 1
+						id: "productivebees:nest_locator"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "55FC3093DBE46A84"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "16A5275B2304BA41"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
+					count: 24
+				}
+			]
+			dependencies: [
+				"46B8B038586BA09D"
+			]
+		}
+		{
+			id: "26A938CB1F66ABCC"
+			x: 6.0d
+			y: -3.75d
+			icon: {
+				count: 1
+				id: "productivebees:coarse_dirt_nest"
+			}
+			tasks: [
+				{
+					id: "4EA862686EB493E9"
+					type: "item"
+					item: {
+						count: 1
+						id: "productivebees:coarse_dirt_nest"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "50C752955FE5D51C"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "6BC9D64F9803265E"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:hot_cocoa"
+					}
+					count: 2
+				}
+			]
+			dependencies: [
+				"7FF2D890B9A68AB8"
+			]
+		}
+		{
+			id: "4E5EB30987C01B65"
+			x: 2.0d
+			y: 0.5d
+			icon: {
+				count: 1
+				id: "productivebees:advanced_oak_beehive"
+			}
+			tasks: [
+				{
+					id: "52498ED4FB4EC730"
+					type: "item"
+					item: {
+						count: 1
+						id: "productivebees:advanced_oak_beehive"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "75F5104A53F26A12"
+					type: "xp"
+					xp: 220
+				}
+				{
+					id: "70DD4DFCB1B75B7E"
+					type: "choice"
+					table_id: 164152651572666034L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"268077FED1548356"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "6FB54543F6477E23"
+			x: 4.0d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "minecraft:iron_block"
+			}
+			tasks: [
+				{
+					id: "49A9709D62D5B547"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "75A1FC666F4189DF"
+					type: "xp"
+					xp: 220
+				}
+				{
+					id: "68B7AE2D79A8C7B5"
+					type: "choice"
+					table_id: 164152651572666034L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"4E5EB30987C01B65"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "6F98F6B57D26B905"
+			x: 6.0d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "productivebees:configurable_honeycomb"
+				components: {
+					"productivebees:bee_type": "productivebees:iron"
+				}
+			}
+			tasks: [
+				{
+					id: "79D912E1423DEAF5"
+					type: "item"
+					item: {
+						count: 1
+						id: "productivebees:configurable_honeycomb"
+						components: {
+							"productivebees:bee_type": "productivebees:iron"
+						}
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "394A537A78590E53"
+					type: "xp"
+					xp: 220
+				}
+				{
+					id: "033A527B81D75901"
+					type: "choice"
+					table_id: 164152651572666034L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"6FB54543F6477E23"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "10FC541AE031FA26"
+			x: 8.0d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "productivebees:centrifuge"
+			}
+			tasks: [
+				{
+					id: "5F9E31D9FEB6072C"
+					type: "item"
+					item: {
+						count: 1
+						id: "productivebees:centrifuge"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "44D8F68DAEC5BDA4"
+					type: "xp"
+					xp: 220
+				}
+				{
+					id: "00C707EC8E9068EB"
+					type: "choice"
+					table_id: 164152651572666034L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"6F98F6B57D26B905"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "3EF106C002366EA2"
+			x: 4.0d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "productivebees:expansion_box_oak"
+			}
+			tasks: [
+				{
+					id: "0F4B328B7FEFCABA"
+					type: "item"
+					item: {
+						count: 1
+						id: "productivebees:expansion_box_oak"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7E7BAB8D0C617289"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "33D0809C7B962589"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:rich_soil"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"4E5EB30987C01B65"
+			]
+		}
+		{
+			id: "14B6C573B678D32E"
+			x: 6.0d
+			y: 0.75d
+			icon: {
+				count: 1
+				id: "productivelib:upgrade_productivity"
+			}
+			tasks: [
+				{
+					id: "7FC0CBDF05AF0D9A"
+					type: "item"
+					item: {
+						count: 1
+						id: "productivelib:upgrade_productivity"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "68DBB2FE0D727F87"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "427D691C244A2C6C"
+					type: "item"
+					item: {
+						count: 1
+						id: "mysticalagriculture:mystical_fertilizer"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"3EF106C002366EA2"
+				"61ACDAE11984E52C"
+			]
+		}
+		{
+			id: "6A8C76BAE73B3CCB"
+			x: 6.0d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "productivebees:feeder"
+			}
+			tasks: [
+				{
+					id: "6478373077B83E76"
+					type: "item"
+					item: {
+						count: 1
+						id: "productivebees:feeder"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "73ACA47C2755AB9E"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "6DCEFE712BFF0ED0"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:honeycomb"
+					}
+					count: 8
+				}
+			]
+			dependencies: [
+				"3EF106C002366EA2"
+			]
+		}
+		{
+			id: "347620F8FF9C13E1"
+			x: 6.0d
+			y: 3.75d
+			icon: {
+				count: 1
+				id: "productivebees:catcher"
+			}
+			tasks: [
+				{
+					id: "005E27A76A56C9EC"
+					type: "item"
+					item: {
+						count: 1
+						id: "productivebees:catcher"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1ED9573AFB52C487"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "12FA9885C23AA1B8"
+					type: "item"
+					item: {
+						count: 1
+						id: "mysticalagriculture:mystical_fertilizer"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"3EF106C002366EA2"
+			]
+		}
+		{
+			id: "5862D5BA36CE719E"
+			x: 10.0d
+			y: -2.25d
+			icon: {
+				count: 1
+				id: "productivebees:bottler"
+			}
+			tasks: [
+				{
+					id: "4B230FC24704569A"
+					type: "item"
+					item: {
+						count: 1
+						id: "productivebees:bottler"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2C9D158F46158508"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "1429B7C77684B301"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
+					count: 24
+				}
+			]
+			dependencies: [
+				"10FC541AE031FA26"
+			]
+		}
+		{
+			id: "3BD872331F5C8E4E"
+			x: 12.0d
+			y: -2.25d
+			icon: {
+				count: 1
+				id: "productivebees:gene_indexer"
+			}
+			tasks: [
+				{
+					id: "01775EA08E9E5615"
+					type: "item"
+					item: {
+						count: 1
+						id: "productivebees:gene_indexer"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "42589EBAA6DCE246"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "275EA1CF5D278B8F"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:hot_cocoa"
+					}
+					count: 2
+				}
+			]
+			dependencies: [
+				"5862D5BA36CE719E"
+			]
+		}
+		{
+			id: "09F12289F49115B1"
+			x: 14.0d
+			y: -2.25d
+			icon: {
+				count: 1
+				id: "productivebees:incubator"
+			}
+			tasks: [
+				{
+					id: "3A23C7FF86B106EF"
+					type: "item"
+					item: {
+						count: 1
+						id: "productivebees:incubator"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "43372F7072E4950A"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "0D3D7D1CA8A23F6D"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:rich_soil"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"3BD872331F5C8E4E"
+			]
+		}
+		{
+			id: "2C62858022990B8F"
+			x: 10.0d
+			y: -0.75d
+			icon: {
+				count: 1
+				id: "productivebees:breeding_chamber"
+			}
+			tasks: [
+				{
+					id: "601DD834529357AE"
+					type: "item"
+					item: {
+						count: 1
+						id: "productivebees:breeding_chamber"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0B86FF7294EE2498"
+					type: "xp"
+					xp: 220
+				}
+				{
+					id: "13BA65C570A86AB6"
+					type: "choice"
+					table_id: 164152651572666034L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"10FC541AE031FA26"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "795C82AAF0C3FAEF"
+			x: 12.0d
+			y: -0.75d
+			icon: {
+				count: 1
+				id: "productivebees:powered_centrifuge"
+			}
+			tasks: [
+				{
+					id: "4F57523543FC1F01"
+					type: "item"
+					item: {
+						count: 1
+						id: "productivebees:powered_centrifuge"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "67513F9410292EFC"
+					type: "xp"
+					xp: 280
+				}
+				{
+					id: "11D27B392910B600"
+					type: "choice"
+					table_id: 8874384779334906962L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"2C62858022990B8F"
+				"61ACDAE11984E52C"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+	]
+}

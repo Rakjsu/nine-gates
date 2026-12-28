@@ -1,0 +1,13 @@
+{
+  "tier": "mysticalagriculture:5",
+  "type": "mysticalagriculture:resource",
+  "ingredient": {
+    "item": "aether:enchanted_gravitite"
+  },
+  "color": "#BB36B0",
+  "textures": {
+    "flower": "mysticalagriculture:block/flower_rock",
+    "essence": "mysticalagriculture:item/essence_rock",
+    "seeds": "mysticalagriculture:item/mystical_seeds"
+  }
+}

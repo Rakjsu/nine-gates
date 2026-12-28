@@ -1,0 +1,13 @@
+{
+  "tier": "mysticalagriculture:3",
+  "type": "mysticalagriculture:resource",
+  "ingredient": {
+    "item": "undergarden:froststeel_ingot"
+  },
+  "color": "#7D9AC2",
+  "textures": {
+    "flower": "mysticalagriculture:block/flower_ingot",
+    "essence": "mysticalagriculture:item/essence_ingot",
+    "seeds": "mysticalagriculture:item/mystical_seeds"
+  }
+}

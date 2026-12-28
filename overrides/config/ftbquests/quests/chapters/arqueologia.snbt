@@ -1,0 +1,346 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "arqueologia"
+	group: "0C3F209E53D9BA76"
+	icon: {
+		count: 1
+		id: "betterarcheology:archeology_table"
+	}
+	id: "344CBC5F95255846"
+	order_index: 40
+	quest_links: [ ]
+	quests: [
+		{
+			id: "397C3CDD28319C4E"
+			x: 0.0d
+			y: 0.75d
+			icon: {
+				count: 1
+				id: "betterarcheology:iron_brush"
+			}
+			tasks: [
+				{
+					id: "0D05B3D73FE4543E"
+					type: "item"
+					item: {
+						count: 1
+						id: "betterarcheology:iron_brush"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "047EAB5943C9588D"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "0F1A2C6B563EDCB3"
+					type: "choice"
+					table_id: 3623651113321104102L
+					exclude_from_claim_all: true
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "1489C59D3AFF189C"
+			x: 2.0d
+			y: -0.75d
+			icon: {
+				count: 1
+				id: "betterarcheology:artifact_shards"
+			}
+			tasks: [
+				{
+					id: "5B52EB56D7C582F2"
+					type: "item"
+					item: {
+						count: 1
+						id: "betterarcheology:artifact_shards"
+					}
+					count: 3
+				}
+			]
+			rewards: [
+				{
+					id: "6919C15EED7FD5BA"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "520BAB53FCCF8C54"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					count: 6
+				}
+			]
+			dependencies: [
+				"397C3CDD28319C4E"
+			]
+		}
+		{
+			id: "4DB4F2A0BC0BE19B"
+			x: 4.0d
+			y: -2.25d
+			icon: {
+				count: 1
+				id: "betterarcheology:archeology_table"
+			}
+			tasks: [
+				{
+					id: "63646E5AF67D0183"
+					type: "item"
+					item: {
+						count: 1
+						id: "betterarcheology:archeology_table"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "121963FD2BA962EA"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "05C08041B68D95DF"
+					type: "choice"
+					table_id: 3623651113321104102L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"1489C59D3AFF189C"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "77791F41544AE394"
+			x: 6.0d
+			y: -2.25d
+			icon: {
+				count: 1
+				id: "betterarcheology:unidentified_artifact"
+			}
+			tasks: [
+				{
+					id: "4AF3568D561C99F7"
+					type: "item"
+					item: {
+						count: 1
+						id: "betterarcheology:unidentified_artifact"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "43C913D87DA83A6A"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "734B46CB4503FD71"
+					type: "choice"
+					table_id: 3623651113321104102L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"4DB4F2A0BC0BE19B"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "3D2B6C5EE1A4E73A"
+			x: 2.0d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "betterarcheology:villager_fossil_head"
+			}
+			tasks: [
+				{
+					id: "5C31B2C4B3331F06"
+					type: "advancement"
+					advancement: "betterarcheology:fossil_found"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "058638820A829107"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "343031F511B7952A"
+					type: "item"
+					item: {
+						count: 1
+						id: "waystones:return_scroll"
+					}
+				}
+			]
+			dependencies: [
+				"397C3CDD28319C4E"
+			]
+		}
+		{
+			id: "4D37738D3B264D43"
+			x: 4.0d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "betterarcheology:ocelot_fossil"
+			}
+			tasks: [
+				{
+					id: "09EEBA72CB5A0E85"
+					type: "item"
+					item: {
+						count: 1
+						id: "betterarcheology:ocelot_fossil"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2C1BCEDF024FF8DC"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "1FC029D6350B9D2E"
+					type: "item"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					count: 3
+				}
+			]
+			dependencies: [
+				"3D2B6C5EE1A4E73A"
+			]
+		}
+		{
+			id: "6A0AA88204F8589B"
+			x: 6.0d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "betterarcheology:creeper_fossil"
+			}
+			tasks: [
+				{
+					id: "7CDE8815931BC3EC"
+					type: "advancement"
+					advancement: "betterarcheology:all_fossils_found"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "17D8E38E65ED3141"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "6CA1A73E6807DE23"
+					type: "choice"
+					table_id: 3623651113321104102L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"4D37738D3B264D43"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "21F9C5E137EC6A8F"
+			x: 4.0d
+			y: -0.75d
+			icon: {
+				count: 1
+				id: "betterarcheology:soul_totem"
+			}
+			tasks: [
+				{
+					id: "109AD064294C95FB"
+					type: "item"
+					item: {
+						count: 1
+						id: "betterarcheology:soul_totem"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1C520906FD4424DE"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "7FA445248A4E9437"
+					type: "item"
+					item: {
+						count: 1
+						id: "supplementaries:bomb"
+					}
+					count: 2
+				}
+			]
+			dependencies: [
+				"1489C59D3AFF189C"
+			]
+		}
+		{
+			id: "385F1FCBB87D7167"
+			x: 4.0d
+			y: 0.75d
+			icon: {
+				count: 1
+				id: "betterarcheology:torrent_totem"
+			}
+			tasks: [
+				{
+					id: "48093E46CCB5339B"
+					type: "item"
+					item: {
+						count: 1
+						id: "betterarcheology:torrent_totem"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "210D6DD09FB9765C"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "3718029AF77C96DA"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"1489C59D3AFF189C"
+			]
+		}
+	]
+}

@@ -1,0 +1,13 @@
+{
+  "tier": "mysticalagriculture:5",
+  "type": "mysticalagriculture:resource",
+  "ingredient": {
+    "item": "bigreactors:anglesite_crystal"
+  },
+  "color": "#ECB007",
+  "textures": {
+    "flower": "mysticalagriculture:block/flower_rock",
+    "essence": "mysticalagriculture:item/essence_gem",
+    "seeds": "mysticalagriculture:item/mystical_seeds"
+  }
+}

@@ -1,0 +1,817 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "sementes"
+	group: "3C06CA7592CF94C9"
+	icon: {
+		count: 1
+		id: "mysticalagriculture:infusion_altar"
+	}
+	id: "189371585C7BD132"
+	order_index: 56
+	quest_links: [ ]
+	quests: [
+		{
+			id: "729B6B0366553485"
+			x: 0.0d
+			y: -1.0d
+			icon: {
+				count: 1
+				id: "mysticalagriculture:prosperity_shard"
+			}
+			tasks: [
+				{
+					id: "2065C9E8D2B4E946"
+					type: "item"
+					item: {
+						count: 1
+						id: "mysticalagriculture:prosperity_shard"
+					}
+					count: 8
+				}
+			]
+			rewards: [
+				{
+					id: "25A754AC7D005A95"
+					type: "xp"
+					xp: 220
+				}
+				{
+					id: "0BF5DF55EC5489CD"
+					type: "choice"
+					table_id: 164152651572666034L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"164069148918A3AE"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "2516FEF6E113D961"
+			x: 2.0d
+			y: -3.75d
+			icon: {
+				count: 1
+				id: "mysticalagriculture:inferium_essence"
+			}
+			tasks: [
+				{
+					id: "1BD7957C9A09CA6B"
+					type: "item"
+					item: {
+						count: 1
+						id: "mysticalagriculture:inferium_essence"
+					}
+					count: 32
+				}
+			]
+			rewards: [
+				{
+					id: "5C2ED209B5FA5B7F"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "130082AA176F950B"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:rich_soil"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"729B6B0366553485"
+			]
+		}
+		{
+			id: "15358FFEC36B249D"
+			x: 4.0d
+			y: -4.5d
+			icon: {
+				count: 1
+				id: "matc:inferium_crystal"
+			}
+			tasks: [
+				{
+					id: "066BEF2F90C2AF8E"
+					type: "item"
+					item: {
+						count: 1
+						id: "matc:inferium_crystal"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5CB3B84F9C24B86F"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "238453E974A4FAD8"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:honeycomb"
+					}
+					count: 8
+				}
+			]
+			dependencies: [
+				"2516FEF6E113D961"
+			]
+		}
+		{
+			id: "505E48794A4E04E7"
+			x: 4.0d
+			y: -3.0d
+			icon: {
+				count: 1
+				id: "mysticalagriculture:inferium_seeds"
+			}
+			tasks: [
+				{
+					id: "45990AFCB7389E60"
+					type: "item"
+					item: {
+						count: 1
+						id: "mysticalagriculture:inferium_seeds"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "032CBF0B47970971"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "0F9155FA7C777FC3"
+					type: "item"
+					item: {
+						count: 1
+						id: "mysticalagriculture:mystical_fertilizer"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"2516FEF6E113D961"
+			]
+		}
+		{
+			id: "467FF3B6D641F3EF"
+			x: 6.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "mysticalagriculture:infusion_altar"
+			}
+			tasks: [
+				{
+					id: "6150D3AC2393DEEC"
+					type: "item"
+					item: {
+						count: 1
+						id: "mysticalagriculture:infusion_altar"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "389133569DFD3B7F"
+					type: "xp"
+					xp: 220
+				}
+				{
+					id: "1554E18C659922E6"
+					type: "choice"
+					table_id: 164152651572666034L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"729B6B0366553485"
+				"505E48794A4E04E7"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "5B2005579B6EA234"
+			x: 8.0d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "mysticalagriculture:iron_seeds"
+			}
+			tasks: [
+				{
+					id: "4B784C829BA129CA"
+					type: "item"
+					item: {
+						count: 1
+						id: "mysticalagriculture:iron_seeds"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "68D8A1840292F21C"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "7CCB3A11817FD787"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
+					count: 24
+				}
+			]
+			dependencies: [
+				"467FF3B6D641F3EF"
+			]
+		}
+		{
+			id: "40B2D533DFACC288"
+			x: 8.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "mysticalagriculture:cloggrum_seeds"
+			}
+			tasks: [
+				{
+					id: "1C426D0CF16FCD1E"
+					type: "item"
+					item: {
+						count: 1
+						id: "mysticalagriculture:cloggrum_seeds"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "01236EEEB0D0CB15"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "4D7A7670FDFDC4D8"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:rich_soil"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"467FF3B6D641F3EF"
+				"61ACDAE11984E52C"
+			]
+		}
+		{
+			id: "2FFC305DB8FF25CF"
+			x: 10.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "mysticalagriculture:zanite_seeds"
+			}
+			tasks: [
+				{
+					id: "289F084771AF4D02"
+					type: "item"
+					item: {
+						count: 1
+						id: "mysticalagriculture:zanite_seeds"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "47E4093D677D3140"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "3BEEB8FB6FEC3F02"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:rich_soil"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"40B2D533DFACC288"
+				"163AA28FAC53B7ED"
+			]
+		}
+		{
+			id: "0F01557E19E911EC"
+			x: 12.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "mysticalagriculture:arcane_crystal_seeds"
+			}
+			tasks: [
+				{
+					id: "3898D02CDBCD399D"
+					type: "item"
+					item: {
+						count: 1
+						id: "mysticalagriculture:arcane_crystal_seeds"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4E35E71A715D88DC"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "0C196E2E5B7078B7"
+					type: "choice"
+					table_id: 2038418549916010121L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"2FFC305DB8FF25CF"
+				"1B04BA1C1D3CC56D"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "0613FB0393FBADCC"
+			x: 8.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "mysticalagriculture:soulium_dagger"
+			}
+			tasks: [
+				{
+					id: "6D3942B57516E7DF"
+					type: "item"
+					item: {
+						count: 1
+						id: "mysticalagriculture:soulium_dagger"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0FCBD0C5673126D8"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "758C132614DB2FDA"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:hot_cocoa"
+					}
+					count: 2
+				}
+			]
+			dependencies: [
+				"467FF3B6D641F3EF"
+			]
+		}
+		{
+			id: "4F79474D2229894F"
+			x: 6.0d
+			y: -3.0d
+			icon: {
+				count: 1
+				id: "mysticalagriculture:inferium_growth_accelerator"
+			}
+			tasks: [
+				{
+					id: "48E5FD10E9253847"
+					type: "item"
+					item: {
+						count: 1
+						id: "mysticalagriculture:inferium_growth_accelerator"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "780A035CD455F5B4"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "12670C95FDBE064B"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:rich_soil"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"505E48794A4E04E7"
+			]
+		}
+		{
+			id: "6503A322BAA7515D"
+			x: 8.0d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "mysticalagriculture:seed_reprocessor"
+			}
+			tasks: [
+				{
+					id: "36B59BB4EB7EE5B8"
+					type: "item"
+					item: {
+						count: 1
+						id: "mysticalagriculture:seed_reprocessor"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "076EA717D364668C"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "6CF8E01F46494B5F"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:honeycomb"
+					}
+					count: 8
+				}
+			]
+			dependencies: [
+				"467FF3B6D641F3EF"
+			]
+		}
+		{
+			id: "759AFE8F9C53CA46"
+			x: 10.0d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "mysticalagriculture:harvester"
+			}
+			tasks: [
+				{
+					id: "4FC03880FCB52917"
+					type: "item"
+					item: {
+						count: 1
+						id: "mysticalagriculture:harvester"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3A80F6EE4DA919E6"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4C74C33C5168CEE8"
+					type: "item"
+					item: {
+						count: 1
+						id: "mysticalagriculture:mystical_fertilizer"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"6503A322BAA7515D"
+			]
+		}
+		{
+			id: "0D901EF7F6E24B81"
+			x: 6.0d
+			y: -4.5d
+			icon: {
+				count: 1
+				id: "mysticalagriculture:supremium_essence"
+			}
+			tasks: [
+				{
+					id: "0BC26A40AB9DF50E"
+					type: "item"
+					item: {
+						count: 1
+						id: "mysticalagriculture:supremium_essence"
+					}
+					count: 8
+				}
+			]
+			rewards: [
+				{
+					id: "38094A123338A35B"
+					type: "xp"
+					xp: 220
+				}
+				{
+					id: "78FA00B4B27BE139"
+					type: "choice"
+					table_id: 164152651572666034L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"15358FFEC36B249D"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "0BEB9BCCE1BDAED7"
+			x: 8.0d
+			y: -4.5d
+			icon: {
+				count: 1
+				id: "mysticalagriculture:awakening_altar"
+			}
+			tasks: [
+				{
+					id: "23958C96EEC57F87"
+					type: "item"
+					item: {
+						count: 1
+						id: "mysticalagriculture:awakening_altar"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4911E0F547335BF1"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2063C579AB3C2DDA"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
+					count: 24
+				}
+			]
+			dependencies: [
+				"0D901EF7F6E24B81"
+			]
+		}
+		{
+			id: "234FB3AE55A696EA"
+			x: 10.0d
+			y: -4.5d
+			icon: {
+				count: 1
+				id: "mysticalagradditions:insanium_essence"
+			}
+			tasks: [
+				{
+					id: "1A9FC8B1C88A0A18"
+					type: "item"
+					item: {
+						count: 1
+						id: "mysticalagradditions:insanium_essence"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "09F59C8E5A659A37"
+					type: "xp"
+					xp: 460
+				}
+				{
+					id: "51EAF76A30D7FF55"
+					type: "choice"
+					table_id: 4109344386741439436L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"0BEB9BCCE1BDAED7"
+				"0635D2F3981013D8"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "23360431B8CA7E78"
+			x: 12.0d
+			y: -4.5d
+			icon: {
+				count: 1
+				id: "hostilenetworks:deep_learner"
+			}
+			tasks: [
+				{
+					id: "3ACD926B546C77E8"
+					type: "item"
+					item: {
+						count: 1
+						id: "hostilenetworks:deep_learner"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "47863DB41963252E"
+					type: "xp"
+					xp: 110
+				}
+				{
+					id: "7C3FBD6CD5D0AADD"
+					type: "item"
+					item: {
+						count: 1
+						id: "mysticalagriculture:mystical_fertilizer"
+					}
+					count: 8
+				}
+			]
+			dependencies: [
+				"234FB3AE55A696EA"
+			]
+		}
+		{
+			id: "12F55A4661F82D60"
+			x: 14.0d
+			y: -4.5d
+			icon: {
+				count: 1
+				id: "hostilenetworks:sim_chamber"
+			}
+			tasks: [
+				{
+					id: "27B71BC083432002"
+					type: "item"
+					item: {
+						count: 1
+						id: "hostilenetworks:sim_chamber"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "41CDB220930668FA"
+					type: "xp"
+					xp: 110
+				}
+				{
+					id: "0191C2F92D43BEC7"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					count: 16
+				}
+			]
+			dependencies: [
+				"23360431B8CA7E78"
+			]
+		}
+		{
+			id: "77566B9B99927FED"
+			x: 16.0d
+			y: -4.5d
+			icon: {
+				count: 1
+				id: "hostilenetworks:loot_fabricator"
+			}
+			tasks: [
+				{
+					id: "42860F070AA98D0A"
+					type: "item"
+					item: {
+						count: 1
+						id: "hostilenetworks:loot_fabricator"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "25C90247474CD37B"
+					type: "xp"
+					xp: 460
+				}
+				{
+					id: "0D6F9FB0940BCC27"
+					type: "choice"
+					table_id: 4109344386741439436L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"12F55A4661F82D60"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "02E6ECBA0DF610D3"
+			x: 8.0d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "mysticalautomation:infusion_altarnator"
+			}
+			tasks: [
+				{
+					id: "30DB8F7CB0348AFC"
+					type: "item"
+					item: {
+						count: 1
+						id: "mysticalautomation:infusion_altarnator"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4E0049378A46E983"
+					type: "xp"
+					xp: 340
+				}
+				{
+					id: "6977C20076411A59"
+					type: "choice"
+					table_id: 8177843876078299619L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"467FF3B6D641F3EF"
+				"163AA28FAC53B7ED"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "24B616A39E449C37"
+			x: 10.0d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "mysticalautomation:farmer"
+			}
+			tasks: [
+				{
+					id: "3B3184209D22C744"
+					type: "item"
+					item: {
+						count: 1
+						id: "mysticalautomation:farmer"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "76023AF48A6F0EAE"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "772C7A4D88C25804"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:honeycomb"
+					}
+					count: 8
+				}
+			]
+			dependencies: [
+				"02E6ECBA0DF610D3"
+			]
+		}
+	]
+}

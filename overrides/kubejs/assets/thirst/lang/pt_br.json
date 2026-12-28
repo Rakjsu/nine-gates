@@ -1,0 +1,22 @@
+{
+  "death.attack.dehydrate": "%1$s morreu de sede",
+  "death.attack.dehydrate.player": "%1$s morreu de sede enquanto lutava contra %2$s",
+  "item.thirst.wooden_water_bowl": "Tigela de Madeira com Água",
+  "item.thirst.terracotta_water_bowl": "Tigela de Terracota com Água",
+  "item.thirst.terracotta_bowl": "Tigela de Terracota",
+  "item.thirst.clay_bowl": "Tigela de Argila",
+  "itemGroup.thirst": "Thirst was Taken",
+  "thirst.purity.dirty": "Suja",
+  "thirst.purity.slightly_dirty": "Um pouco suja",
+  "thirst.purity.acceptable": "Aceitável",
+  "thirst.purity.purified": "Purificada",
+  "block.thirst.sand_filter": "Filtro de Areia",
+  "thirst.ponder.sand_filter.header": "Purificando água com um Filtro de Areia",
+  "thirst.ponder.sand_filter.text_1": "O Filtro de Areia melhora em um nível a água bombeada por ele",
+  "thirst.ponder.sand_filter.text_2": "A água suja entra bombeada por cima...",
+  "thirst.ponder.sand_filter.text_3": "e a água purificada sai bombeada por baixo",
+  "command.thirst.query": "Sede atual: %1$s, saciedade atual: %2$s",
+  "command.thirst.set": "sede definida em %1$s, saciedade definida em %2$s",
+  "command.thirst.enable": "Sede ligada para %1$s",
+  "command.thirst.disable": "Sede desligada para %1$s"
+}

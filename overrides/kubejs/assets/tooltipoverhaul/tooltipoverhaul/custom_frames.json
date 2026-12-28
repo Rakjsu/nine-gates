@@ -1,0 +1,1404 @@
+{
+ "frames": [
+  {
+   "id": "mod_ars_elemental",
+   "namespace": "ars_elemental",
+   "texture": "ninegates:textures/overlay/era2.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#61C074",
+    "#31683C",
+    "#213D26"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #385ABE6E, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_ars_additions",
+   "namespace": "ars_additions",
+   "texture": "ninegates:textures/overlay/era2.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#61C074",
+    "#31683C",
+    "#213D26"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #385ABE6E, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_ars_creo",
+   "namespace": "ars_creo",
+   "texture": "ninegates:textures/overlay/era2.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#61C074",
+    "#31683C",
+    "#213D26"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #385ABE6E, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_create_enchantment_industry",
+   "namespace": "create_enchantment_industry",
+   "texture": "ninegates:textures/overlay/era2.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#61C074",
+    "#31683C",
+    "#213D26"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #385ABE6E, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_naturesaura",
+   "namespace": "naturesaura",
+   "texture": "ninegates:textures/overlay/era2.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#61C074",
+    "#31683C",
+    "#213D26"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #385ABE6E, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_apothic_enchanting",
+   "namespace": "apothic_enchanting",
+   "texture": "ninegates:textures/overlay/era2.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#61C074",
+    "#31683C",
+    "#213D26"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #385ABE6E, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_cataclysm",
+   "namespace": "cataclysm",
+   "texture": "ninegates:textures/overlay/era3.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#FE8732",
+    "#8C4716",
+    "#4F2C13"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #38FF8228, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_immersiveengineering",
+   "namespace": "immersiveengineering",
+   "texture": "ninegates:textures/overlay/era3.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#FE8732",
+    "#8C4716",
+    "#4F2C13"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #38FF8228, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_occultism",
+   "namespace": "occultism",
+   "texture": "ninegates:textures/overlay/era3.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#FE8732",
+    "#8C4716",
+    "#4F2C13"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #38FF8228, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_createaddition",
+   "namespace": "createaddition",
+   "texture": "ninegates:textures/overlay/era3.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#FE8732",
+    "#8C4716",
+    "#4F2C13"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #38FF8228, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_createdieselgenerators",
+   "namespace": "createdieselgenerators",
+   "texture": "ninegates:textures/overlay/era3.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#FE8732",
+    "#8C4716",
+    "#4F2C13"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #38FF8228, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_mysticalagriculture",
+   "namespace": "mysticalagriculture",
+   "texture": "ninegates:textures/overlay/era3.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#FE8732",
+    "#8C4716",
+    "#4F2C13"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #38FF8228, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_productivebees",
+   "namespace": "productivebees",
+   "texture": "ninegates:textures/overlay/era3.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#FE8732",
+    "#8C4716",
+    "#4F2C13"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #38FF8228, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_neovitae",
+   "namespace": "neovitae",
+   "texture": "ninegates:textures/overlay/era3.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#FE8732",
+    "#8C4716",
+    "#4F2C13"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #38FF8228, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_ars_ocultas",
+   "namespace": "ars_ocultas",
+   "texture": "ninegates:textures/overlay/era3.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#FE8732",
+    "#8C4716",
+    "#4F2C13"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #38FF8228, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_matc",
+   "namespace": "matc",
+   "texture": "ninegates:textures/overlay/era3.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#FE8732",
+    "#8C4716",
+    "#4F2C13"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #38FF8228, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_mekanism",
+   "namespace": "mekanism",
+   "texture": "ninegates:textures/overlay/era4.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#7EE6AD",
+    "#427E5D",
+    "#294837"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #3878E6AA, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_mekanismgenerators",
+   "namespace": "mekanismgenerators",
+   "texture": "ninegates:textures/overlay/era4.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#7EE6AD",
+    "#427E5D",
+    "#294837"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #3878E6AA, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_mekanismtools",
+   "namespace": "mekanismtools",
+   "texture": "ninegates:textures/overlay/era4.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#7EE6AD",
+    "#427E5D",
+    "#294837"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #3878E6AA, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_theurgy",
+   "namespace": "theurgy",
+   "texture": "ninegates:textures/overlay/era4.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#7EE6AD",
+    "#427E5D",
+    "#294837"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #3878E6AA, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_pneumaticcraft",
+   "namespace": "pneumaticcraft",
+   "texture": "ninegates:textures/overlay/era4.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#7EE6AD",
+    "#427E5D",
+    "#294837"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #3878E6AA, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_industrialforegoing",
+   "namespace": "industrialforegoing",
+   "texture": "ninegates:textures/overlay/era4.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#7EE6AD",
+    "#427E5D",
+    "#294837"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #3878E6AA, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_enderio",
+   "namespace": "enderio",
+   "texture": "ninegates:textures/overlay/era4.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#7EE6AD",
+    "#427E5D",
+    "#294837"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #3878E6AA, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_powah",
+   "namespace": "powah",
+   "texture": "ninegates:textures/overlay/era4.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#7EE6AD",
+    "#427E5D",
+    "#294837"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #3878E6AA, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_buildinggadgets2",
+   "namespace": "buildinggadgets2",
+   "texture": "ninegates:textures/overlay/era4.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#7EE6AD",
+    "#427E5D",
+    "#294837"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #3878E6AA, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_mifa",
+   "namespace": "mifa",
+   "texture": "ninegates:textures/overlay/era4.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#7EE6AD",
+    "#427E5D",
+    "#294837"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #3878E6AA, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_enderstorage",
+   "namespace": "enderstorage",
+   "texture": "ninegates:textures/overlay/era4.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#7EE6AD",
+    "#427E5D",
+    "#294837"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #3878E6AA, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_ae2",
+   "namespace": "ae2",
+   "texture": "ninegates:textures/overlay/era5.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#91CEFE",
+    "#4D708C",
+    "#2F414F"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #388CCDFF, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_ae2wtlib",
+   "namespace": "ae2wtlib",
+   "texture": "ninegates:textures/overlay/era5.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#91CEFE",
+    "#4D708C",
+    "#2F414F"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #388CCDFF, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_extendedae",
+   "namespace": "extendedae",
+   "texture": "ninegates:textures/overlay/era5.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#91CEFE",
+    "#4D708C",
+    "#2F414F"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #388CCDFF, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_appmek",
+   "namespace": "appmek",
+   "texture": "ninegates:textures/overlay/era5.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#91CEFE",
+    "#4D708C",
+    "#2F414F"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #388CCDFF, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_appflux",
+   "namespace": "appflux",
+   "texture": "ninegates:textures/overlay/era5.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#91CEFE",
+    "#4D708C",
+    "#2F414F"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #388CCDFF, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_irons_spellbooks",
+   "namespace": "irons_spellbooks",
+   "texture": "ninegates:textures/overlay/era5.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#91CEFE",
+    "#4D708C",
+    "#2F414F"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #388CCDFF, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_laserio",
+   "namespace": "laserio",
+   "texture": "ninegates:textures/overlay/era5.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#91CEFE",
+    "#4D708C",
+    "#2F414F"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #388CCDFF, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_packagedauto",
+   "namespace": "packagedauto",
+   "texture": "ninegates:textures/overlay/era5.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#91CEFE",
+    "#4D708C",
+    "#2F414F"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #388CCDFF, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_packagedexcrafting",
+   "namespace": "packagedexcrafting",
+   "texture": "ninegates:textures/overlay/era5.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#91CEFE",
+    "#4D708C",
+    "#2F414F"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #388CCDFF, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_deep_aether",
+   "namespace": "deep_aether",
+   "texture": "ninegates:textures/overlay/era5.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#91CEFE",
+    "#4D708C",
+    "#2F414F"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #388CCDFF, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_mysticalautomation",
+   "namespace": "mysticalautomation",
+   "texture": "ninegates:textures/overlay/era5.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#91CEFE",
+    "#4D708C",
+    "#2F414F"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #388CCDFF, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_merequester",
+   "namespace": "merequester",
+   "texture": "ninegates:textures/overlay/era5.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#91CEFE",
+    "#4D708C",
+    "#2F414F"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #388CCDFF, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_arseng",
+   "namespace": "arseng",
+   "texture": "ninegates:textures/overlay/era5.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#91CEFE",
+    "#4D708C",
+    "#2F414F"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #388CCDFF, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_ars_elemancy",
+   "namespace": "ars_elemancy",
+   "texture": "ninegates:textures/overlay/era5.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#91CEFE",
+    "#4D708C",
+    "#2F414F"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #388CCDFF, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_appliedpneumatics",
+   "namespace": "appliedpneumatics",
+   "texture": "ninegates:textures/overlay/era5.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#91CEFE",
+    "#4D708C",
+    "#2F414F"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #388CCDFF, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_oritech",
+   "namespace": "oritech",
+   "texture": "ninegates:textures/overlay/era6.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#32DDEB",
+    "#167981",
+    "#134549"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #3828DCEB, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_evilcraft",
+   "namespace": "evilcraft",
+   "texture": "ninegates:textures/overlay/era6.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#32DDEB",
+    "#167981",
+    "#134549"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #3828DCEB, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_forbidden_arcanus",
+   "namespace": "forbidden_arcanus",
+   "texture": "ninegates:textures/overlay/era6.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#32DDEB",
+    "#167981",
+    "#134549"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #3828DCEB, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_bigreactors",
+   "namespace": "bigreactors",
+   "texture": "ninegates:textures/overlay/era6.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#32DDEB",
+    "#167981",
+    "#134549"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #3828DCEB, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_fluxnetworks",
+   "namespace": "fluxnetworks",
+   "texture": "ninegates:textures/overlay/era6.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#32DDEB",
+    "#167981",
+    "#134549"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #3828DCEB, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_megacells",
+   "namespace": "megacells",
+   "texture": "ninegates:textures/overlay/era6.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#32DDEB",
+    "#167981",
+    "#134549"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #3828DCEB, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_justdirethings",
+   "namespace": "justdirethings",
+   "texture": "ninegates:textures/overlay/era6.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#32DDEB",
+    "#167981",
+    "#134549"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #3828DCEB, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_eternal_starlight",
+   "namespace": "eternal_starlight",
+   "texture": "ninegates:textures/overlay/era6.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#32DDEB",
+    "#167981",
+    "#134549"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #3828DCEB, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_draconicevolution",
+   "namespace": "draconicevolution",
+   "texture": "ninegates:textures/overlay/era7.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#AD61DD",
+    "#5D3179",
+    "#372145"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #38AA5ADC, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_mysticalagradditions",
+   "namespace": "mysticalagradditions",
+   "texture": "ninegates:textures/overlay/era7.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#AD61DD",
+    "#5D3179",
+    "#372145"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #38AA5ADC, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_hostilenetworks",
+   "namespace": "hostilenetworks",
+   "texture": "ninegates:textures/overlay/era7.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#AD61DD",
+    "#5D3179",
+    "#372145"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #38AA5ADC, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_advanced_ae",
+   "namespace": "advanced_ae",
+   "texture": "ninegates:textures/overlay/era7.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#AD61DD",
+    "#5D3179",
+    "#372145"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #38AA5ADC, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_packageddraconic",
+   "namespace": "packageddraconic",
+   "texture": "ninegates:textures/overlay/era7.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#AD61DD",
+    "#5D3179",
+    "#372145"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #38AA5ADC, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_avaritia",
+   "namespace": "avaritia",
+   "texture": "ninegates:textures/overlay/era8.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#FE619A",
+    "#8C3152",
+    "#4F2132"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #38FF5A96, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_packagedavaritia",
+   "namespace": "packagedavaritia",
+   "texture": "ninegates:textures/overlay/era8.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#FE619A",
+    "#8C3152",
+    "#4F2132"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #38FF5A96, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "mod_dysoncubeproject",
+   "namespace": "dysoncubeproject",
+   "texture": "ninegates:textures/overlay/era8.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#FE619A",
+    "#8C3152",
+    "#4F2132"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #38FF5A96, 0.75, 0, 0)"
+   ],
+   "priority": 50
+  },
+  {
+   "id": "itens_era2",
+   "items": [
+    "ninegates:twilight_core",
+    "ninegates:twilight_seal"
+   ],
+   "texture": "ninegates:textures/overlay/era2.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#61C074",
+    "#31683C",
+    "#213D26"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #385ABE6E, 0.75, 0, 0)"
+   ],
+   "priority": 60
+  },
+  {
+   "id": "itens_era3",
+   "items": [
+    "apothic_enchanting:blazing_hellshelf",
+    "apothic_enchanting:crystal_seashelf",
+    "apothic_enchanting:glowing_hellshelf",
+    "apothic_enchanting:heart_seashelf",
+    "apothic_enchanting:hellshelf",
+    "apothic_enchanting:infused_hellshelf",
+    "apothic_enchanting:infused_seashelf",
+    "apothic_enchanting:seashelf",
+    "extendedcrafting:advanced_auto_table",
+    "extendedcrafting:advanced_table",
+    "minecraft:netherite_axe",
+    "minecraft:netherite_boots",
+    "minecraft:netherite_chestplate",
+    "minecraft:netherite_helmet",
+    "minecraft:netherite_hoe",
+    "minecraft:netherite_leggings",
+    "minecraft:netherite_pickaxe",
+    "minecraft:netherite_shovel",
+    "minecraft:netherite_sword",
+    "mysticalagriculture:iesnium_essence",
+    "mysticalagriculture:iesnium_seeds",
+    "ninegates:nether_core",
+    "ninegates:nether_seal",
+    "relics:ghostly_mantle",
+    "relics:piglin_mask",
+    "relics:reflective_necklace",
+    "relics:ring_of_the_seven_deadly_sins",
+    "relics:shield_of_retaliation"
+   ],
+   "texture": "ninegates:textures/overlay/era3.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#FE8732",
+    "#8C4716",
+    "#4F2C13"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #38FF8228, 0.75, 0, 0)"
+   ],
+   "priority": 60
+  },
+  {
+   "id": "itens_era4",
+   "items": [
+    "apothic_enchanting:deepshelf",
+    "apothic_enchanting:dormant_deepshelf",
+    "apothic_enchanting:echoing_deepshelf",
+    "apothic_enchanting:soul_touched_deepshelf",
+    "mysticalagriculture:cloggrum_essence",
+    "mysticalagriculture:cloggrum_seeds",
+    "mysticalagriculture:froststeel_essence",
+    "mysticalagriculture:froststeel_seeds",
+    "mysticalagriculture:regalium_essence",
+    "mysticalagriculture:regalium_seeds",
+    "mysticalagriculture:rogdorium_essence",
+    "mysticalagriculture:rogdorium_seeds",
+    "mysticalagriculture:sal_ammoniac_essence",
+    "mysticalagriculture:sal_ammoniac_seeds",
+    "mysticalagriculture:utherium_essence",
+    "mysticalagriculture:utherium_seeds",
+    "neovitae:blood_orb_apprentice",
+    "neovitae:sigil_air",
+    "neovitae:sigil_blood_light",
+    "neovitae:sigil_fast_miner",
+    "neovitae:sigil_green_grove",
+    "neovitae:sigil_lava",
+    "neovitae:sigil_void",
+    "ninegates:undergarden_core",
+    "ninegates:undergarden_seal"
+   ],
+   "texture": "ninegates:textures/overlay/era4.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#7EE6AD",
+    "#427E5D",
+    "#294837"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #3878E6AA, 0.75, 0, 0)"
+   ],
+   "priority": 60
+  },
+  {
+   "id": "itens_era5",
+   "items": [
+    "apothic_enchanting:sightshelf_t2",
+    "extendedcrafting:elite_auto_table",
+    "extendedcrafting:elite_table",
+    "iceandfire:dread_knight_sword",
+    "iceandfire:dread_queen_sword",
+    "mifa:efficiency_addon_3",
+    "mifa:efficiency_addon_4",
+    "mifa:processing_addon_3",
+    "mifa:processing_addon_4",
+    "mifa:speed_addon_3",
+    "mifa:speed_addon_4",
+    "mysticalagriculture:ambrosium_essence",
+    "mysticalagriculture:ambrosium_seeds",
+    "mysticalagriculture:gravitite_essence",
+    "mysticalagriculture:gravitite_seeds",
+    "mysticalagriculture:mithril_essence",
+    "mysticalagriculture:mithril_seeds",
+    "mysticalagriculture:skyjade_essence",
+    "mysticalagriculture:skyjade_seeds",
+    "mysticalagriculture:zanite_essence",
+    "mysticalagriculture:zanite_seeds",
+    "neovitae:activation_crystal_weak",
+    "neovitae:blood_orb_magician",
+    "neovitae:inverted_master_ritual_stone",
+    "neovitae:master_ritual_stone",
+    "neovitae:sentient_axe",
+    "neovitae:sentient_pickaxe",
+    "neovitae:sentient_scythe",
+    "neovitae:sentient_shovel",
+    "neovitae:sentient_sword",
+    "neovitae:sigil_bound_treasures",
+    "neovitae:sigil_frost",
+    "neovitae:sigil_holding",
+    "neovitae:sigil_magnetism",
+    "ninegates:aether_core",
+    "ninegates:aether_seal"
+   ],
+   "texture": "ninegates:textures/overlay/era5.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#91CEFE",
+    "#4D708C",
+    "#2F414F"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #388CCDFF, 0.75, 0, 0)"
+   ],
+   "priority": 60
+  },
+  {
+   "id": "itens_era6",
+   "items": [
+    "apothic_enchanting:echoing_sculkshelf",
+    "apothic_enchanting:soul_touched_sculkshelf",
+    "apothic_enchanting:warden_tendril",
+    "appliedpneumatics:air_cell_16m",
+    "appliedpneumatics:air_cell_1m",
+    "appliedpneumatics:air_cell_256m",
+    "appliedpneumatics:air_cell_4m",
+    "appliedpneumatics:air_cell_64m",
+    "appliedpneumatics:mega_air_cell_shell",
+    "appliedpneumatics:portable_air_cell_16m",
+    "appliedpneumatics:portable_air_cell_1m",
+    "appliedpneumatics:portable_air_cell_256m",
+    "appliedpneumatics:portable_air_cell_4m",
+    "appliedpneumatics:portable_air_cell_64m",
+    "cataclysm:bone_reptile_chestplate",
+    "cataclysm:bone_reptile_helmet",
+    "cataclysm:necklace_of_the_desert",
+    "cataclysm:sandstorm_in_a_bottle",
+    "cataclysm:wrath_of_the_desert",
+    "iceandfire:dragonsteel_fire_axe",
+    "iceandfire:dragonsteel_fire_boots",
+    "iceandfire:dragonsteel_fire_chestplate",
+    "iceandfire:dragonsteel_fire_helmet",
+    "iceandfire:dragonsteel_fire_hoe",
+    "iceandfire:dragonsteel_fire_leggings",
+    "iceandfire:dragonsteel_fire_pickaxe",
+    "iceandfire:dragonsteel_fire_shovel",
+    "iceandfire:dragonsteel_fire_sword",
+    "iceandfire:dragonsteel_ice_axe",
+    "iceandfire:dragonsteel_ice_boots",
+    "iceandfire:dragonsteel_ice_chestplate",
+    "iceandfire:dragonsteel_ice_helmet",
+    "iceandfire:dragonsteel_ice_hoe",
+    "iceandfire:dragonsteel_ice_leggings",
+    "iceandfire:dragonsteel_ice_pickaxe",
+    "iceandfire:dragonsteel_ice_shovel",
+    "iceandfire:dragonsteel_ice_sword",
+    "iceandfire:dragonsteel_lightning_axe",
+    "iceandfire:dragonsteel_lightning_boots",
+    "iceandfire:dragonsteel_lightning_chestplate",
+    "iceandfire:dragonsteel_lightning_helmet",
+    "iceandfire:dragonsteel_lightning_hoe",
+    "iceandfire:dragonsteel_lightning_leggings",
+    "iceandfire:dragonsteel_lightning_pickaxe",
+    "iceandfire:dragonsteel_lightning_shovel",
+    "iceandfire:dragonsteel_lightning_sword",
+    "mifa:efficiency_addon_5",
+    "mifa:efficiency_addon_6",
+    "mifa:processing_addon_5",
+    "mifa:processing_addon_6",
+    "mifa:speed_addon_5",
+    "mifa:speed_addon_6",
+    "mysticalagriculture:aethersent_essence",
+    "mysticalagriculture:aethersent_seeds",
+    "mysticalagriculture:anglesite_essence",
+    "mysticalagriculture:anglesite_seeds",
+    "mysticalagriculture:arcane_crystal_essence",
+    "mysticalagriculture:arcane_crystal_seeds",
+    "mysticalagriculture:benitoite_essence",
+    "mysticalagriculture:benitoite_seeds",
+    "mysticalagriculture:dark_gem_essence",
+    "mysticalagriculture:dark_gem_seeds",
+    "mysticalagriculture:deepsilver_essence",
+    "mysticalagriculture:deepsilver_seeds",
+    "mysticalagriculture:malarite_essence",
+    "mysticalagriculture:malarite_seeds",
+    "mysticalagriculture:rune_essence",
+    "mysticalagriculture:rune_seeds",
+    "mysticalagriculture:starlit_diamond_essence",
+    "mysticalagriculture:starlit_diamond_seeds",
+    "neovitae:activation_crystal_awakened",
+    "neovitae:blood_orb_master",
+    "neovitae:boss_key",
+    "neovitae:enhanced_teleposer_focus",
+    "neovitae:mine_entrance_key",
+    "neovitae:mine_key",
+    "neovitae:reinforced_teleposer_focus",
+    "neovitae:rune_2_acceleration",
+    "neovitae:rune_2_capacity",
+    "neovitae:rune_2_capacity_augmented",
+    "neovitae:rune_2_charging",
+    "neovitae:rune_2_dislocation",
+    "neovitae:rune_2_efficiency",
+    "neovitae:rune_2_orb",
+    "neovitae:rune_2_sacrifice",
+    "neovitae:rune_2_sacrifice_self",
+    "neovitae:rune_2_speed",
+    "neovitae:sentient_boots",
+    "neovitae:sentient_helmet",
+    "neovitae:sentient_leggings",
+    "neovitae:sentient_plate",
+    "neovitae:sigil_necromancy",
+    "neovitae:sigil_phantom_bridge",
+    "neovitae:sigil_suppression",
+    "neovitae:sigil_teleposition",
+    "neovitae:simple_key",
+    "neovitae:standard_key",
+    "neovitae:teleposer",
+    "neovitae:teleposer_focus",
+    "ninegates:otherside_core",
+    "ninegates:otherside_seal"
+   ],
+   "texture": "ninegates:textures/overlay/era6.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#32DDEB",
+    "#167981",
+    "#134549"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #3828DCEB, 0.75, 0, 0)"
+   ],
+   "priority": 60
+  },
+  {
+   "id": "itens_era7",
+   "items": [
+    "apothic_enchanting:draconic_endshelf",
+    "apothic_enchanting:ender_library",
+    "apothic_enchanting:endshelf",
+    "apothic_enchanting:infused_breath",
+    "apothic_enchanting:pearl_endshelf",
+    "ars_elemancy:elemancer_bangle",
+    "ars_elemancy:elemancer_boots",
+    "ars_elemancy:elemancer_boots_heavy",
+    "ars_elemancy:elemancer_chestplate",
+    "ars_elemancy:elemancer_essence",
+    "ars_elemancy:elemancer_focus",
+    "ars_elemancy:elemancer_hat",
+    "ars_elemancy:elemancer_helmet",
+    "ars_elemancy:elemancer_hood",
+    "ars_elemancy:elemancer_leggings",
+    "ars_elemancy:elemancer_leggings_heavy",
+    "ars_elemancy:elemancer_pants",
+    "ars_elemancy:elemancer_robes",
+    "ars_elemancy:elemancer_shoes",
+    "ars_elemancy:elemancer_tunic",
+    "cataclysm:gauntlet_of_bulwark",
+    "cataclysm:gauntlet_of_guard",
+    "cataclysm:void_assault_shoulder_weapon",
+    "cataclysm:void_core",
+    "cataclysm:void_forge",
+    "mifa:efficiency_addon_7",
+    "mifa:efficiency_addon_8",
+    "mifa:processing_addon_7",
+    "mifa:processing_addon_8",
+    "mifa:speed_addon_7",
+    "mifa:speed_addon_8",
+    "minecraft:elytra",
+    "neovitae:activation_crystal_divinus",
+    "neovitae:blood_orb_archmage",
+    "neovitae:hellforged_block",
+    "neovitae:hellforged_dust",
+    "neovitae:hellforged_parts",
+    "neovitae:hellforged_resonator",
+    "neovitae:hellforged_sanguine_casing",
+    "neovitae:ingot_hellforged",
+    "neovitae:sigil_damned",
+    "ninegates:end_core",
+    "ninegates:end_seal",
+    "relics:chorus_staff",
+    "relics:clot_of_time",
+    "relics:glitchy_mantle",
+    "relics:kinetic_belt",
+    "relics:midnight_mantle"
+   ],
+   "texture": "ninegates:textures/overlay/era7.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#AD61DD",
+    "#5D3179",
+    "#372145"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #38AA5ADC, 0.75, 0, 0)"
+   ],
+   "priority": 60
+  },
+  {
+   "id": "itens_era8",
+   "items": [
+    "advanced_ae:quantum_boots",
+    "advanced_ae:quantum_chestplate",
+    "advanced_ae:quantum_helmet",
+    "advanced_ae:quantum_leggings",
+    "extendedcrafting:ultimate_auto_table",
+    "extendedcrafting:ultimate_table",
+    "neovitae:blood_orb_transcendent",
+    "ninegates:final_seal"
+   ],
+   "texture": "ninegates:textures/overlay/era8.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#FE619A",
+    "#8C3152",
+    "#4F2132"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #38FF5A96, 0.75, 0, 0)"
+   ],
+   "priority": 60
+  },
+  {
+   "id": "livres",
+   "items": [
+    "ae2:guide",
+    "draconicevolution:info_tablet",
+    "evilcraft:origins_of_darkness",
+    "immersiveengineering:manual",
+    "occultism:dictionary_of_spirits",
+    "powah:book"
+   ],
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#8F82C4",
+    "#4A3F78",
+    "#241C44"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "priority": 60
+  },
+  {
+   "id": "coracao",
+   "items": [
+    "ninegates:gate_heart"
+   ],
+   "texture": "ninegates:textures/overlay/nono.png",
+   "gradientType": "custom",
+   "borderType": "gradient",
+   "gradientColors": [
+    "#FFF0FF",
+    "#AA5ADC",
+    "#28DCEB"
+   ],
+   "backgroundColor": "#F20F0A1D",
+   "vignettes": [
+    "(ellipse, top_middle, #38FF5A96, 0.75, 0, 0)"
+   ],
+   "priority": 70,
+   "specialEffect": "stars"
+  }
+ ]
+}

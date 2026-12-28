@@ -1,0 +1,315 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "nono"
+	group: ""
+	icon: {
+		count: 1
+		id: "ninegates:gate_heart"
+	}
+	id: "630DC802CE153963"
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			id: "5A871484D0FD0E22"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "avaritia:extreme_crafting_table"
+			}
+			tasks: [
+				{
+					id: "03398B3B3D9FCC03"
+					type: "item"
+					item: {
+						count: 1
+						id: "avaritia:extreme_crafting_table"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6BC33F75FE5235F9"
+					type: "xp"
+					xp: 520
+				}
+				{
+					id: "670CE52FBB8DC389"
+					type: "choice"
+					table_id: 2690874801967550522L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"23B7D84970379CA9"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "45A3B32A9358189E"
+			x: 2.5d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "avaritia:neutron_collector"
+			}
+			tasks: [
+				{
+					id: "28D908885321CF2F"
+					type: "item"
+					item: {
+						count: 1
+						id: "avaritia:neutron_collector"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6BE6503531170454"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "35E11549E99976AF"
+					type: "item"
+					item: {
+						count: 1
+						id: "draconicevolution:draconium_dust"
+					}
+					count: 12
+				}
+			]
+			dependencies: [
+				"5A871484D0FD0E22"
+			]
+		}
+		{
+			id: "68CD59CCBD60AEDC"
+			x: 5.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "avaritia:singularity"
+			}
+			tasks: [
+				{
+					id: "615090BFECDC8D2F"
+					type: "item"
+					item: {
+						count: 1
+						id: "avaritia:singularity"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "336341B22BD5319B"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "2E3AF2C9B87635C7"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:netherite_scrap"
+					}
+					count: 2
+				}
+			]
+			dependencies: [
+				"45A3B32A9358189E"
+			]
+		}
+		{
+			id: "586D70994652BE9D"
+			x: 7.5d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "avaritia:infinity_catalyst"
+			}
+			tasks: [
+				{
+					id: "0CB97BBB41A725DA"
+					type: "item"
+					item: {
+						count: 1
+						id: "avaritia:infinity_catalyst"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "77E92D57327A1BCD"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "07B2D4895AFD8845"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					count: 2
+				}
+			]
+			dependencies: [
+				"68CD59CCBD60AEDC"
+			]
+		}
+		{
+			id: "4216B08B15F16344"
+			x: 5.0d
+			y: -2.0d
+			icon: {
+				count: 1
+				id: "draconicevolution:chaos_shard"
+			}
+			tasks: [
+				{
+					id: "5439CF3822F9FD5A"
+					type: "item"
+					item: {
+						count: 1
+						id: "draconicevolution:chaos_shard"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5FB5315E82E54DED"
+					type: "xp"
+					xp: 520
+				}
+				{
+					id: "46D126468F3AFADC"
+					type: "choice"
+					table_id: 2690874801967550522L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"5A871484D0FD0E22"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "16B7085B7CA4105D"
+			x: 9.5d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "avaritia:infinity_ingot"
+			}
+			tasks: [
+				{
+					id: "6ED71E8DFC20E1D3"
+					type: "item"
+					item: {
+						count: 1
+						id: "avaritia:infinity_ingot"
+					}
+					count: 2
+				}
+			]
+			rewards: [
+				{
+					id: "6681CEF5B31C2625"
+					type: "xp"
+					xp: 520
+				}
+				{
+					id: "533269A41A6F58DE"
+					type: "choice"
+					table_id: 2690874801967550522L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"586D70994652BE9D"
+				"4216B08B15F16344"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "04C2DB442221BB30"
+			x: 9.5d
+			y: -3.0d
+			icon: {
+				count: 1
+				id: "twilightforest:hydra_trophy"
+			}
+			tasks: [
+				{
+					id: "142CA427CC241B64"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "0AD1D4A82DB33D2C"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "493DC6D6124B7F6E"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					count: 24
+				}
+			]
+			dependencies: [
+				"4216B08B15F16344"
+			]
+		}
+		{
+			id: "7F2919F24D9082D0"
+			x: 12.5d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "ninegates:gate_heart"
+			}
+			tasks: [
+				{
+					id: "65351E76C1E73863"
+					type: "item"
+					item: {
+						count: 1
+						id: "ninegates:gate_heart"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "411E6E2068F07A39"
+					type: "xp"
+					xp: 520
+				}
+				{
+					id: "3FD306CACAD2DA9B"
+					type: "choice"
+					table_id: 2690874801967550522L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"16B7085B7CA4105D"
+				"04C2DB442221BB30"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+	]
+}

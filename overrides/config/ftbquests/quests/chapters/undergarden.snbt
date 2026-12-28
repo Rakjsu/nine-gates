@@ -1,0 +1,626 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "undergarden"
+	group: ""
+	icon: {
+		count: 1
+		id: "ninegates:undergarden_core"
+	}
+	id: "0D186B731CBF2283"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7D767DF39F857C45"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "undergarden:catalyst"
+			}
+			tasks: [
+				{
+					id: "397FBDE74232B785"
+					type: "dimension"
+					dimension: "undergarden:undergarden"
+				}
+			]
+			rewards: [
+				{
+					id: "5256AF7CA2330D0B"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "7AB1079C0853A5A0"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:pasta_with_meatballs"
+					}
+					count: 2
+				}
+			]
+			dependencies: [
+				"61ACDAE11984E52C"
+			]
+		}
+		{
+			id: "7352E5A278777BF3"
+			x: 2.0d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "undergarden:regalium_crystal"
+			}
+			tasks: [
+				{
+					id: "5CCD498411E58EBC"
+					type: "item"
+					item: {
+						count: 1
+						id: "undergarden:regalium_crystal"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "06E9FD54858D70F5"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "2F731384DD35697E"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:spectral_arrow"
+					}
+					count: 16
+				}
+			]
+			dependencies: [
+				"7D767DF39F857C45"
+			]
+		}
+		{
+			id: "1F996789F8553CEB"
+			x: 2.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "undergarden:froststeel_ingot"
+			}
+			tasks: [
+				{
+					id: "0B970A54316B9F64"
+					type: "item"
+					item: {
+						count: 1
+						id: "undergarden:froststeel_ingot"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "4568F3A5408B2319"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "3D72DFB0EACBB5F6"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:enriched_redstone"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"7D767DF39F857C45"
+			]
+		}
+		{
+			id: "1ED9D18EB78571C5"
+			x: 0.0d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "mekanism:metallurgic_infuser"
+			}
+			tasks: [
+				{
+					id: "5AAE3E470AB74059"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:metallurgic_infuser"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0C01A55B59E11C48"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "40CC0FEB5621278F"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+				}
+			]
+			dependencies: [
+				"7D767DF39F857C45"
+			]
+		}
+		{
+			id: "784205C798DF7FC9"
+			x: 2.0d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "mekanism:basic_control_circuit"
+			}
+			tasks: [
+				{
+					id: "7CF4D4FCED401583"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:basic_control_circuit"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "7DE5EC9EC37D22D4"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "2847E21DFAC0A003"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					count: 8
+				}
+			]
+			dependencies: [
+				"1ED9D18EB78571C5"
+			]
+		}
+		{
+			id: "07735359C38213C3"
+			x: 0.0d
+			y: -3.0d
+			icon: {
+				count: 1
+				id: "theurgy:mercury_crystal"
+			}
+			tasks: [
+				{
+					id: "77933B5C897111AE"
+					type: "item"
+					item: {
+						count: 1
+						id: "theurgy:mercury_crystal"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "7EDA8A577DBA4AB2"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "3939F858DCA14D40"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:pasta_with_meatballs"
+					}
+					count: 2
+				}
+			]
+			dependencies: [
+				"7D767DF39F857C45"
+			]
+		}
+		{
+			id: "599E1FD441C6A30C"
+			x: 4.5d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "ninegates:undergarden_core"
+			}
+			tasks: [
+				{
+					id: "6E77CDDC41FB1A18"
+					type: "item"
+					item: {
+						count: 1
+						id: "ninegates:undergarden_core"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6F2CEFA4E8F38D3C"
+					type: "xp"
+					xp: 280
+				}
+				{
+					id: "7646AC8D1A5ACA19"
+					type: "choice"
+					table_id: 8874384779334906962L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"7352E5A278777BF3"
+				"1F996789F8553CEB"
+				"784205C798DF7FC9"
+				"07735359C38213C3"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "19498D824C0989E8"
+			x: 6.5d
+			y: 2.0d
+			icon: {
+				count: 1
+				id: "mekanism:enrichment_chamber"
+			}
+			tasks: [
+				{
+					id: "1295928467A163A0"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:enrichment_chamber"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3A703C77E673FCCE"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "2D562F3B879BA624"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:spectral_arrow"
+					}
+					count: 16
+				}
+			]
+			dependencies: [
+				"599E1FD441C6A30C"
+			]
+		}
+		{
+			id: "1F6DDC288A2FE707"
+			x: 8.5d
+			y: 2.0d
+			icon: {
+				count: 1
+				id: "mekanism:advanced_control_circuit"
+			}
+			tasks: [
+				{
+					id: "55A35E547E7392C4"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:advanced_control_circuit"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "00CE69EB010C285E"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "4C7C4536F1A82530"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:enriched_redstone"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"19498D824C0989E8"
+			]
+		}
+		{
+			id: "6FAB842B72B3A5AE"
+			x: 6.5d
+			y: -2.0d
+			icon: {
+				count: 1
+				id: "theurgy:incubator"
+			}
+			tasks: [
+				{
+					id: "394CF7A2C5C23BC1"
+					type: "item"
+					item: {
+						count: 1
+						id: "theurgy:incubator"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "01FF1F188C466E3B"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "5BE43BE780DBE8EA"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+				}
+			]
+			dependencies: [
+				"599E1FD441C6A30C"
+			]
+		}
+		{
+			id: "0AAE6FA85CE906A9"
+			x: 8.5d
+			y: -2.0d
+			icon: {
+				count: 1
+				id: "theurgy:purified_gold"
+			}
+			tasks: [
+				{
+					id: "03E0CC65BA99570C"
+					type: "item"
+					item: {
+						count: 1
+						id: "theurgy:purified_gold"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "64906A8F497C829A"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "2760D9D7EAC2BD7C"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					count: 8
+				}
+			]
+			dependencies: [
+				"6FAB842B72B3A5AE"
+			]
+		}
+		{
+			id: "34052BAD0B244265"
+			x: 9.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "ninegates:guardian_trophy"
+			}
+			tasks: [
+				{
+					id: "7C1E83EBF20BFAA0"
+					type: "item"
+					item: {
+						count: 1
+						id: "ninegates:guardian_trophy"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "517DA495497826FB"
+					type: "xp"
+					xp: 280
+				}
+				{
+					id: "4208B51CB2017191"
+					type: "choice"
+					table_id: 8874384779334906962L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"599E1FD441C6A30C"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "430776D48CA7E3C1"
+			x: 11.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "undergarden:forgotten_pickaxe"
+			}
+			tasks: [
+				{
+					id: "709A33C30F0AD58E"
+					type: "item"
+					item: {
+						count: 1
+						id: "undergarden:forgotten_pickaxe"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7DD4AE913EB26D26"
+					type: "xp"
+					xp: 280
+				}
+				{
+					id: "42BC47555DD8F370"
+					type: "choice"
+					table_id: 8874384779334906962L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"34052BAD0B244265"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "6C9D127068CC7256"
+			x: 13.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "undergarden:infuser"
+			}
+			tasks: [
+				{
+					id: "2D1195B1E0464146"
+					type: "item"
+					item: {
+						count: 1
+						id: "undergarden:infuser"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "524D5FACCD1F4AF0"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "11A9F3E00B9F8E0D"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:pasta_with_meatballs"
+					}
+					count: 2
+				}
+			]
+			dependencies: [
+				"430776D48CA7E3C1"
+			]
+		}
+		{
+			id: "23C49DF7DC975627"
+			x: 15.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "undergarden:utherium_crystal"
+			}
+			tasks: [
+				{
+					id: "619E1C873779D4D1"
+					type: "item"
+					item: {
+						count: 1
+						id: "undergarden:utherium_crystal"
+					}
+					count: 12
+				}
+			]
+			rewards: [
+				{
+					id: "05B17CCA455B3A72"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "54E7C51E5EF381E2"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:spectral_arrow"
+					}
+					count: 16
+				}
+			]
+			dependencies: [
+				"6C9D127068CC7256"
+			]
+		}
+		{
+			id: "163AA28FAC53B7ED"
+			x: 17.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "ninegates:aether_seal"
+			}
+			tasks: [
+				{
+					id: "00656139CD38AAEF"
+					type: "item"
+					item: {
+						count: 1
+						id: "ninegates:aether_seal"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "440CDCFAC2C7B207"
+					type: "xp"
+					xp: 280
+				}
+				{
+					id: "27D38C05CA56EFF7"
+					type: "choice"
+					table_id: 8874384779334906962L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"23C49DF7DC975627"
+				"1F6DDC288A2FE707"
+				"0AAE6FA85CE906A9"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+	]
+}

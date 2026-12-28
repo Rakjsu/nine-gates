@@ -1,0 +1,663 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "avaritia"
+	group: "39FAB863C9772799"
+	icon: {
+		count: 1
+		id: "avaritia:singularity"
+	}
+	id: "702D299CD49ABF5B"
+	order_index: 22
+	quest_links: [ ]
+	quests: [
+		{
+			id: "0116DA10BD8C7230"
+			x: 0.0d
+			y: -2.25d
+			icon: {
+				count: 1
+				id: "extendedcrafting:pedestal"
+			}
+			tasks: [
+				{
+					id: "214E3C3D28EAA628"
+					type: "item"
+					item: {
+						count: 1
+						id: "extendedcrafting:pedestal"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "4A3924C6A95AA212"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "6775FBFEAEF4B549"
+					type: "choice"
+					table_id: 3623651113321104102L
+					exclude_from_claim_all: true
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "1A2F9F80E15182FA"
+			x: 0.0d
+			y: 0.5d
+			icon: {
+				count: 1
+				id: "extendedcrafting:basic_table"
+			}
+			tasks: [
+				{
+					id: "2C9EE1B4A53F6AFA"
+					type: "item"
+					item: {
+						count: 1
+						id: "extendedcrafting:basic_table"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4591768BFC058FF2"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "41D1A271A4CBA5C8"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:quartz"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"737B5706866AFACF"
+			]
+		}
+		{
+			id: "0B451594A800372C"
+			x: 2.0d
+			y: 0.5d
+			icon: {
+				count: 1
+				id: "extendedcrafting:advanced_table"
+			}
+			tasks: [
+				{
+					id: "3A2FBAE22E2E532A"
+					type: "item"
+					item: {
+						count: 1
+						id: "extendedcrafting:advanced_table"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "418120C7FE682972"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "51A4B3CBE309F54A"
+					type: "item"
+					item: {
+						count: 1
+						id: "immersiveengineering:wire_copper"
+					}
+					count: 8
+				}
+			]
+			dependencies: [
+				"1A2F9F80E15182FA"
+				"164069148918A3AE"
+			]
+		}
+		{
+			id: "0F83367496740139"
+			x: 4.0d
+			y: 0.5d
+			icon: {
+				count: 1
+				id: "extendedcrafting:elite_table"
+			}
+			tasks: [
+				{
+					id: "6AF0F81096B3F052"
+					type: "item"
+					item: {
+						count: 1
+						id: "extendedcrafting:elite_table"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1011F85B069F5A43"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "1718A8DBF66E0E35"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:enriched_carbon"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"0B451594A800372C"
+				"163AA28FAC53B7ED"
+			]
+		}
+		{
+			id: "40F88F6F86703EF7"
+			x: 6.0d
+			y: -0.75d
+			icon: {
+				count: 1
+				id: "extendedcrafting:elite_auto_table"
+			}
+			tasks: [
+				{
+					id: "7610D57F63D37B47"
+					type: "item"
+					item: {
+						count: 1
+						id: "extendedcrafting:elite_auto_table"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6BA4DFB987C9F0A5"
+					type: "xp"
+					xp: 95
+				}
+				{
+					id: "457D1CC2D8B8547A"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:upgrade_speed"
+					}
+				}
+			]
+			dependencies: [
+				"0F83367496740139"
+				"1B04BA1C1D3CC56D"
+			]
+		}
+		{
+			id: "24A404CAA81668EA"
+			x: 2.0d
+			y: -2.25d
+			icon: {
+				count: 1
+				id: "extendedcrafting:compressor"
+			}
+			tasks: [
+				{
+					id: "6C9343D5A0595F6F"
+					type: "item"
+					item: {
+						count: 1
+						id: "extendedcrafting:compressor"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "787977D53181E529"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "7DA660C6A14CD4C6"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:electron_tube"
+					}
+					count: 2
+				}
+			]
+			dependencies: [
+				"0116DA10BD8C7230"
+				"737B5706866AFACF"
+			]
+		}
+		{
+			id: "49B469D377D33F3A"
+			x: 6.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "avaritia:diamond_lattice"
+			}
+			tasks: [
+				{
+					id: "6F116D9F59D7314E"
+					type: "item"
+					item: {
+						count: 1
+						id: "avaritia:diamond_lattice"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "66B283213C4A9BA7"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "2448570D85B04D77"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					count: 24
+				}
+			]
+			dependencies: [
+				"0F83367496740139"
+				"23B7D84970379CA9"
+			]
+		}
+		{
+			id: "4B91FD7A8CF469C5"
+			x: 8.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "avaritia:extreme_crafting_table"
+			}
+			tasks: [
+				{
+					id: "3FC89149277773EE"
+					type: "item"
+					item: {
+						count: 1
+						id: "avaritia:extreme_crafting_table"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "62464AE119FFBB4F"
+					type: "xp"
+					xp: 520
+				}
+				{
+					id: "0F2FCA2B25B8025E"
+					type: "choice"
+					table_id: 2690874801967550522L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"49B469D377D33F3A"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "6980732F71ADE83E"
+			x: 10.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "avaritia:neutron_collector"
+			}
+			tasks: [
+				{
+					id: "1322636C5B2B2ECE"
+					type: "item"
+					item: {
+						count: 1
+						id: "avaritia:neutron_collector"
+					}
+					count: 2
+				}
+			]
+			rewards: [
+				{
+					id: "0A5253A589976E40"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "1983F77D796DA51E"
+					type: "item"
+					item: {
+						count: 1
+						id: "draconicevolution:draconium_dust"
+					}
+					count: 16
+				}
+			]
+			dependencies: [
+				"4B91FD7A8CF469C5"
+			]
+		}
+		{
+			id: "08810D89A608120D"
+			x: 12.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "avaritia:neutron_ingot"
+			}
+			tasks: [
+				{
+					id: "091F4D36AADDA1BA"
+					type: "item"
+					item: {
+						count: 1
+						id: "avaritia:neutron_ingot"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "73F8AC232B8FD51A"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "48A213A71DF7371F"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:netherite_scrap"
+					}
+					count: 2
+				}
+			]
+			dependencies: [
+				"6980732F71ADE83E"
+			]
+		}
+		{
+			id: "36734F96D15D46D7"
+			x: 14.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "avaritia:neutron_compressor"
+			}
+			tasks: [
+				{
+					id: "0152406001CAAD1D"
+					type: "item"
+					item: {
+						count: 1
+						id: "avaritia:neutron_compressor"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "186AA6270E08A30C"
+					type: "xp"
+					xp: 520
+				}
+				{
+					id: "118C2907A597F07B"
+					type: "choice"
+					table_id: 2690874801967550522L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"08810D89A608120D"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "7A202F930E41A2F6"
+			x: 16.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "avaritia:singularity"
+			}
+			tasks: [
+				{
+					id: "15034CEBB3C15C66"
+					type: "item"
+					item: {
+						count: 1
+						id: "avaritia:singularity"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "45020A03580A2B56"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "00144BB72FA8D36F"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					count: 6
+				}
+			]
+			dependencies: [
+				"36734F96D15D46D7"
+			]
+		}
+		{
+			id: "7A352451F25822C9"
+			x: 18.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "avaritia:infinity_catalyst"
+			}
+			tasks: [
+				{
+					id: "39BBDD96AF5A2A5E"
+					type: "item"
+					item: {
+						count: 1
+						id: "avaritia:infinity_catalyst"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5530D136784824D4"
+					type: "xp"
+					xp: 520
+				}
+				{
+					id: "6066BF31951F074C"
+					type: "choice"
+					table_id: 2690874801967550522L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"7A202F930E41A2F6"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "02F134F437576748"
+			x: 20.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "avaritia:infinity_ingot"
+			}
+			tasks: [
+				{
+					id: "1686519A48F11F45"
+					type: "item"
+					item: {
+						count: 1
+						id: "avaritia:infinity_ingot"
+					}
+					count: 2
+				}
+			]
+			rewards: [
+				{
+					id: "210DC9033E86F90A"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "1598695FA1B6C0BC"
+					type: "item"
+					item: {
+						count: 1
+						id: "avaritia:neutron_pile"
+					}
+					count: 2
+				}
+			]
+			dependencies: [
+				"7A352451F25822C9"
+			]
+		}
+		{
+			id: "7F93B15929F3025F"
+			x: 22.0d
+			y: 0.75d
+			icon: {
+				count: 1
+				id: "avaritia:infinity_pickaxe"
+			}
+			tasks: [
+				{
+					id: "7FAEACB9B7015583"
+					type: "item"
+					item: {
+						count: 1
+						id: "avaritia:infinity_pickaxe"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "29A3AEC510D3CCD6"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "26CD73DB1CB79539"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					count: 24
+				}
+			]
+			dependencies: [
+				"02F134F437576748"
+			]
+		}
+		{
+			id: "2880CBFA9FE522B2"
+			x: 24.0d
+			y: 0.75d
+			icon: {
+				count: 1
+				id: "avaritia:infinity_sword"
+			}
+			tasks: [
+				{
+					id: "5EAEF48D1F82C627"
+					type: "item"
+					item: {
+						count: 1
+						id: "avaritia:infinity_sword"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "03D3A5DAF9FADF44"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "6C25CBF4A054B6FE"
+					type: "item"
+					item: {
+						count: 1
+						id: "draconicevolution:draconium_dust"
+					}
+					count: 16
+				}
+			]
+			dependencies: [
+				"7F93B15929F3025F"
+			]
+		}
+		{
+			id: "5C76CBCC4FA7FFDE"
+			x: 22.0d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "avaritia:infinity_chestplate"
+			}
+			tasks: [
+				{
+					id: "49891A22B2E97709"
+					type: "item"
+					item: {
+						count: 1
+						id: "avaritia:infinity_chestplate"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7C2E07AA411EF359"
+					type: "xp"
+					xp: 520
+				}
+				{
+					id: "15DA65A3E16BDA1B"
+					type: "choice"
+					table_id: 2690874801967550522L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"02F134F437576748"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+	]
+}

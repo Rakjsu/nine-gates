@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "entries": [
+    "ninegates:lost_eye",
+    "ninegates:magical_eye",
+    "ninegates:nether_eye",
+    "ninegates:guardian_eye",
+    "ninegates:exotic_eye",
+    "ninegates:cryptic_eye",
+    "ninegates:old_eye"
+  ]
+}

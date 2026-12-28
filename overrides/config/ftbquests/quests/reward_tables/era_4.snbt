@@ -1,0 +1,49 @@
+{
+	id: "7B2825F03463F452"
+	loot_size: 1
+	order_index: 3
+	icon: {
+		count: 1
+		id: "minecraft:chest"
+	}
+	rewards: [
+		{
+			id: "1DB8ABA169A2C1E3"
+			item: {
+				count: 1
+				id: "minecraft:golden_apple"
+			}
+			count: 2
+		}
+		{
+			id: "4EDCE1A2D656CAA6"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			count: 5
+		}
+		{
+			id: "73266980ADB6B934"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			count: 24
+		}
+		{
+			id: "3BB4D086A1386DBD"
+			item: {
+				count: 1
+				id: "mekanism:upgrade_speed"
+			}
+		}
+		{
+			id: "49C77E4FFED1FC41"
+			item: {
+				count: 1
+				id: "minecraft:netherite_scrap"
+			}
+		}
+	]
+}

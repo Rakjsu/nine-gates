@@ -1,0 +1,271 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "dyson"
+	group: "39FAB863C9772799"
+	icon: {
+		count: 1
+		id: "dysoncubeproject:ray_receiver_controller"
+	}
+	id: "264C814F2C31824C"
+	order_index: 23
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2B8D37AE9DCF7B6D"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "dysoncubeproject:beam"
+			}
+			tasks: [
+				{
+					id: "52A02AD7809BDB3C"
+					type: "item"
+					item: {
+						count: 1
+						id: "dysoncubeproject:beam"
+					}
+					count: 16
+				}
+			]
+			rewards: [
+				{
+					id: "2A8D8A5DD549D5D6"
+					type: "xp"
+					xp: 520
+				}
+				{
+					id: "3993CE23F28084A2"
+					type: "choice"
+					table_id: 2690874801967550522L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"23B7D84970379CA9"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "6A9B212CE11082E5"
+			x: 2.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "dysoncubeproject:solar_sail"
+			}
+			tasks: [
+				{
+					id: "0C9EFD8A70233D95"
+					type: "item"
+					item: {
+						count: 1
+						id: "dysoncubeproject:solar_sail"
+					}
+					count: 64
+				}
+			]
+			rewards: [
+				{
+					id: "15E69416151487CC"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "43186E57275682B9"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					count: 6
+				}
+			]
+			dependencies: [
+				"2B8D37AE9DCF7B6D"
+			]
+		}
+		{
+			id: "686294161838BB72"
+			x: 4.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "dysoncubeproject:em_railejector_controller"
+			}
+			tasks: [
+				{
+					id: "4E8BE19C9AD0A72B"
+					type: "item"
+					item: {
+						count: 1
+						id: "dysoncubeproject:em_railejector_controller"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "53D4CC248C08745F"
+					type: "xp"
+					xp: 520
+				}
+				{
+					id: "55E8C57D4CF5D4AF"
+					type: "choice"
+					table_id: 2690874801967550522L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"6A9B212CE11082E5"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "3E494050BF7D0308"
+			x: 6.0d
+			y: -0.75d
+			icon: {
+				count: 1
+				id: "dysoncubeproject:solar_sail_package"
+			}
+			tasks: [
+				{
+					id: "7090C0E1305437C7"
+					type: "advancement"
+					advancement: "dysoncubeproject:main/em_railejector_controller/5"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "506964B88DB0A071"
+					type: "xp"
+					xp: 520
+				}
+				{
+					id: "3CF92B2250EAA2B4"
+					type: "choice"
+					table_id: 2690874801967550522L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"686294161838BB72"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "62E182AA0F5FB138"
+			x: 6.0d
+			y: 0.75d
+			icon: {
+				count: 1
+				id: "dysoncubeproject:ray_receiver_controller"
+			}
+			tasks: [
+				{
+					id: "4665257BF908F565"
+					type: "item"
+					item: {
+						count: 1
+						id: "dysoncubeproject:ray_receiver_controller"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4322A72DD94D6724"
+					type: "xp"
+					xp: 520
+				}
+				{
+					id: "3A527B875F7B461A"
+					type: "choice"
+					table_id: 2690874801967550522L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"686294161838BB72"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "3DAC1EBE717E5450"
+			x: 8.0d
+			y: -0.75d
+			icon: {
+				count: 1
+				id: "dysoncubeproject:solar_sail"
+			}
+			tasks: [
+				{
+					id: "179BB92E41910C2F"
+					type: "advancement"
+					advancement: "dysoncubeproject:main/em_railejector_controller/50"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "575A0FECB0422F72"
+					type: "xp"
+					xp: 520
+				}
+				{
+					id: "0479EDF40AC91EBB"
+					type: "choice"
+					table_id: 2690874801967550522L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"3E494050BF7D0308"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "012910D9406414F9"
+			x: 10.0d
+			y: -0.75d
+			icon: {
+				count: 1
+				id: "minecraft:sunflower"
+			}
+			tasks: [
+				{
+					id: "401465C5EED9DB40"
+					type: "advancement"
+					advancement: "dysoncubeproject:main/em_railejector_controller/100"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "78E373290BA68033"
+					type: "xp"
+					xp: 520
+				}
+				{
+					id: "0FDC7E332C1854BB"
+					type: "choice"
+					table_id: 2690874801967550522L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"3DAC1EBE717E5450"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+	]
+}

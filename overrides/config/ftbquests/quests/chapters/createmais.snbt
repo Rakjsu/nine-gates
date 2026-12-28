@@ -1,0 +1,583 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "createmais"
+	group: "39FAB863C9772799"
+	icon: {
+		count: 1
+		id: "createaddition:electric_motor"
+	}
+	id: "1C436D0358F27533"
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1E87D844A530BFEA"
+			x: 0.0d
+			y: -3.75d
+			icon: {
+				count: 1
+				id: "create_connected:parallel_gearbox"
+			}
+			tasks: [
+				{
+					id: "074F5A4AA36DE4FB"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_connected:parallel_gearbox"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "21E94A6AA906E0C9"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "577DCA3D51AA0679"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:fluid_pipe"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "0A3AF44A797AE844"
+			x: 2.0d
+			y: -3.75d
+			icon: {
+				count: 1
+				id: "create_connected:kinetic_battery"
+			}
+			tasks: [
+				{
+					id: "18F70639EADAFC29"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_connected:kinetic_battery"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4CBEDB9697B2F2A3"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "67935506D5C3225F"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:coal"
+					}
+					count: 12
+				}
+			]
+			dependencies: [
+				"1E87D844A530BFEA"
+			]
+		}
+		{
+			id: "4A86E34943CC4562"
+			x: 4.0d
+			y: -4.5d
+			icon: {
+				count: 1
+				id: "create_connected:item_silo"
+			}
+			tasks: [
+				{
+					id: "02F60899EC6C948B"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_connected:item_silo"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7A299896E6129AF3"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "2A0B19DEB8159038"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:shaft"
+					}
+					count: 8
+				}
+			]
+			dependencies: [
+				"0A3AF44A797AE844"
+			]
+		}
+		{
+			id: "17358BBDE6018AFF"
+			x: 4.0d
+			y: -3.0d
+			icon: {
+				count: 1
+				id: "create_connected:fan_splashing_catalyst"
+			}
+			tasks: [
+				{
+					id: "61E4DF642777B5E4"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_connected:fan_splashing_catalyst"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0F09055F7C8172B1"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "451A8E9838C51B27"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:electron_tube"
+					}
+					count: 2
+				}
+			]
+			dependencies: [
+				"0A3AF44A797AE844"
+				"737B5706866AFACF"
+			]
+		}
+		{
+			id: "69F209B833EF4204"
+			x: 0.0d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "create_enchantment_industry:mechanical_grindstone"
+			}
+			tasks: [
+				{
+					id: "3E0F4582C40F25E0"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:mechanical_grindstone"
+					}
+					count: 2
+				}
+			]
+			rewards: [
+				{
+					id: "3A3611AD0B094664"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "387899A8F65C6BAC"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"737B5706866AFACF"
+			]
+		}
+		{
+			id: "57DC501B09B83451"
+			x: 2.0d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "create_enchantment_industry:printer"
+			}
+			tasks: [
+				{
+					id: "6432F497367315F6"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:printer"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3D77AF55C2F7737D"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "5824115FE54240C1"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:golden_sheet"
+					}
+					count: 2
+				}
+			]
+			dependencies: [
+				"69F209B833EF4204"
+			]
+		}
+		{
+			id: "03CF24FFAF24F54A"
+			x: 0.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "createaddition:rolling_mill"
+			}
+			tasks: [
+				{
+					id: "50793F4F7D736A96"
+					type: "item"
+					item: {
+						count: 1
+						id: "createaddition:rolling_mill"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7D00ED00F4D31AA9"
+					type: "xp"
+					xp: 220
+				}
+				{
+					id: "2636B3E82CF651F9"
+					type: "choice"
+					table_id: 164152651572666034L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"164069148918A3AE"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "547BF9DD0201D1E5"
+			x: 2.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "createaddition:alternator"
+			}
+			tasks: [
+				{
+					id: "7EEA8AD7A5FEC3DA"
+					type: "item"
+					item: {
+						count: 1
+						id: "createaddition:alternator"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "12F785C74FBDD564"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "69FAA32183AA1EE3"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:glowstone_dust"
+					}
+					count: 8
+				}
+			]
+			dependencies: [
+				"03CF24FFAF24F54A"
+			]
+		}
+		{
+			id: "08E0607E45F5F23C"
+			x: 4.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "createaddition:electric_motor"
+			}
+			tasks: [
+				{
+					id: "654A176828DFB841"
+					type: "item"
+					item: {
+						count: 1
+						id: "createaddition:electric_motor"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3CE6A41983BC3417"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "589747E4DD17BB92"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					count: 6
+				}
+			]
+			dependencies: [
+				"547BF9DD0201D1E5"
+			]
+		}
+		{
+			id: "6EB35748481EFD9F"
+			x: 4.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "createaddition:modular_accumulator"
+			}
+			tasks: [
+				{
+					id: "57406DC4769A36AD"
+					type: "item"
+					item: {
+						count: 1
+						id: "createaddition:modular_accumulator"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "305FF3810380D13B"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "5C011152186DFB12"
+					type: "item"
+					item: {
+						count: 1
+						id: "immersiveengineering:coal_coke"
+					}
+					count: 6
+				}
+			]
+			dependencies: [
+				"547BF9DD0201D1E5"
+			]
+		}
+		{
+			id: "125690E4A51A8B90"
+			x: 4.0d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "createaddition:tesla_coil"
+			}
+			tasks: [
+				{
+					id: "19927B6A614F7A70"
+					type: "item"
+					item: {
+						count: 1
+						id: "createaddition:tesla_coil"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1EDB46F3F9246713"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "1BD03FAE3FE13F76"
+					type: "item"
+					item: {
+						count: 1
+						id: "immersiveengineering:component_iron"
+					}
+					count: 2
+				}
+			]
+			dependencies: [
+				"547BF9DD0201D1E5"
+			]
+		}
+		{
+			id: "4F934DD53B680AEE"
+			x: 0.0d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "createdieselgenerators:oil_scanner"
+			}
+			tasks: [
+				{
+					id: "541FC8EB2583D40C"
+					type: "item"
+					item: {
+						count: 1
+						id: "createdieselgenerators:oil_scanner"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1E6730334562F457"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "22B8F2C0D5565412"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:quartz"
+					}
+					count: 8
+				}
+			]
+			dependencies: [
+				"164069148918A3AE"
+			]
+		}
+		{
+			id: "7FA560B70D48510F"
+			x: 2.0d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "createdieselgenerators:pumpjack_bearing"
+			}
+			tasks: [
+				{
+					id: "0A6DA50CC4FC835D"
+					type: "item"
+					item: {
+						count: 1
+						id: "createdieselgenerators:pumpjack_bearing"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1D01091851A300DD"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "3A273D4530C81D5C"
+					type: "item"
+					item: {
+						count: 1
+						id: "immersiveengineering:wire_copper"
+					}
+					count: 8
+				}
+			]
+			dependencies: [
+				"4F934DD53B680AEE"
+			]
+		}
+		{
+			id: "664DC38525E659DA"
+			x: 4.0d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "createdieselgenerators:distillation_controller"
+			}
+			tasks: [
+				{
+					id: "65F280A4296CEC70"
+					type: "item"
+					item: {
+						count: 1
+						id: "createdieselgenerators:distillation_controller"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6336C793D0E542F5"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "60EE856A0E56541C"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:glowstone_dust"
+					}
+					count: 8
+				}
+			]
+			dependencies: [
+				"7FA560B70D48510F"
+			]
+		}
+		{
+			id: "1614F9275B16C4D9"
+			x: 6.0d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "createdieselgenerators:diesel_engine"
+			}
+			tasks: [
+				{
+					id: "65B5FB89C13FEEFE"
+					type: "item"
+					item: {
+						count: 1
+						id: "createdieselgenerators:diesel_engine"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "22C7105D4E9111C4"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "1AA154D7BA526536"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					count: 6
+				}
+			]
+			dependencies: [
+				"664DC38525E659DA"
+			]
+		}
+	]
+}

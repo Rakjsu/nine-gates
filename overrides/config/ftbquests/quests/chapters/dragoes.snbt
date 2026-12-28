@@ -1,0 +1,685 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "dragoes"
+	group: "0C3F209E53D9BA76"
+	icon: {
+		count: 1
+		id: "iceandfire:dragonbone"
+	}
+	id: "30468B3047ABA0B6"
+	order_index: 41
+	quest_links: [ ]
+	quests: [
+		{
+			id: "26DC4D57FDF32984"
+			x: 0.0d
+			y: 0.75d
+			icon: {
+				count: 1
+				id: "iceandfire:bestiary"
+			}
+			tasks: [
+				{
+					id: "55582F77BF73BF9B"
+					type: "item"
+					item: {
+						count: 1
+						id: "iceandfire:bestiary"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0E5FDEB8D28B6221"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "5C05A61D422150D3"
+					type: "choice"
+					table_id: 3623651113321104102L
+					exclude_from_claim_all: true
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "1ECC386FAB80D09B"
+			x: 2.0d
+			y: -5.25d
+			icon: {
+				count: 1
+				id: "iceandfire:manuscript"
+			}
+			tasks: [
+				{
+					id: "7DEB99C34A8CDBCB"
+					type: "item"
+					item: {
+						count: 1
+						id: "iceandfire:manuscript"
+					}
+					count: 3
+				}
+			]
+			rewards: [
+				{
+					id: "11F1DCC85EA9A48C"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "7E03FA6DB1CB14D6"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:golden_carrot"
+					}
+					count: 3
+				}
+			]
+			dependencies: [
+				"26DC4D57FDF32984"
+			]
+		}
+		{
+			id: "17C16FFA11FB5113"
+			x: 4.0d
+			y: -6.75d
+			icon: {
+				count: 1
+				id: "iceandfire:silver_ingot"
+			}
+			tasks: [
+				{
+					id: "23B360343F8D33E5"
+					type: "item"
+					item: {
+						count: 1
+						id: "iceandfire:silver_ingot"
+					}
+					count: 8
+				}
+			]
+			rewards: [
+				{
+					id: "3D00D21BF91016F1"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "329F838E48DDB434"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:golden_carrot"
+					}
+					count: 6
+				}
+			]
+			dependencies: [
+				"1ECC386FAB80D09B"
+				"164069148918A3AE"
+			]
+		}
+		{
+			id: "47F869ABFA157B45"
+			x: 2.0d
+			y: 0.75d
+			icon: {
+				count: 1
+				id: "iceandfire:troll_leather_frost"
+			}
+			tasks: [
+				{
+					id: "5E6492A2BBEF0561"
+					type: "advancement"
+					advancement: "iceandfire:iceandfire/kill_troll"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "508E9EA08E708150"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "4D62A7E99D2C3B64"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:arrow"
+					}
+					count: 16
+				}
+			]
+			dependencies: [
+				"26DC4D57FDF32984"
+			]
+		}
+		{
+			id: "2DB81A1FE5744D09"
+			x: 2.0d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "iceandfire:cyclops_eye"
+			}
+			tasks: [
+				{
+					id: "3932114848977089"
+					type: "advancement"
+					advancement: "iceandfire:iceandfire/kill_cyclops"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "02EDAD53260310DC"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "051612637DFF66CC"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					count: 6
+				}
+			]
+			dependencies: [
+				"26DC4D57FDF32984"
+			]
+		}
+		{
+			id: "63CB1EB79F618BCA"
+			x: 2.0d
+			y: 3.75d
+			icon: {
+				count: 1
+				id: "iceandfire:blindfold"
+			}
+			tasks: [
+				{
+					id: "1D9F641AD003692D"
+					type: "item"
+					item: {
+						count: 1
+						id: "iceandfire:blindfold"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3842AEBD5B94A7A3"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "1C9F1F425E01AC4C"
+					type: "item"
+					item: {
+						count: 1
+						id: "waystones:return_scroll"
+					}
+				}
+			]
+			dependencies: [
+				"26DC4D57FDF32984"
+			]
+		}
+		{
+			id: "40AB5349E147E25E"
+			x: 4.0d
+			y: 3.75d
+			icon: {
+				count: 1
+				id: "iceandfire:gorgon_head"
+			}
+			tasks: [
+				{
+					id: "4B15EE1ABAF5AB79"
+					type: "item"
+					item: {
+						count: 1
+						id: "iceandfire:gorgon_head"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "53A13209A6E12E45"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "5E86366A2FA6D60A"
+					type: "item"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					count: 3
+				}
+			]
+			dependencies: [
+				"63CB1EB79F618BCA"
+			]
+		}
+		{
+			id: "395F44DD9764F0BC"
+			x: 2.0d
+			y: 5.25d
+			icon: {
+				count: 1
+				id: "iceandfire:hippogryph_skull"
+			}
+			tasks: [
+				{
+					id: "4B828A3892B2D126"
+					type: "advancement"
+					advancement: "iceandfire:iceandfire/tame_hippogryph"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "4D553DDBDAEAC2E7"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "54AC6166EB6EAE53"
+					type: "item"
+					item: {
+						count: 1
+						id: "supplementaries:bomb"
+					}
+					count: 2
+				}
+			]
+			dependencies: [
+				"26DC4D57FDF32984"
+			]
+		}
+		{
+			id: "5D42FFB58EDF2B5A"
+			x: 2.0d
+			y: 6.75d
+			icon: {
+				count: 1
+				id: "iceandfire:pixie_jar_empty"
+			}
+			tasks: [
+				{
+					id: "29EB3A279EDDC977"
+					type: "item"
+					item: {
+						count: 1
+						id: "iceandfire:pixie_jar_empty"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6E905ABB7487880C"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "089B97CEA62CF576"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"26DC4D57FDF32984"
+			]
+		}
+		{
+			id: "1A0A4EDC8065DFB0"
+			x: 4.0d
+			y: -3.75d
+			icon: {
+				count: 1
+				id: "iceandfire:dragonbone"
+			}
+			tasks: [
+				{
+					id: "7D783E443B09629A"
+					type: "advancement"
+					advancement: "iceandfire:iceandfire/kill_if_dragon"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0AFB3B690BDA37C3"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "23E992FEB047B6CB"
+					type: "choice"
+					table_id: 3623651113321104102L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"1ECC386FAB80D09B"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "6C8771C277E6EF97"
+			x: 6.0d
+			y: -3.75d
+			icon: {
+				count: 1
+				id: "iceandfire:dragonbone"
+			}
+			tasks: [
+				{
+					id: "0E655D0A065BE417"
+					type: "item"
+					item: {
+						count: 1
+						id: "iceandfire:dragonbone"
+					}
+					count: 8
+				}
+			]
+			rewards: [
+				{
+					id: "38817D9C0EB28008"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "47E72BC676BB6B8E"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:golden_carrot"
+					}
+					count: 3
+				}
+			]
+			dependencies: [
+				"1A0A4EDC8065DFB0"
+			]
+		}
+		{
+			id: "0B296099B626A51D"
+			x: 8.0d
+			y: -5.25d
+			icon: {
+				count: 1
+				id: "iceandfire:dragonbone_sword"
+			}
+			tasks: [
+				{
+					id: "6F8C6C9F638D905F"
+					type: "item"
+					item: {
+						count: 1
+						id: "iceandfire:dragonbone_sword"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "65938F2886BFACDE"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "466C82E002F2022A"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:arrow"
+					}
+					count: 16
+				}
+			]
+			dependencies: [
+				"6C8771C277E6EF97"
+			]
+		}
+		{
+			id: "478F3026E085BFA1"
+			x: 8.0d
+			y: -2.25d
+			icon: {
+				count: 1
+				id: "iceandfire:dragon_meal"
+			}
+			tasks: [
+				{
+					id: "671A5D6B7A6A15E3"
+					type: "advancement"
+					advancement: "iceandfire:iceandfire/dragon_egg"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "2593A1A87847718C"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "2FD328386D770980"
+					type: "choice"
+					table_id: 3623651113321104102L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"6C8771C277E6EF97"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "42F46CA560954D80"
+			x: 10.0d
+			y: -2.25d
+			icon: {
+				count: 1
+				id: "iceandfire:dragon_meal"
+			}
+			tasks: [
+				{
+					id: "59835DE7536D8919"
+					type: "item"
+					item: {
+						count: 1
+						id: "iceandfire:dragon_meal"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "67C245006BC882A7"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "6301CAF018BA64C0"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					count: 6
+				}
+			]
+			dependencies: [
+				"478F3026E085BFA1"
+			]
+		}
+		{
+			id: "5C81BCA320B9AF40"
+			x: 12.0d
+			y: -3.75d
+			icon: {
+				count: 1
+				id: "iceandfire:dragon_horn"
+			}
+			tasks: [
+				{
+					id: "3F678DCDA7782E6A"
+					type: "item"
+					item: {
+						count: 1
+						id: "iceandfire:dragon_horn"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2D85EB30B90AEE1C"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "0938C362DB4FE0B8"
+					type: "item"
+					item: {
+						count: 1
+						id: "waystones:return_scroll"
+					}
+				}
+			]
+			dependencies: [
+				"42F46CA560954D80"
+			]
+		}
+		{
+			id: "40D2EDEA674712AA"
+			x: 12.0d
+			y: -2.25d
+			icon: {
+				count: 1
+				id: "iceandfire:dragon_stick"
+			}
+			tasks: [
+				{
+					id: "3E6B75E53C4B2EFC"
+					type: "item"
+					item: {
+						count: 1
+						id: "iceandfire:dragon_stick"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "717F38FC4718F49D"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "4BB6A5C1482F592D"
+					type: "item"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					count: 3
+				}
+			]
+			dependencies: [
+				"42F46CA560954D80"
+			]
+		}
+		{
+			id: "747088E56F56141A"
+			x: 12.0d
+			y: -0.75d
+			icon: {
+				count: 1
+				id: "iceandfire:dragonforge_fire_core_disabled"
+			}
+			tasks: [
+				{
+					id: "0D30AB2A2CA7A303"
+					type: "item"
+					item: {
+						count: 1
+						id: "iceandfire:dragonforge_fire_core_disabled"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "534E9DCFCE46F30B"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "404F928BEAEA6F3F"
+					type: "item"
+					item: {
+						count: 1
+						id: "supplementaries:bomb"
+					}
+					count: 2
+				}
+			]
+			dependencies: [
+				"42F46CA560954D80"
+			]
+		}
+		{
+			id: "114C6A56579560CA"
+			x: 14.0d
+			y: -0.75d
+			icon: {
+				count: 1
+				id: "iceandfire:dragonsteel_fire_ingot"
+			}
+			tasks: [
+				{
+					id: "656F1EA24C7E62BA"
+					type: "item"
+					item: {
+						count: 1
+						id: "iceandfire:dragonsteel_fire_ingot"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6456DE444E4CC844"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "1C85DA8C12BFDDD5"
+					type: "choice"
+					table_id: 3623651113321104102L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"747088E56F56141A"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+	]
+}

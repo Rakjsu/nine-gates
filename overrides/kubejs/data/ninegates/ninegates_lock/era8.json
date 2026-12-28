@@ -1,0 +1,17 @@
+{
+  "era": 8,
+  "mods": [
+    "avaritia",
+    "packagedavaritia",
+    "dysoncubeproject"
+  ],
+  "items": [
+    "extendedcrafting:ultimate_table",
+    "extendedcrafting:ultimate_auto_table",
+    "advanced_ae:quantum_helmet",
+    "advanced_ae:quantum_chestplate",
+    "advanced_ae:quantum_leggings",
+    "advanced_ae:quantum_boots",
+    "neovitae:blood_orb_transcendent"
+  ]
+}

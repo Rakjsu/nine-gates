@@ -1,0 +1,658 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "occultism"
+	group: "3170999D2AD2D7FA"
+	icon: {
+		count: 1
+		id: "occultism:golden_sacrificial_bowl"
+	}
+	id: "1A4314B4B281DC4E"
+	order_index: 33
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2F96B934EFE675C1"
+			x: 0.0d
+			y: -2.0d
+			icon: {
+				count: 1
+				id: "occultism:dictionary_of_spirits"
+			}
+			tasks: [
+				{
+					id: "757DAACE787C3709"
+					type: "item"
+					item: {
+						count: 1
+						id: "occultism:dictionary_of_spirits"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "068B37364B1E7C1F"
+					type: "xp"
+					xp: 220
+				}
+				{
+					id: "48AB5858D367A21F"
+					type: "choice"
+					table_id: 164152651572666034L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"164069148918A3AE"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "57000757B74FEAEA"
+			x: 2.0d
+			y: -2.0d
+			icon: {
+				count: 1
+				id: "occultism:datura"
+			}
+			tasks: [
+				{
+					id: "56080D71929728FA"
+					type: "item"
+					item: {
+						count: 1
+						id: "occultism:datura"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "49DB6A8F9852FD5D"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "140F10BC7B08E3CE"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					count: 6
+				}
+			]
+			dependencies: [
+				"2F96B934EFE675C1"
+			]
+		}
+		{
+			id: "3D54DDB50189D145"
+			x: 4.0d
+			y: -4.5d
+			icon: {
+				count: 1
+				id: "occultism:divination_rod"
+			}
+			tasks: [
+				{
+					id: "2CA96228F036B723"
+					type: "item"
+					item: {
+						count: 1
+						id: "occultism:divination_rod"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3E0E328ABC67262F"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "6695108BCCC46824"
+					type: "item"
+					item: {
+						count: 1
+						id: "naturesaura:gold_powder"
+					}
+					count: 6
+				}
+			]
+			dependencies: [
+				"57000757B74FEAEA"
+			]
+		}
+		{
+			id: "3985386476291FF4"
+			x: 4.0d
+			y: 0.75d
+			icon: {
+				count: 1
+				id: "occultism:spirit_attuned_gem"
+			}
+			tasks: [
+				{
+					id: "3CA25E88C90BE2B9"
+					type: "item"
+					item: {
+						count: 1
+						id: "occultism:spirit_attuned_gem"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "3E448200C870D538"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "0931F284AD98A462"
+					type: "item"
+					item: {
+						count: 1
+						id: "ars_nouveau:water_essence"
+					}
+				}
+			]
+			dependencies: [
+				"57000757B74FEAEA"
+			]
+		}
+		{
+			id: "264121F87E2DDE2D"
+			x: 6.0d
+			y: 0.75d
+			icon: {
+				count: 1
+				id: "occultism:chalk_white"
+			}
+			tasks: [
+				{
+					id: "5A8D5E7CC74C7063"
+					type: "item"
+					item: {
+						count: 1
+						id: "occultism:chalk_white"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "72A7C20F6EEE1EC7"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "1AA848FEAE1EA6E5"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:lapis_lazuli"
+					}
+					count: 16
+				}
+			]
+			dependencies: [
+				"3985386476291FF4"
+			]
+		}
+		{
+			id: "7136CF909F975002"
+			x: 8.0d
+			y: 0.75d
+			icon: {
+				count: 1
+				id: "occultism:golden_sacrificial_bowl"
+			}
+			tasks: [
+				{
+					id: "1A22D1D5355E00D3"
+					type: "item"
+					item: {
+						count: 1
+						id: "occultism:golden_sacrificial_bowl"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1FA48878B7A7E594"
+					type: "xp"
+					xp: 220
+				}
+				{
+					id: "294D55A60D788857"
+					type: "choice"
+					table_id: 164152651572666034L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"264121F87E2DDE2D"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "5470646EE09F0523"
+			x: 10.0d
+			y: 0.75d
+			icon: {
+				count: 1
+				id: "occultism:book_of_binding_bound_foliot"
+			}
+			tasks: [
+				{
+					id: "2FDDF4D962D74CD6"
+					type: "item"
+					item: {
+						count: 1
+						id: "occultism:book_of_binding_bound_foliot"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6B8186C4AB8B1C39"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "5EDE8DD82B7FD62B"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:amethyst_shard"
+					}
+					count: 16
+				}
+			]
+			dependencies: [
+				"7136CF909F975002"
+			]
+		}
+		{
+			id: "38D9113D40C923C2"
+			x: 12.0d
+			y: -3.0d
+			icon: {
+				count: 1
+				id: "occultism:book_of_calling_foliot_lumberjack"
+			}
+			tasks: [
+				{
+					id: "2AAC89A4BA0503B3"
+					type: "item"
+					item: {
+						count: 1
+						id: "occultism:book_of_calling_foliot_lumberjack"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2FFF62BD114ACE50"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "117079AA32E7877E"
+					type: "item"
+					item: {
+						count: 1
+						id: "occultism:large_candle"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"5470646EE09F0523"
+			]
+		}
+		{
+			id: "056B85AA8C101528"
+			x: 12.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "occultism:infused_pickaxe"
+			}
+			tasks: [
+				{
+					id: "1A9CC83D968958F5"
+					type: "item"
+					item: {
+						count: 1
+						id: "occultism:infused_pickaxe"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5854086671499C60"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "1BA02F32A5F0F6C6"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					count: 6
+				}
+			]
+			dependencies: [
+				"5470646EE09F0523"
+			]
+		}
+		{
+			id: "5C1F4D5293E60507"
+			x: 12.0d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "occultism:otherworld_goggles"
+			}
+			tasks: [
+				{
+					id: "3855EEF34920561E"
+					type: "item"
+					item: {
+						count: 1
+						id: "occultism:otherworld_goggles"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "37BAC393512B0DB2"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "11A77F47BF2FD258"
+					type: "item"
+					item: {
+						count: 1
+						id: "naturesaura:gold_powder"
+					}
+					count: 6
+				}
+			]
+			dependencies: [
+				"5470646EE09F0523"
+			]
+		}
+		{
+			id: "7A091822DAFBCCE0"
+			x: 14.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "occultism:iesnium_ingot"
+			}
+			tasks: [
+				{
+					id: "2B89C2F45E8AE448"
+					type: "item"
+					item: {
+						count: 1
+						id: "occultism:iesnium_ingot"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "28FBFE89FC9C8C71"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "0AAA0F0D26D6ADE9"
+					type: "item"
+					item: {
+						count: 1
+						id: "ars_nouveau:water_essence"
+					}
+				}
+			]
+			dependencies: [
+				"056B85AA8C101528"
+			]
+		}
+		{
+			id: "42C221A8D97D5215"
+			x: 16.0d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "occultism:storage_controller"
+			}
+			tasks: [
+				{
+					id: "3DCCCE30735F6A13"
+					type: "item"
+					item: {
+						count: 1
+						id: "occultism:storage_controller"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "51B21580123B06BB"
+					type: "xp"
+					xp: 220
+				}
+				{
+					id: "56E9C695DE6C8A1D"
+					type: "choice"
+					table_id: 164152651572666034L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"7A091822DAFBCCE0"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "04E1A35102AD4DA7"
+			x: 18.0d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "occultism:storage_remote"
+			}
+			tasks: [
+				{
+					id: "41CC8258AE73E478"
+					type: "item"
+					item: {
+						count: 1
+						id: "occultism:storage_remote"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "049CDA8F22CAE27E"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "258808C45CCA5569"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:lapis_lazuli"
+					}
+					count: 16
+				}
+			]
+			dependencies: [
+				"42C221A8D97D5215"
+			]
+		}
+		{
+			id: "3AD54717D866A7F9"
+			x: 16.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "occultism:book_of_binding_bound_djinni"
+			}
+			tasks: [
+				{
+					id: "457D9D4FE0BCC2DD"
+					type: "item"
+					item: {
+						count: 1
+						id: "occultism:book_of_binding_bound_djinni"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2FC5C6A5A80898E6"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "41DC607706BD60B7"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:amethyst_shard"
+					}
+					count: 16
+				}
+			]
+			dependencies: [
+				"7A091822DAFBCCE0"
+			]
+		}
+		{
+			id: "49F3E188DDFD9335"
+			x: 18.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "occultism:dimensional_mineshaft"
+			}
+			tasks: [
+				{
+					id: "3CAB77BF3E7D6049"
+					type: "item"
+					item: {
+						count: 1
+						id: "occultism:dimensional_mineshaft"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2EDB3D18B47E430E"
+					type: "xp"
+					xp: 220
+				}
+				{
+					id: "2D50F4D1F04ACD53"
+					type: "choice"
+					table_id: 164152651572666034L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"3AD54717D866A7F9"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "2D550EC58F25873A"
+			x: 18.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "occultism:soul_gem"
+			}
+			tasks: [
+				{
+					id: "3FD052047C2631C9"
+					type: "item"
+					item: {
+						count: 1
+						id: "occultism:soul_gem"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1D20CFD19E0AE266"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2379091DEDE0AA69"
+					type: "item"
+					item: {
+						count: 1
+						id: "occultism:large_candle"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"3AD54717D866A7F9"
+			]
+		}
+		{
+			id: "70701F6A3097D0B3"
+			x: 18.0d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "occultism:familiar_ring"
+			}
+			tasks: [
+				{
+					id: "2AAF1355ADF022BC"
+					type: "item"
+					item: {
+						count: 1
+						id: "occultism:familiar_ring"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "163029A1A7376502"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "49BB63E4FEA394A5"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					count: 6
+				}
+			]
+			dependencies: [
+				"3AD54717D866A7F9"
+			]
+		}
+	]
+}

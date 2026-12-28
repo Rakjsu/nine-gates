@@ -1,0 +1,22 @@
+{
+  "death.attack.dehydrate": "%1$s murió de sed",
+  "death.attack.dehydrate.player": "%1$s murió de sed mientras luchaba contra %2$s",
+  "item.thirst.wooden_water_bowl": "Cuenco de madera con agua",
+  "item.thirst.terracotta_water_bowl": "Cuenco de terracota con agua",
+  "item.thirst.terracotta_bowl": "Cuenco de terracota",
+  "item.thirst.clay_bowl": "Cuenco de arcilla",
+  "itemGroup.thirst": "Thirst was Taken",
+  "thirst.purity.dirty": "Sucia",
+  "thirst.purity.slightly_dirty": "Algo sucia",
+  "thirst.purity.acceptable": "Aceptable",
+  "thirst.purity.purified": "Purificada",
+  "block.thirst.sand_filter": "Filtro de arena",
+  "thirst.ponder.sand_filter.header": "Purificar agua con un filtro de arena",
+  "thirst.ponder.sand_filter.text_1": "El filtro de arena mejora en un nivel el agua bombeada a través de él",
+  "thirst.ponder.sand_filter.text_2": "El agua sucia entra bombeada por arriba...",
+  "thirst.ponder.sand_filter.text_3": "y el agua purificada sale bombeada por abajo",
+  "command.thirst.query": "Sed actual: %1$s, saciedad actual: %2$s",
+  "command.thirst.set": "sed fijada en %1$s, saciedad fijada en %2$s",
+  "command.thirst.enable": "Sed activada para %1$s",
+  "command.thirst.disable": "Sed desactivada para %1$s"
+}

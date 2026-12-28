@@ -1,0 +1,509 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "feras"
+	group: "0C3F209E53D9BA76"
+	icon: {
+		count: 1
+		id: "cataclysm:ignitium_ingot"
+	}
+	id: "050AF7FB0D19C1C9"
+	order_index: 43
+	quest_links: [ ]
+	quests: [
+		{
+			id: "16B8E1637DF7D904"
+			x: 0.0d
+			y: -3.0d
+			icon: {
+				count: 1
+				id: "mutantmonsters:hulk_hammer"
+			}
+			tasks: [
+				{
+					id: "5993A0A5B84D6AC0"
+					type: "kill"
+					entity: "mutantmonsters:mutant_zombie"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "2662BE8F985BA652"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "1E7E84A88867B673"
+					type: "choice"
+					table_id: 3623651113321104102L
+					exclude_from_claim_all: true
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "10DF216E56E49763"
+			x: 0.0d
+			y: -0.75d
+			icon: {
+				count: 1
+				id: "mutantmonsters:mutant_skeleton_skull"
+			}
+			tasks: [
+				{
+					id: "513E1225DF078FFF"
+					type: "kill"
+					entity: "mutantmonsters:mutant_skeleton"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "31EC2D89E7AE2BEF"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "7466B832BCA092E8"
+					type: "item"
+					item: {
+						count: 1
+						id: "supplementaries:bomb"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "07FB2FCF3570D517"
+			x: 2.0d
+			y: -3.0d
+			icon: {
+				count: 1
+				id: "mutantmonsters:creeper_shard"
+			}
+			tasks: [
+				{
+					id: "73D41C25BC652A4D"
+					type: "kill"
+					entity: "mutantmonsters:mutant_creeper"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "45E5BEB455E03F97"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "2A2ED05C1EEAF443"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"16B8E1637DF7D904"
+			]
+		}
+		{
+			id: "37DD385A303B5609"
+			x: 4.0d
+			y: -3.0d
+			icon: {
+				count: 1
+				id: "mutantmonsters:endersoul_hand"
+			}
+			tasks: [
+				{
+					id: "458525D00633A889"
+					type: "kill"
+					entity: "mutantmonsters:mutant_enderman"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "1F582E7B9A1A5E48"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "767056ED4B5713B7"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:golden_carrot"
+					}
+					count: 3
+				}
+			]
+			dependencies: [
+				"07FB2FCF3570D517"
+			]
+		}
+		{
+			id: "2B7963BC159718C1"
+			x: 0.0d
+			y: 2.0d
+			icon: {
+				count: 1
+				id: "mowziesmobs:foliaath_seed"
+			}
+			tasks: [
+				{
+					id: "4BC380782FD99720"
+					type: "kill"
+					entity: "mowziesmobs:foliaath"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "22FF13F8AA9113DF"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "4E1987150C836231"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:arrow"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "605239E9E12DE53D"
+			x: 2.0d
+			y: 0.75d
+			icon: {
+				count: 1
+				id: "mowziesmobs:naga_fang"
+			}
+			tasks: [
+				{
+					id: "04CAD4BA41BFBD07"
+					type: "kill"
+					entity: "mowziesmobs:naga"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "430CB1723E75B923"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "04C8546D18207BAA"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					count: 6
+				}
+			]
+			dependencies: [
+				"2B7963BC159718C1"
+			]
+		}
+		{
+			id: "49DAD3ED468295E5"
+			x: 2.0d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "mowziesmobs:ice_crystal"
+			}
+			tasks: [
+				{
+					id: "6A31AA72BE3D6FA1"
+					type: "kill"
+					entity: "mowziesmobs:frostmaw"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "52F4178B658C1118"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "5B680199BF212964"
+					type: "choice"
+					table_id: 3623651113321104102L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"2B7963BC159718C1"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "0A2B9BF0D6550FE8"
+			x: 4.0d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "mowziesmobs:sol_visage"
+			}
+			tasks: [
+				{
+					id: "145D11AB7C3DBCD3"
+					type: "kill"
+					entity: "mowziesmobs:umvuthi"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "604B4AABE41EDF30"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "14F0A79F385B67BD"
+					type: "item"
+					item: {
+						count: 1
+						id: "waystones:return_scroll"
+					}
+				}
+			]
+			dependencies: [
+				"49DAD3ED468295E5"
+			]
+		}
+		{
+			id: "0ACEADE0ACFBA197"
+			x: 4.0d
+			y: 3.75d
+			icon: {
+				count: 1
+				id: "mowziesmobs:sculptor_staff"
+			}
+			tasks: [
+				{
+					id: "2CF4061FA8DFFA54"
+					type: "item"
+					item: {
+						count: 1
+						id: "mowziesmobs:sculptor_staff"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "007F2BE0FA91DC8B"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "6E168008213C88CB"
+					type: "item"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					count: 3
+				}
+			]
+			dependencies: [
+				"49DAD3ED468295E5"
+			]
+		}
+		{
+			id: "7379CD215E8882DC"
+			x: 6.0d
+			y: -3.0d
+			icon: {
+				count: 1
+				id: "cataclysm:flame_eye"
+			}
+			tasks: [
+				{
+					id: "391B46B94D1E337B"
+					type: "kill"
+					entity: "cataclysm:ignis"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "1F50E802D99D7392"
+					type: "xp"
+					xp: 220
+				}
+				{
+					id: "02B0915E8DD2B923"
+					type: "choice"
+					table_id: 164152651572666034L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"37DD385A303B5609"
+				"164069148918A3AE"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "6D37E6327E620E76"
+			x: 8.0d
+			y: -3.75d
+			icon: {
+				count: 1
+				id: "cataclysm:abyss_eye"
+			}
+			tasks: [
+				{
+					id: "694AB3D6AE80C252"
+					type: "kill"
+					entity: "cataclysm:the_leviathan"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "3EFD22BD830B0028"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "7C56AC3A2353F489"
+					type: "item"
+					item: {
+						count: 1
+						id: "waystones:warp_scroll"
+					}
+				}
+			]
+			dependencies: [
+				"7379CD215E8882DC"
+			]
+		}
+		{
+			id: "71C99E53860F61E5"
+			x: 8.0d
+			y: -2.25d
+			icon: {
+				count: 1
+				id: "cataclysm:cursed_eye"
+			}
+			tasks: [
+				{
+					id: "40B2FDE524F07B42"
+					type: "kill"
+					entity: "cataclysm:maledictus"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "2DC2AADD6C5EEDD6"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "692AC7D1F958E0E3"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:spectral_arrow"
+					}
+					count: 12
+				}
+			]
+			dependencies: [
+				"7379CD215E8882DC"
+			]
+		}
+		{
+			id: "328D1539DA7CF70C"
+			x: 10.0d
+			y: -3.75d
+			icon: {
+				count: 1
+				id: "cataclysm:essence_of_the_storm"
+			}
+			tasks: [
+				{
+					id: "3BE54D4712F04F9D"
+					type: "kill"
+					entity: "cataclysm:scylla"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "7AF9F553EA16FD11"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "497F9A1BC34AD6A2"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:golden_carrot"
+					}
+					count: 6
+				}
+			]
+			dependencies: [
+				"6D37E6327E620E76"
+			]
+		}
+		{
+			id: "111B518FF40FA4B0"
+			x: 12.0d
+			y: -2.25d
+			icon: {
+				count: 1
+				id: "cataclysm:mech_eye"
+			}
+			tasks: [
+				{
+					id: "20E13B1505A74DB7"
+					type: "kill"
+					entity: "cataclysm:the_harbinger"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "1F24FC685A588548"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2D4C997DDEC8932D"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					count: 6
+				}
+			]
+			dependencies: [
+				"71C99E53860F61E5"
+				"328D1539DA7CF70C"
+			]
+		}
+	]
+}

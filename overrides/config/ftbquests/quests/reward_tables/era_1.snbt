@@ -1,0 +1,49 @@
+{
+	id: "3249CB7D177402E6"
+	loot_size: 1
+	order_index: 0
+	icon: {
+		count: 1
+		id: "minecraft:chest"
+	}
+	rewards: [
+		{
+			id: "587BAD076AC6CA1C"
+			item: {
+				count: 1
+				id: "minecraft:golden_apple"
+			}
+		}
+		{
+			id: "159CA052E9B202BD"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			count: 2
+		}
+		{
+			id: "629C59D36A00AA45"
+			item: {
+				count: 1
+				id: "farmersdelight:honey_glazed_ham"
+			}
+			count: 4
+		}
+		{
+			id: "70380D986A458081"
+			item: {
+				count: 1
+				id: "minecraft:ender_pearl"
+			}
+			count: 3
+		}
+		{
+			id: "271A8CAB1A391A9C"
+			item: {
+				count: 1
+				id: "sophisticatedstorage:stack_upgrade_tier_1"
+			}
+		}
+	]
+}

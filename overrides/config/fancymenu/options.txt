@@ -1,0 +1,16 @@
+##[customization]
+
+B:modpack_mode = 'true';
+B:show_customization_overlay = 'false';
+
+##[tutorial]
+
+B:show_welcome_screen = 'false';
+
+##[window]
+
+B:show_custom_window_icon = 'true';
+S:custom_window_icon_16 = '/config/fancymenu/assets/ninegates/icone_16.png';
+S:custom_window_icon_32 = '/config/fancymenu/assets/ninegates/icone_32.png';
+S:custom_window_title = 'Nine Gates';
+

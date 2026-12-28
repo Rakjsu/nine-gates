@@ -1,0 +1,608 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "aequantico"
+	group: "44FB3F8ADE6F9CD4"
+	icon: {
+		count: 1
+		id: "advanced_ae:quantum_core"
+	}
+	id: "47AE0E91BF5E1B17"
+	order_index: 28
+	quest_links: [ ]
+	quests: [
+		{
+			id: "5EA53AEF1090CEC9"
+			x: 0.0d
+			y: 1.0d
+			icon: {
+				count: 1
+				id: "advanced_ae:reaction_chamber"
+			}
+			tasks: [
+				{
+					id: "76B83A336C154A8A"
+					type: "item"
+					item: {
+						count: 1
+						id: "advanced_ae:reaction_chamber"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3893368E4F869B23"
+					type: "xp"
+					xp: 460
+				}
+				{
+					id: "1A645C0146F8694C"
+					type: "choice"
+					table_id: 4109344386741439436L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"0635D2F3981013D8"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "40C700A55A876EE6"
+			x: 2.0d
+			y: -0.75d
+			icon: {
+				count: 1
+				id: "advanced_ae:shattered_singularity"
+			}
+			tasks: [
+				{
+					id: "69766EE98539DB42"
+					type: "item"
+					item: {
+						count: 1
+						id: "advanced_ae:shattered_singularity"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "2795AD545ADC63C3"
+					type: "xp"
+					xp: 110
+				}
+				{
+					id: "06B7D72A02C33DDA"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:fluix_crystal"
+					}
+					count: 8
+				}
+			]
+			dependencies: [
+				"5EA53AEF1090CEC9"
+			]
+		}
+		{
+			id: "4F552BA78B191FBB"
+			x: 4.0d
+			y: -0.75d
+			icon: {
+				count: 1
+				id: "advanced_ae:quantum_infusion_bucket"
+			}
+			tasks: [
+				{
+					id: "464168CC9280A973"
+					type: "item"
+					item: {
+						count: 1
+						id: "advanced_ae:quantum_infusion_bucket"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "609BFF9BA8D03F19"
+					type: "xp"
+					xp: 110
+				}
+				{
+					id: "70A8B29E81B9C576"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:logic_processor"
+					}
+					count: 2
+				}
+			]
+			dependencies: [
+				"40C700A55A876EE6"
+			]
+		}
+		{
+			id: "1A169B48F0A13F26"
+			x: 6.0d
+			y: -0.75d
+			icon: {
+				count: 1
+				id: "advanced_ae:quantum_alloy"
+			}
+			tasks: [
+				{
+					id: "329A0A20308F7F53"
+					type: "item"
+					item: {
+						count: 1
+						id: "advanced_ae:quantum_alloy"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "528A6B7C3132B809"
+					type: "xp"
+					xp: 460
+				}
+				{
+					id: "7B4975229DC3EC44"
+					type: "choice"
+					table_id: 4109344386741439436L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"4F552BA78B191FBB"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "61BD0A4D6EDAD802"
+			x: 8.0d
+			y: -0.75d
+			icon: {
+				count: 1
+				id: "advanced_ae:quantum_processor"
+			}
+			tasks: [
+				{
+					id: "54B3D2B31F90274E"
+					type: "item"
+					item: {
+						count: 1
+						id: "advanced_ae:quantum_processor"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "0E233E6106278D42"
+					type: "xp"
+					xp: 110
+				}
+				{
+					id: "72E90E3F8124ED83"
+					type: "item"
+					item: {
+						count: 1
+						id: "fluxnetworks:flux_dust"
+					}
+					count: 8
+				}
+			]
+			dependencies: [
+				"1A169B48F0A13F26"
+			]
+		}
+		{
+			id: "21B00AE5B1F44F00"
+			x: 10.0d
+			y: -3.0d
+			icon: {
+				count: 1
+				id: "advanced_ae:small_adv_pattern_provider"
+			}
+			tasks: [
+				{
+					id: "6D432FAA63DB0BF8"
+					type: "item"
+					item: {
+						count: 1
+						id: "advanced_ae:small_adv_pattern_provider"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "01C2EDC04ACB0323"
+					type: "xp"
+					xp: 110
+				}
+				{
+					id: "3F0BD27DF0A3C943"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:calculation_processor"
+					}
+					count: 2
+				}
+			]
+			dependencies: [
+				"61BD0A4D6EDAD802"
+			]
+		}
+		{
+			id: "09CF24F205843FEA"
+			x: 12.0d
+			y: -3.0d
+			icon: {
+				count: 1
+				id: "advanced_ae:adv_pattern_encoder"
+			}
+			tasks: [
+				{
+					id: "0CA91876746EFFE0"
+					type: "item"
+					item: {
+						count: 1
+						id: "advanced_ae:adv_pattern_encoder"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6AE52E19811608BE"
+					type: "xp"
+					xp: 110
+				}
+				{
+					id: "4748772BD54EA579"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:advanced_card"
+					}
+				}
+			]
+			dependencies: [
+				"21B00AE5B1F44F00"
+			]
+		}
+		{
+			id: "1D6A8C24F7AF12FE"
+			x: 10.0d
+			y: -0.75d
+			icon: {
+				count: 1
+				id: "advanced_ae:quantum_unit"
+			}
+			tasks: [
+				{
+					id: "490EEE4E855FA906"
+					type: "item"
+					item: {
+						count: 1
+						id: "advanced_ae:quantum_unit"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "14365D3CD2A3A4F1"
+					type: "xp"
+					xp: 110
+				}
+				{
+					id: "7E4C83ACCD8E6327"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:fluix_crystal"
+					}
+					count: 8
+				}
+			]
+			dependencies: [
+				"61BD0A4D6EDAD802"
+			]
+		}
+		{
+			id: "0297B2E5BB165B2D"
+			x: 12.0d
+			y: -0.75d
+			icon: {
+				count: 1
+				id: "advanced_ae:quantum_core"
+			}
+			tasks: [
+				{
+					id: "1DC6F955E5E24782"
+					type: "item"
+					item: {
+						count: 1
+						id: "advanced_ae:quantum_core"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "653180CB6ABE0A0E"
+					type: "xp"
+					xp: 460
+				}
+				{
+					id: "071E5EFC5B25005E"
+					type: "choice"
+					table_id: 4109344386741439436L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"1D6A8C24F7AF12FE"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "47A56ED4E8236D8A"
+			x: 14.0d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "advanced_ae:quantum_structure"
+			}
+			tasks: [
+				{
+					id: "7DDD4B7ED40A136D"
+					type: "item"
+					item: {
+						count: 1
+						id: "advanced_ae:quantum_structure"
+					}
+					count: 16
+				}
+			]
+			rewards: [
+				{
+					id: "26CB1B3117F5F9AC"
+					type: "xp"
+					xp: 110
+				}
+				{
+					id: "123091D69A290B62"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:logic_processor"
+					}
+					count: 2
+				}
+			]
+			dependencies: [
+				"0297B2E5BB165B2D"
+			]
+		}
+		{
+			id: "25C1C4D33EA799EA"
+			x: 14.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "advanced_ae:quantum_crafter"
+			}
+			tasks: [
+				{
+					id: "70A496B8F790DA86"
+					type: "item"
+					item: {
+						count: 1
+						id: "advanced_ae:quantum_crafter"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "26E1F9F6364BB8AA"
+					type: "xp"
+					xp: 460
+				}
+				{
+					id: "6770B7B6AB2FFC95"
+					type: "choice"
+					table_id: 4109344386741439436L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"0297B2E5BB165B2D"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "1C9D40587D76A253"
+			x: 2.0d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "advanced_ae:import_export_bus_part"
+			}
+			tasks: [
+				{
+					id: "7373A2F0CD87B97E"
+					type: "item"
+					item: {
+						count: 1
+						id: "advanced_ae:import_export_bus_part"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6E6F3F939B937237"
+					type: "xp"
+					xp: 110
+				}
+				{
+					id: "44457C49183D539D"
+					type: "item"
+					item: {
+						count: 1
+						id: "fluxnetworks:flux_dust"
+					}
+					count: 8
+				}
+			]
+			dependencies: [
+				"5EA53AEF1090CEC9"
+			]
+		}
+		{
+			id: "39DA574A6147E51E"
+			x: 4.0d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "advanced_ae:throughput_monitor"
+			}
+			tasks: [
+				{
+					id: "3BD9752C18E82F70"
+					type: "item"
+					item: {
+						count: 1
+						id: "advanced_ae:throughput_monitor"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7724AD67B0E91B47"
+					type: "xp"
+					xp: 110
+				}
+				{
+					id: "5173364571BDAAB0"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:calculation_processor"
+					}
+					count: 2
+				}
+			]
+			dependencies: [
+				"1C9D40587D76A253"
+			]
+		}
+		{
+			id: "597983808F75E1F3"
+			x: 10.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "advanced_ae:quantum_upgrade_base"
+			}
+			tasks: [
+				{
+					id: "2627898218FFD72F"
+					type: "item"
+					item: {
+						count: 1
+						id: "advanced_ae:quantum_upgrade_base"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4FBAE6F5A0FAF09A"
+					type: "xp"
+					xp: 110
+				}
+				{
+					id: "43635BFBB4A2DEDC"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:advanced_card"
+					}
+				}
+			]
+			dependencies: [
+				"61BD0A4D6EDAD802"
+			]
+		}
+		{
+			id: "3E77F7392592B357"
+			x: 12.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "advanced_ae:quantum_helmet"
+			}
+			tasks: [
+				{
+					id: "26577D636E4E3056"
+					type: "item"
+					item: {
+						count: 1
+						id: "advanced_ae:quantum_helmet"
+					}
+				}
+				{
+					id: "6D373E887D9FA1E2"
+					type: "item"
+					item: {
+						count: 1
+						id: "advanced_ae:quantum_chestplate"
+					}
+				}
+				{
+					id: "056412895E485A1F"
+					type: "item"
+					item: {
+						count: 1
+						id: "advanced_ae:quantum_leggings"
+					}
+				}
+				{
+					id: "14030A506A7894EC"
+					type: "item"
+					item: {
+						count: 1
+						id: "advanced_ae:quantum_boots"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5379E0B09729D736"
+					type: "xp"
+					xp: 520
+				}
+				{
+					id: "640C46BEC2010A16"
+					type: "choice"
+					table_id: 2690874801967550522L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"597983808F75E1F3"
+				"23B7D84970379CA9"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+	]
+}

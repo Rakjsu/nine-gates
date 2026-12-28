@@ -1,0 +1,585 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "otherside"
+	group: ""
+	icon: {
+		count: 1
+		id: "ninegates:otherside_core"
+	}
+	id: "4B2AE0CBD3016204"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			id: "760BB432AD821DFB"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "deeperdarker:heart_of_the_deep"
+			}
+			tasks: [
+				{
+					id: "001A478A44338E81"
+					type: "item"
+					item: {
+						count: 1
+						id: "deeperdarker:heart_of_the_deep"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "41BD7CDBC0B132DB"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "04A5E2CD2FA8F757"
+					type: "choice"
+					table_id: 2038418549916010121L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"1B04BA1C1D3CC56D"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "4DC3F65F4F3A9435"
+			x: 2.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "deeperdarker:gloomslate"
+			}
+			tasks: [
+				{
+					id: "0CD28E3E4BA3F96C"
+					type: "dimension"
+					dimension: "deeperdarker:otherside"
+				}
+			]
+			rewards: [
+				{
+					id: "32BF7A07CCF17824"
+					type: "xp"
+					xp: 95
+				}
+				{
+					id: "397E85A881137061"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:fluix_crystal"
+					}
+					count: 6
+				}
+			]
+			dependencies: [
+				"760BB432AD821DFB"
+			]
+		}
+		{
+			id: "6BDCD625442F69CE"
+			x: 4.0d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "deeperdarker:resonarium_plate"
+			}
+			tasks: [
+				{
+					id: "754CE03E6C0CAFE4"
+					type: "item"
+					item: {
+						count: 1
+						id: "deeperdarker:resonarium_plate"
+					}
+					count: 2
+				}
+			]
+			rewards: [
+				{
+					id: "6D84A6D61D501ED6"
+					type: "xp"
+					xp: 95
+				}
+				{
+					id: "70DBE0DB5549410A"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+				}
+			]
+			dependencies: [
+				"4DC3F65F4F3A9435"
+			]
+		}
+		{
+			id: "4B34EDAE853FF04C"
+			x: 4.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "deeperdarker:soul_crystal"
+			}
+			tasks: [
+				{
+					id: "1A5B6C95EC5ED75F"
+					type: "item"
+					item: {
+						count: 1
+						id: "deeperdarker:soul_crystal"
+					}
+					count: 2
+				}
+			]
+			rewards: [
+				{
+					id: "5F732FBB0404A67B"
+					type: "xp"
+					xp: 95
+				}
+				{
+					id: "6EE842365CA9DEFA"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					count: 12
+				}
+			]
+			dependencies: [
+				"4DC3F65F4F3A9435"
+			]
+		}
+		{
+			id: "7B301DEB933F0683"
+			x: 2.0d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "oritech:assembler_block"
+			}
+			tasks: [
+				{
+					id: "011AE6E336F35F52"
+					type: "item"
+					item: {
+						count: 1
+						id: "oritech:assembler_block"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "24DF9EAFD047452B"
+					type: "xp"
+					xp: 95
+				}
+				{
+					id: "499507311EC0D3B6"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:netherite_scrap"
+					}
+				}
+			]
+			dependencies: [
+				"4DC3F65F4F3A9435"
+			]
+		}
+		{
+			id: "2BC893330CFD74ED"
+			x: 4.0d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "oritech:processing_unit"
+			}
+			tasks: [
+				{
+					id: "088D986AF808A75A"
+					type: "item"
+					item: {
+						count: 1
+						id: "oritech:processing_unit"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "2E939ECB36B53766"
+					type: "xp"
+					xp: 95
+				}
+				{
+					id: "776E8424E2F40512"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:fluix_crystal"
+					}
+					count: 6
+				}
+			]
+			dependencies: [
+				"7B301DEB933F0683"
+			]
+		}
+		{
+			id: "6D433585E1DBB3C0"
+			x: 2.0d
+			y: -3.0d
+			icon: {
+				count: 1
+				id: "evilcraft:dark_power_gem"
+			}
+			tasks: [
+				{
+					id: "5688D9F9497EB648"
+					type: "item"
+					item: {
+						count: 1
+						id: "evilcraft:dark_power_gem"
+					}
+					count: 2
+				}
+			]
+			rewards: [
+				{
+					id: "6CE3078BF50E33FC"
+					type: "xp"
+					xp: 95
+				}
+				{
+					id: "1FE06976093A794C"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+				}
+			]
+			dependencies: [
+				"4DC3F65F4F3A9435"
+			]
+		}
+		{
+			id: "089F56594B740A7A"
+			x: 6.5d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "ninegates:otherside_core"
+			}
+			tasks: [
+				{
+					id: "2428832DC42D8D2E"
+					type: "item"
+					item: {
+						count: 1
+						id: "ninegates:otherside_core"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "51BC0A22C5E8FCAD"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "22A0CF078F32C6C6"
+					type: "choice"
+					table_id: 2038418549916010121L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"6BDCD625442F69CE"
+				"4B34EDAE853FF04C"
+				"2BC893330CFD74ED"
+				"6D433585E1DBB3C0"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "28BB5E89B0391A51"
+			x: 8.5d
+			y: 2.0d
+			icon: {
+				count: 1
+				id: "oritech:atomic_forge_block"
+			}
+			tasks: [
+				{
+					id: "3297863337394800"
+					type: "item"
+					item: {
+						count: 1
+						id: "oritech:atomic_forge_block"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0D944FE248D9C1B6"
+					type: "xp"
+					xp: 95
+				}
+				{
+					id: "234AB0F47D4224F7"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					count: 12
+				}
+			]
+			dependencies: [
+				"089F56594B740A7A"
+			]
+		}
+		{
+			id: "4DA05D1AEE850547"
+			x: 10.5d
+			y: 2.0d
+			icon: {
+				count: 1
+				id: "oritech:super_ai_chip"
+			}
+			tasks: [
+				{
+					id: "4EC9481C9578CFDF"
+					type: "item"
+					item: {
+						count: 1
+						id: "oritech:super_ai_chip"
+					}
+					count: 8
+				}
+			]
+			rewards: [
+				{
+					id: "57853F81FE91B711"
+					type: "xp"
+					xp: 95
+				}
+				{
+					id: "1FA7A06575AF99A0"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:netherite_scrap"
+					}
+				}
+			]
+			dependencies: [
+				"28BB5E89B0391A51"
+			]
+		}
+		{
+			id: "3ED9C83A9F5B1CE1"
+			x: 8.5d
+			y: -2.0d
+			icon: {
+				count: 1
+				id: "evilcraft:blood_infuser"
+			}
+			tasks: [
+				{
+					id: "2396023D3D5035D0"
+					type: "item"
+					item: {
+						count: 1
+						id: "evilcraft:blood_infuser"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "549DE1BAE41DDEF0"
+					type: "xp"
+					xp: 95
+				}
+				{
+					id: "55CCB4A9FC0AA7B6"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:fluix_crystal"
+					}
+					count: 6
+				}
+			]
+			dependencies: [
+				"089F56594B740A7A"
+			]
+		}
+		{
+			id: "4F5AAA8013177A00"
+			x: 10.5d
+			y: -2.0d
+			icon: {
+				count: 1
+				id: "evilcraft:garmonbozia"
+			}
+			tasks: [
+				{
+					id: "63B76DA487ADE397"
+					type: "item"
+					item: {
+						count: 1
+						id: "evilcraft:garmonbozia"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "545ACD49DE451893"
+					type: "xp"
+					xp: 95
+				}
+				{
+					id: "5664E3264CD8611B"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+				}
+			]
+			dependencies: [
+				"3ED9C83A9F5B1CE1"
+			]
+		}
+		{
+			id: "63A58D348CD2A091"
+			x: 6.5d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "cataclysm:necklace_of_the_desert"
+			}
+			tasks: [
+				{
+					id: "5BFA10335E1BB260"
+					type: "item"
+					item: {
+						count: 1
+						id: "cataclysm:necklace_of_the_desert"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "75F890C03B7B398D"
+					type: "xp"
+					xp: 95
+				}
+				{
+					id: "2B8FC40486201406"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					count: 12
+				}
+			]
+			dependencies: [
+				"4DC3F65F4F3A9435"
+			]
+		}
+		{
+			id: "4C9E2B0B74848D14"
+			x: 9.0d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "cataclysm:remnant_skull"
+			}
+			tasks: [
+				{
+					id: "06C383A65E3E39C8"
+					type: "item"
+					item: {
+						count: 1
+						id: "cataclysm:remnant_skull"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "32BA21154ACE44B7"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "3B03BA29BAD6B825"
+					type: "choice"
+					table_id: 2038418549916010121L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"63A58D348CD2A091"
+				"089F56594B740A7A"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "0635D2F3981013D8"
+			x: 13.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "ninegates:end_seal"
+			}
+			tasks: [
+				{
+					id: "3170768F9EBB925F"
+					type: "item"
+					item: {
+						count: 1
+						id: "ninegates:end_seal"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0C73E9D49A2BC7FF"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "6ECB47817DC58E59"
+					type: "choice"
+					table_id: 2038418549916010121L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"4C9E2B0B74848D14"
+				"4DA05D1AEE850547"
+				"4F5AAA8013177A00"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+	]
+}

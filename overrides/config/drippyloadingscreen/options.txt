@@ -1,0 +1,17 @@
+##[early_loading]
+
+S:early_loading_background_texture_path = '/config/fancymenu/assets/ninegates/janela.png';
+B:early_loading_background_preserve_aspect_ratio = 'true';
+S:early_loading_logo_texture_path = '/config/fancymenu/assets/ninegates/nome.png';
+I:early_loading_logo_width = '292';
+I:early_loading_logo_height = '80';
+I:early_loading_logo_position_offset_x = '-253';
+I:early_loading_logo_position_offset_y = '8';
+S:early_loading_window_title = 'Nine Gates';
+S:early_loading_bar_background_texture_path = '/config/fancymenu/assets/ninegates/barra_vazia.png';
+S:early_loading_bar_progress_texture_path = '/config/fancymenu/assets/ninegates/barra.png';
+I:early_loading_bar_width = '288';
+I:early_loading_bar_height = '12';
+I:early_loading_bar_position_offset_x = '-253';
+I:early_loading_bar_position_offset_y = '-16';
+B:early_loading_hide_logger = 'true';

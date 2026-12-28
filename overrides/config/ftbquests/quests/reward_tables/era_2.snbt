@@ -1,0 +1,49 @@
+{
+	id: "6567C81C5E85B494"
+	loot_size: 1
+	order_index: 1
+	icon: {
+		count: 1
+		id: "minecraft:chest"
+	}
+	rewards: [
+		{
+			id: "7674EADE1FB441A8"
+			item: {
+				count: 1
+				id: "minecraft:golden_apple"
+			}
+		}
+		{
+			id: "0806263820BF1906"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			count: 3
+		}
+		{
+			id: "24C5B56B36426201"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			count: 12
+		}
+		{
+			id: "792388713C9D0CA8"
+			item: {
+				count: 1
+				id: "minecraft:ender_pearl"
+			}
+			count: 4
+		}
+		{
+			id: "1B82C88EF208E4FD"
+			item: {
+				count: 1
+				id: "torchmaster:megatorch"
+			}
+		}
+	]
+}

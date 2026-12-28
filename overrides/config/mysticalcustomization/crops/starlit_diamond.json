@@ -1,0 +1,13 @@
+{
+  "tier": "mysticalagriculture:5",
+  "type": "mysticalagriculture:resource",
+  "ingredient": {
+    "item": "eternal_starlight:starlit_diamond"
+  },
+  "color": "#9E92E2",
+  "textures": {
+    "flower": "mysticalagriculture:block/flower_rock",
+    "essence": "mysticalagriculture:item/essence_diamond",
+    "seeds": "mysticalagriculture:item/mystical_seeds"
+  }
+}

@@ -1,0 +1,651 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "olhos"
+	group: "0C3F209E53D9BA76"
+	icon: {
+		count: 1
+		id: "endrem:old_eye"
+	}
+	id: "052914785140AA16"
+	order_index: 44
+	quest_links: [ ]
+	quests: [
+		{
+			id: "6ED6A2E6DE656AF1"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "endrem:black_eye"
+			}
+			tasks: [
+				{
+					id: "26F53FA67F76E068"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "1FFED962785DA6F2"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "612B613B91F74CDA"
+					type: "choice"
+					table_id: 3623651113321104102L
+					exclude_from_claim_all: true
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "3A299E6129530491"
+			x: 2.5d
+			y: -2.5d
+			icon: {
+				count: 1
+				id: "endrem:lost_eye"
+			}
+			tasks: [
+				{
+					id: "774906C607376EEF"
+					type: "item"
+					item: {
+						count: 1
+						id: "endrem:lost_eye"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0B864B9AE0331FD0"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "221444A1FCCC2F83"
+					type: "choice"
+					table_id: 3623651113321104102L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"6ED6A2E6DE656AF1"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "7F19E1FC4E676B14"
+			x: 4.5d
+			y: -2.5d
+			icon: {
+				count: 1
+				id: "endrem:magical_eye"
+			}
+			tasks: [
+				{
+					id: "2583C43259F5FF3E"
+					type: "item"
+					item: {
+						count: 1
+						id: "endrem:magical_eye"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "638FCF6E5A3020C0"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "14148D7E84AB4147"
+					type: "choice"
+					table_id: 3623651113321104102L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"6ED6A2E6DE656AF1"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "79DE38A84C551CE5"
+			x: 6.5d
+			y: -2.5d
+			icon: {
+				count: 1
+				id: "endrem:nether_eye"
+			}
+			tasks: [
+				{
+					id: "2FF6E6007734288F"
+					type: "item"
+					item: {
+						count: 1
+						id: "endrem:nether_eye"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7D6DB55A8B5A5AC9"
+					type: "xp"
+					xp: 220
+				}
+				{
+					id: "5F3A8CD768191E92"
+					type: "choice"
+					table_id: 164152651572666034L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"6ED6A2E6DE656AF1"
+				"164069148918A3AE"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "3A72E01437A71B6F"
+			x: 8.5d
+			y: -2.5d
+			icon: {
+				count: 1
+				id: "endrem:guardian_eye"
+			}
+			tasks: [
+				{
+					id: "31522FE14B326163"
+					type: "item"
+					item: {
+						count: 1
+						id: "endrem:guardian_eye"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7813A2322F82329A"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "15D99D18446AEA51"
+					type: "choice"
+					table_id: 3623651113321104102L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"6ED6A2E6DE656AF1"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "523DEDAE81F0B01D"
+			x: 2.5d
+			y: -1.0d
+			icon: {
+				count: 1
+				id: "endrem:exotic_eye"
+			}
+			tasks: [
+				{
+					id: "2F83A5E08A85421D"
+					type: "item"
+					item: {
+						count: 1
+						id: "endrem:exotic_eye"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "643FEFD3BC526602"
+					type: "xp"
+					xp: 220
+				}
+				{
+					id: "0084C40DDA179FCB"
+					type: "choice"
+					table_id: 164152651572666034L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"6ED6A2E6DE656AF1"
+				"164069148918A3AE"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "7825B199772B224B"
+			x: 4.5d
+			y: -1.0d
+			icon: {
+				count: 1
+				id: "endrem:cryptic_eye"
+			}
+			tasks: [
+				{
+					id: "7B7643F1C995F49C"
+					type: "item"
+					item: {
+						count: 1
+						id: "endrem:cryptic_eye"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "056CD99433A4F7C2"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "372148CA0F77F4A9"
+					type: "choice"
+					table_id: 3623651113321104102L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"6ED6A2E6DE656AF1"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "47BC4DD53630B9C4"
+			x: 6.5d
+			y: -1.0d
+			icon: {
+				count: 1
+				id: "endrem:old_eye"
+			}
+			tasks: [
+				{
+					id: "3B2082B87D87FC35"
+					type: "item"
+					item: {
+						count: 1
+						id: "endrem:old_eye"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "05FD734498B1418D"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "68F8F179E5F865BD"
+					type: "choice"
+					table_id: 3623651113321104102L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"6ED6A2E6DE656AF1"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "0A7FA630909968F2"
+			x: 8.5d
+			y: -1.0d
+			icon: {
+				count: 1
+				id: "endrem:black_eye"
+			}
+			tasks: [
+				{
+					id: "1CD2FFFF7F7D15E7"
+					type: "item"
+					item: {
+						count: 1
+						id: "endrem:black_eye"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "199BE428B4913CF4"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "61CB53DA17EAA166"
+					type: "item"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					count: 3
+				}
+			]
+			dependencies: [
+				"6ED6A2E6DE656AF1"
+			]
+		}
+		{
+			id: "35C2006E07EAA2A7"
+			x: 2.5d
+			y: 1.0d
+			icon: {
+				count: 1
+				id: "endrem:cold_eye"
+			}
+			tasks: [
+				{
+					id: "11DF4694A12CA8BD"
+					type: "item"
+					item: {
+						count: 1
+						id: "endrem:cold_eye"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "54CE70425DA95F94"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "107B53CB2BF5EFDA"
+					type: "item"
+					item: {
+						count: 1
+						id: "supplementaries:bomb"
+					}
+					count: 2
+				}
+			]
+			dependencies: [
+				"6ED6A2E6DE656AF1"
+			]
+		}
+		{
+			id: "150ED92E4427E61A"
+			x: 4.5d
+			y: 1.0d
+			icon: {
+				count: 1
+				id: "endrem:corrupted_eye"
+			}
+			tasks: [
+				{
+					id: "0575E9A0F2ACBD02"
+					type: "item"
+					item: {
+						count: 1
+						id: "endrem:corrupted_eye"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4548629974091F9B"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "302CE3A5527258E1"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"6ED6A2E6DE656AF1"
+			]
+		}
+		{
+			id: "43169F6D43C4F582"
+			x: 6.5d
+			y: 1.0d
+			icon: {
+				count: 1
+				id: "endrem:rogue_eye"
+			}
+			tasks: [
+				{
+					id: "2D4B6E65AE8B1131"
+					type: "item"
+					item: {
+						count: 1
+						id: "endrem:rogue_eye"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5A90DD6D6C4BC18F"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "337C8F583A144CEA"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:golden_carrot"
+					}
+					count: 3
+				}
+			]
+			dependencies: [
+				"6ED6A2E6DE656AF1"
+			]
+		}
+		{
+			id: "40459388DB005822"
+			x: 8.5d
+			y: 1.0d
+			icon: {
+				count: 1
+				id: "endrem:witch_eye"
+			}
+			tasks: [
+				{
+					id: "30B497FD2C434661"
+					type: "item"
+					item: {
+						count: 1
+						id: "endrem:witch_eye"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "01A5D6BEC50B4BBD"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "5B72345FF954342A"
+					type: "item"
+					item: {
+						count: 1
+						id: "waystones:warp_scroll"
+					}
+				}
+			]
+			dependencies: [
+				"6ED6A2E6DE656AF1"
+				"164069148918A3AE"
+			]
+		}
+		{
+			id: "0A75309BFDB9E7C2"
+			x: 2.5d
+			y: 2.5d
+			icon: {
+				count: 1
+				id: "endrem:evil_eye"
+			}
+			tasks: [
+				{
+					id: "59515785D3D5D36F"
+					type: "item"
+					item: {
+						count: 1
+						id: "endrem:evil_eye"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0ADA14007908D356"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "2C4312A9B6280284"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:arrow"
+					}
+					count: 16
+				}
+			]
+			dependencies: [
+				"6ED6A2E6DE656AF1"
+			]
+		}
+		{
+			id: "0A6B81E0D59DF27F"
+			x: 4.5d
+			y: 2.5d
+			icon: {
+				count: 1
+				id: "endrem:cursed_eye"
+			}
+			tasks: [
+				{
+					id: "2272FF741D8AF7A1"
+					type: "item"
+					item: {
+						count: 1
+						id: "endrem:cursed_eye"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "516D32D145CA5FEF"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "46F56A673543544D"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:spectral_arrow"
+					}
+					count: 12
+				}
+			]
+			dependencies: [
+				"6ED6A2E6DE656AF1"
+				"164069148918A3AE"
+			]
+		}
+		{
+			id: "308AA63BB8833D85"
+			x: 6.5d
+			y: 2.5d
+			icon: {
+				count: 1
+				id: "endrem:wither_eye"
+			}
+			tasks: [
+				{
+					id: "3C6298554DC09734"
+					type: "item"
+					item: {
+						count: 1
+						id: "endrem:wither_eye"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "34F34E17C6425B6F"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "3F023891B8436BF5"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:golden_carrot"
+					}
+					count: 6
+				}
+			]
+			dependencies: [
+				"6ED6A2E6DE656AF1"
+				"164069148918A3AE"
+			]
+		}
+		{
+			id: "084FE414A8AAA0A6"
+			x: 8.5d
+			y: 2.5d
+			icon: {
+				count: 1
+				id: "endrem:undead_eye"
+			}
+			tasks: [
+				{
+					id: "5A0486A2729F5E47"
+					type: "item"
+					item: {
+						count: 1
+						id: "endrem:undead_eye"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "667FD13773FEBD5F"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "70DC294739F7B487"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					count: 6
+				}
+			]
+			dependencies: [
+				"6ED6A2E6DE656AF1"
+				"164069148918A3AE"
+			]
+		}
+	]
+}

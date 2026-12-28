@@ -1,0 +1,3573 @@
+{
+	chapter.0378700474224EC7.title: "Oritech"
+	chapter.050AF7FB0D19C1C9.title: "Fieras y jefes"
+	chapter.052914785140AA16.title: "Ojos del portal"
+	chapter.05878A3B7B41FB1E.title: "Mekanism Generators"
+	chapter.05C1196EDD49942E.title: "Era 5: Aether"
+	chapter.072AD76F6E36092D.title: "Draconic Evolution"
+	chapter.0AB5F3A03ECC1085.title: "Construcción"
+	chapter.0D186B731CBF2283.title: "Era 4: Undergarden"
+	chapter.0DCF4AFAD5186EC9.title: "Empieza aquí"
+	chapter.0DEDD3D51CD1E40B.title: "Theurgy"
+	chapter.0EE43D7262AC2DBA.title: "PneumaticCraft"
+	chapter.18250A75E70383F9.title: "Era 1: Mundo normal"
+	chapter.189371585C7BD132.title: "Mystical Agriculture"
+	chapter.1A4314B4B281DC4E.title: "Occultism"
+	chapter.1B5BC7E772773556.title: "EvilCraft"
+	chapter.1BCB7278C5CD2D7E.title: "Mekanism"
+	chapter.1C436D0358F27533.title: "Create: extras"
+	chapter.1CE2C9B0FEBD93C2.title: "Nature's Aura"
+	chapter.1EBC73D906F17063.title: "Exploración"
+	chapter.22E4EEF5EFF876D5.title: "Pesca"
+	chapter.264C814F2C31824C.title: "Dyson Cube Project"
+	chapter.2D84889B9414629B.title: "Create"
+	chapter.2DFB60AA18DFFD8E.title: "Ender IO"
+	chapter.2EC399AAC6CB1CD8.title: "Ars: extras"
+	chapter.30468B3047ABA0B6.title: "Ice and Fire"
+	chapter.344CBC5F95255846.title: "Better Archeology"
+	chapter.3476FED6994DF165.title: "Iron's Spells"
+	chapter.34E26B00DE95579F.title: "Apotheosis y portales"
+	chapter.36E1118FEB0BD216.title: "Undergarden"
+	chapter.370D03A61E33123E.title: "Applied Energistics 2"
+	chapter.38658BBD98CD29C1.title: "Tubos y cables"
+	chapter.3DB014500D7C4B78.title: "Era 3: Nether"
+	chapter.3F113C456FA570B0.title: "Industrial Foregoing"
+	chapter.469C3955FE8BD300.title: "Powah"
+	chapter.47AE0E91BF5E1B17.title: "Advanced AE"
+	chapter.48ACB4EF1C7076CC.title: "Supervivencia y comodidad"
+	chapter.49928DF6811452F1.title: "Productive Bees"
+	chapter.4ABD170ADB579D24.title: "Just Dire Things"
+	chapter.4B1D9FF5B6FA8C9A.title: "Forbidden and Arcanus"
+	chapter.4B2AE0CBD3016204.title: "Era 6: Otherside"
+	chapter.4C781FB8D2B5D944.title: "Neo Vitae"
+	chapter.52610E7F03A13610.title: "Twilight Forest"
+	chapter.556491080E67683B.title: "Cofres, cajones y mochilas"
+	chapter.5C73554DFD0D15B1.title: "AE2: extras"
+	chapter.5DF89757B7EDB29D.title: "Aether"
+	chapter.5F1754338AEA2431.title: "Immersive Engineering"
+	chapter.630DC802CE153963.title: "Era 8: El Noveno Portal"
+	chapter.669C24881522EE86.title: "Apothic Enchanting"
+	chapter.684C1F97A5F0CDE3.title: "Cocina"
+	chapter.698FA02FF79ACCA1.title: "Deep Aether"
+	chapter.69DF1ACD3E68F2B2.title: "Eternal Starlight"
+	chapter.6B71AFA27C389D7D.title: "Era 2: Bosque Crepuscular"
+	chapter.6CC6A72BBF1CCD81.title: "Relics"
+	chapter.6EBAFB8D8BB64A4C.title: "Extreme Reactors"
+	chapter.702D299CD49ABF5B.title: "Extended Crafting y Avaritia"
+	chapter.797FC2F8DD024834.title: "Ars Nouveau"
+	chapter.7E6BA1E5BEB48CE3.title: "Era 7: End"
+	chapter_group.0C3F209E53D9BA76.title: "Aventura"
+	chapter_group.3170999D2AD2D7FA.title: "Magia"
+	chapter_group.39FAB863C9772799.title: "Tecnología"
+	chapter_group.3C06CA7592CF94C9.title: "Supervivencia y hogar"
+	chapter_group.44FB3F8ADE6F9CD4.title: "Almacenamiento y transporte"
+	quest.0016C122B3A55891.quest_desc: [
+		"Dos gemas iguales y polvo hacen una más pura. La perfecta vale muchas agrietadas."
+	]
+	quest.0016C122B3A55891.quest_subtitle: "Era 1"
+	quest.0024CE79E3D79CDD.quest_desc: [
+		"El mejor antes de los reactores. Quema etileno de la cámara de reacción: el hidrógeno rinde mucho menos."
+	]
+	quest.0024CE79E3D79CDD.quest_subtitle: "Era 4"
+	quest.00442818BD0C9CC8.quest_desc: [
+		"Va al lado de un tanque lleno de agua, con fuego debajo. Más tanque, más agua y más calor: es la mayor fuerza de Create."
+	]
+	quest.00442818BD0C9CC8.quest_subtitle: "Era 1"
+	quest.0044D73E1AD76693.quest_desc: [
+		"Únela a la vara en la mesa: podrá poner bloques en el aire, sin apoyo."
+	]
+	quest.0044D73E1AD76693.quest_subtitle: "Era 1"
+	quest.00675C7D6654E2D7.quest_desc: [
+		"Una tienda que entrega por dron. Marca un cofre y un tanque y paga con esmeraldas o con lo que pida."
+	]
+	quest.00675C7D6654E2D7.quest_subtitle: "Era 4"
+	quest.00B8C1E11FE29287.quest_desc: [
+		"Treinta y seis bloques en un solo clic. No explota: dale uraninita, agua y algo frío para que rinda más."
+	]
+	quest.00B8C1E11FE29287.quest_subtitle: "Era 4"
+	quest.00BECEABB9B10FA9.quest_desc: [
+		"Haz clic en los lados de una máquina para elegir entradas y salidas. Arregla casi cualquier tubo que no funciona."
+	]
+	quest.00BECEABB9B10FA9.quest_subtitle: "Era 4"
+	quest.0116DA10BD8C7230.quest_desc: [
+		"La fabricación combinada: un núcleo en el centro, pedestales alrededor y energía. El objeto central absorbe a los demás."
+	]
+	quest.0116DA10BD8C7230.quest_subtitle: "Era 1"
+	quest.011789A7B1421220.quest_desc: [
+		"Cuatro van en el sello. Las demás hacen el bloque que pide el núcleo de la próxima era."
+	]
+	quest.011789A7B1421220.title: "Gemas de Fuente"
+	quest.012910D9406414F9.quest_desc: [
+		"La esfera entera. Nadie lo pidió, pero alguien tenía que hacerlo."
+	]
+	quest.012910D9406414F9.quest_subtitle: "Era 8"
+	quest.012910D9406414F9.title: "El sol es tuyo"
+	quest.0146E10801F294A8.quest_desc: [
+		"El metal de la primera baba. Sus herramientas aceptan mejoras que enciendes y apagas."
+	]
+	quest.0146E10801F294A8.quest_subtitle: "Era 6"
+	quest.01D20EF1D732B402.quest_desc: [
+		"Los artefactos aparecen en cofres y en campamentos subterráneos. Este da un segundo salto en el aire."
+	]
+	quest.01D20EF1D732B402.quest_subtitle: "Era 1"
+	quest.01EFBB240EC91C83.quest_desc: [
+		"En una plataforma que gira o avanza, cosecha y replanta sola. Tres en un brazo giratorio alimentan la base."
+	]
+	quest.01EFBB240EC91C83.quest_subtitle: "Era 1"
+	quest.01EFE9C2B4382FAB.quest_desc: [
+		"Las gemas caen de criaturas y aparecen en piedras. Cada una da algo distinto a espada, armadura o herramienta."
+	]
+	quest.01EFE9C2B4382FAB.quest_subtitle: "Era 1"
+	quest.01F187C00B38AAEC.quest_desc: [
+		"Andesita con pepitas de hierro o de zinc. Es la base de toda máquina que gira."
+	]
+	quest.01F187C00B38AAEC.title: "Aleación de andesita"
+	quest.0208EAE44B7B12B0.quest_desc: [
+		"Una rueda hidráulica junto a una corriente gira sin parar. Lleva la rotación con ejes hasta las máquinas."
+	]
+	quest.0208EAE44B7B12B0.title: "Fuerza del agua"
+	quest.0212C9595A2607D2.quest_desc: [
+		"Y para el vidrio, liso o de color."
+	]
+	quest.0212C9595A2607D2.quest_subtitle: "Era 1"
+	quest.02367394286DDE26.quest_desc: [
+		"Ponlo en un cofre o una pared de cajones y la red lo ve todo. Dale prioridad para llenarlo primero."
+	]
+	quest.02367394286DDE26.quest_subtitle: "Era 5"
+	quest.023835C938F8D2AD.quest_desc: [
+		"Objetos, líquidos y energía en un solo tubo. Uno por máquina y la pared queda limpia."
+	]
+	quest.023835C938F8D2AD.quest_subtitle: "Era 1"
+	quest.0260E10FF328EEAE.quest_desc: [
+		"La baba del fuego. Cambia bloques de oro y come cosas del Nether."
+	]
+	quest.0260E10FF328EEAE.quest_subtitle: "Era 6"
+	quest.02729C35C03F74B4.quest_desc: [
+		"La armadura sintiente aprende de lo que haces: recibir golpes, correr, minar. Vístela pronto y crece contigo."
+	]
+	quest.02729C35C03F74B4.quest_subtitle: "Era 6"
+	quest.027E2A37C59F9714.quest_desc: [
+		"Del cofre que abre su llave. También se forja: la plantilla de la tormenta, una pieza de skyjade y una Squall Plate en la mesa de herrería."
+	]
+	quest.027E2A37C59F9714.quest_subtitle: "Era 5"
+	quest.028611A9388184E9.quest_desc: [
+		"Cada uno lleva un Núcleo Crepuscular en el centro. Tres abren la mesa 5x5, la mesa del ingeniero y la tiza morada. Dos van en el sello."
+	]
+	quest.028611A9388184E9.title: "Núcleo del Nether"
+	quest.0297B2E5BB165B2D.quest_desc: [
+		"Una computadora que hace varios pedidos a la vez y reparte su memoria entre ellos. El núcleo ya funciona solo: conecta la energía por arriba o por abajo."
+	]
+	quest.0297B2E5BB165B2D.quest_subtitle: "Era 7"
+	quest.02A3137A93B7D3D1.quest_desc: [
+		"Más corazones mientras lo lleves en el cinturón. Cuidado con los cofres que muerden: los mímicos guardan lo mejor."
+	]
+	quest.02A3137A93B7D3D1.quest_subtitle: "Era 1"
+	quest.02E6ECBA0DF610D3.quest_desc: [
+		"Era 5: el altar de infusión en un solo bloque, trabajando solo. Conecta energía y tubos y olvida los pedestales."
+	]
+	quest.02E6ECBA0DF610D3.quest_subtitle: "Era 5"
+	quest.02F134F437576748.quest_desc: [
+		"El metal sin fin. El Corazón de los Nueve Portales va primero; después, el resto es juego."
+	]
+	quest.02F134F437576748.quest_subtitle: "Era 8"
+	quest.02F9F82FD2048165.quest_desc: [
+		"Póntelas y mira una máquina: verás su velocidad y la fuerza que gasta. Si todo se paró, la red está sobrecargada."
+	]
+	quest.02F9F82FD2048165.quest_subtitle: "Era 1"
+	quest.0353683FCE4E8DCF.quest_desc: [
+		"Pasa el ratón por el borde izquierdo del libro y se abre la lista de capítulos. Debajo de las eras hay capítulos que enseñan los mods, y ninguno es obligatorio. La chincheta deja la lista abierta."
+	]
+	quest.0353683FCE4E8DCF.title: "Un capítulo para cada mod"
+	quest.03A9FDA2099336DC.quest_desc: [
+		"Detiene un golpe mortal, como el tótem. Gastado, se recarga en la cámara de imbuición. Hay otros para fuego, caída y ahogo."
+	]
+	quest.03A9FDA2099336DC.quest_subtitle: "Era 3"
+	quest.03BE80610BD316A0.quest_desc: [
+		"Un conjunto poco común y un Invasor muerto. Sube solo si te sobra armadura."
+	]
+	quest.03BE80610BD316A0.quest_subtitle: "Era 1"
+	quest.03BE80610BD316A0.title: "La Ascensión"
+	quest.03CF24FFAF24F54A.quest_desc: [
+		"Aplana metal en varillas y cables. Es el primer paso para unir Create con la electricidad."
+	]
+	quest.03CF24FFAF24F54A.quest_subtitle: "Era 3"
+	quest.04474D80731E4D97.quest_desc: [
+		"Tannin con cuero y luego el secadero: cuero curtido para la ropa de viajero. Las botas suben un bloque sin saltar y admiten más habilidades."
+	]
+	quest.04474D80731E4D97.quest_subtitle: "Era 2"
+	quest.04C2DB442221BB30.quest_desc: [
+		"La última pieza pide otra vez el trofeo de cada jefe: el herrero, la Hidra, la Monstruosidad, el Guardián Olvidado, el Espíritu del Sol, el Remanente Antiguo y el Guardián Ender. Mira qué fácil es ahora."
+	]
+	quest.04C2DB442221BB30.title: "Vuelta de honor"
+	quest.04E1A35102AD4DA7.quest_desc: [
+		"El mismo almacén en tu mano. Vincúlalo al controlador y llévalo en la ranura de accesorio."
+	]
+	quest.04E1A35102AD4DA7.quest_subtitle: "Era 3"
+	quest.056B85AA8C101528.quest_desc: [
+		"Solo él trae entero lo del otro mundo. Usa el fruto o las gafas para ver qué picar."
+	]
+	quest.056B85AA8C101528.quest_subtitle: "Era 3"
+	quest.059EA0EF2F1DD7AA.quest_desc: [
+		"Quien está cerca gana Purity, que baja la infección poco a poco. Sale de los cofres del campamento o de infundir Ancient Root."
+	]
+	quest.059EA0EF2F1DD7AA.quest_subtitle: "Era 4"
+	quest.05B38C3634E4DB63.quest_desc: [
+		"Haz las cinco piezas con gravitita encantada. Con todas puestas, guantes incluidos, saltas mucho más alto y ninguna caída te daña."
+	]
+	quest.05B38C3634E4DB63.quest_subtitle: "Era 5"
+	quest.05B38C3634E4DB63.title: "Desafiando la gravedad"
+	quest.05DA15EC1BC61B4E.quest_desc: [
+		"El metal de este lugar. Sirve para herramientas, armadura y casi toda aleación de aquí."
+	]
+	quest.05DA15EC1BC61B4E.quest_subtitle: "Era 6"
+	quest.05DDFDF141DB7F0A.quest_desc: [
+		"Vuela gastando sangre. Mango, cepillo y puntas cambian la velocidad y el manejo: arma la tuya."
+	]
+	quest.05DDFDF141DB7F0A.quest_subtitle: "Era 6"
+	quest.05E865619283F9A5.quest_desc: [
+		"En una cueva del Bosque nevado, tras el Liche. El primer golpe no puede ser flecha. Tras la furia se cansa: ataca. Vencerlo acaba con el frío del glaciar."
+	]
+	quest.05E865619283F9A5.quest_subtitle: "Era 2"
+	quest.0613FB0393FBADCC.quest_desc: [
+		"Mata con ella y el alma va a un jarro que lleves. El jarro lleno se vuelve semilla de esa criatura."
+	]
+	quest.0613FB0393FBADCC.quest_subtitle: "Era 3"
+	quest.0635D2F3981013D8.quest_desc: [
+		"El cráneo del desierto en el centro de una fábrica entera. Úsalo y se abre el End. Falta poco."
+	]
+	quest.0635D2F3981013D8.title: "El sello del End"
+	quest.063709069A898BB2.quest_desc: [
+		"Vence a diez valquirias del templo y llévale las medallas. Solo entonces aceptará luchar."
+	]
+	quest.063709069A898BB2.title: "Reina de las valquirias"
+	quest.064BF5F330CBC579.quest_desc: [
+		"A veces saca dos peces de una vez. Otros anzuelos hacen otras cosas: el de oro da suerte, por ejemplo."
+	]
+	quest.064BF5F330CBC579.quest_subtitle: "Era 1"
+	quest.06724064C10CF413.quest_desc: [
+		"Cuando llora casi no siente los golpes: la trampa acaba con el llanto. Suelta carminite y lágrimas ardientes."
+	]
+	quest.06724064C10CF413.quest_subtitle: "Era 2"
+	quest.06A7EFE073147CF2.quest_desc: [
+		"El ojo de ender muestra el camino a la fortaleza, pero el portal pide doce ojos distintos. Tus jefes dieron siete; el capítulo Ojos del portal dice dónde están los demás."
+	]
+	quest.06A7EFE073147CF2.title: "El séptimo portal"
+	quest.06C2A35FE9E937FC.quest_desc: [
+		"Junto con la cuenca, hace más aleación de andesita. Sin calor, todavía no hace latón."
+	]
+	quest.06C2A35FE9E937FC.title: "La mezcladora"
+	quest.06C6355C60E9D900.quest_desc: [
+		"El mineral verde que brilla. Es el combustible del reactor y pieza de las máquinas mejores."
+	]
+	quest.06C6355C60E9D900.quest_subtitle: "Era 4"
+	quest.06FBC7AD1C5F4F6D.quest_desc: [
+		"Bonita y peligrosa. Esquiva las rocas grandes y busca mineral donde cayeron."
+	]
+	quest.06FBC7AD1C5F4F6D.quest_subtitle: "Era 6"
+	quest.06FBC7AD1C5F4F6D.title: "Lluvia de meteoros"
+	quest.06FFA0C66798BAF1.quest_desc: [
+		"El enchufe. Conéctale un cable, enciende el reactor en el panel y sale la energía."
+	]
+	quest.06FFA0C66798BAF1.quest_subtitle: "Era 6"
+	quest.07434F225DAD2954.quest_desc: [
+		"Haz clic en el controlador y luego en los cajones. Agachado, cambia entre un cajón y un área entera."
+	]
+	quest.07434F225DAD2954.quest_subtitle: "Era 1"
+	quest.074E5C9E50569011.quest_desc: [
+		"Viste un conjunto entero con poderes y se abre el siguiente nivel de mundo. Tú eliges cuándo subir, con Ctrl+T: todo se vuelve más fuerte, el botín también."
+	]
+	quest.074E5C9E50569011.quest_subtitle: "Era 1"
+	quest.074E5C9E50569011.title: "La Frontera"
+	quest.07735359C38213C3.quest_desc: [
+		"El destilador de Theurgy saca mercurio de plantas, carne o mineral, con calor debajo. Cuatro esquirlas hacen un cristal."
+	]
+	quest.07735359C38213C3.title: "Mercurio"
+	quest.077EC6A9A86765B9.quest_desc: [
+		"Sangre de la Hidra o lágrimas del Ur-Ghast, con hierro, dan el Fiery Ingot. La armadura puede prender fuego a quien te ataque."
+	]
+	quest.077EC6A9A86765B9.quest_subtitle: "Era 2"
+	quest.078503554E3AFA4D.quest_desc: [
+		"El residuo azul del reactor. No lo tires: el reprocesador hace con él el siguiente combustible."
+	]
+	quest.078503554E3AFA4D.quest_subtitle: "Era 6"
+	quest.0798DAC0CFACC826.quest_desc: [
+		"El viento cambia según lo que tenga delante: el agua lava, el fuego ahúma y la lava funde. El mineral triturado rinde más lavado."
+	]
+	quest.0798DAC0CFACC826.quest_subtitle: "Era 1"
+	quest.07FB2FCF3570D517.quest_desc: [
+		"Las explosiones lo curan. Al final se hincha y revienta: corre. Puede dejar un huevo, y la cría estará de tu lado."
+	]
+	quest.07FB2FCF3570D517.quest_subtitle: "Era 1"
+	quest.07FB2FCF3570D517.title: "Creeper Mutante"
+	quest.083EDFBB0951B54E.quest_desc: [
+		"La sirena del acuario. Cuanto más variados los peces y corales alrededor de su roca, más trae del mar."
+	]
+	quest.083EDFBB0951B54E.quest_subtitle: "Era 2"
+	quest.084FE414A8AAA0A6.quest_desc: [
+		"El caballo esqueleto, que llega con la tormenta, a veces deja su alma. Únela a lágrima de ghast, membrana de phantom, hueso y carne podrida."
+	]
+	quest.084FE414A8AAA0A6.quest_subtitle: "Era 3"
+	quest.085458493787DC6B.quest_desc: [
+		"Oro con carbón vegetal y dos polvos. El metal dorado de casi todas las recetas de aquí."
+	]
+	quest.085458493787DC6B.quest_subtitle: "Era 6"
+	quest.08810D89A608120D.quest_desc: [
+		"Polvo y más polvo, prensado en un lingote. Es el metal más pesado que existe."
+	]
+	quest.08810D89A608120D.quest_subtitle: "Era 8"
+	quest.089F56594B740A7A.quest_desc: [
+		"Serán cuatro: la Atomic Forge, el infusor de sangre y dos para el sello. Cada uno lleva un Núcleo del Aether."
+	]
+	quest.089F56594B740A7A.title: "Núcleo del Otherside"
+	quest.089F5AE308FD4BD8.quest_desc: [
+		"Atrapa y suelta cualquier criatura, las veces que quieras. Se forja con un núcleo cuántico."
+	]
+	quest.089F5AE308FD4BD8.quest_subtitle: "Era 6"
+	quest.08E0607E45F5F23C.quest_desc: [
+		"El camino de vuelta: la electricidad se vuelve rotación, a la velocidad que marques. Más rápido gasta más."
+	]
+	quest.08E0607E45F5F23C.quest_subtitle: "Era 3"
+	quest.08EC4A77C651349A.quest_desc: [
+		"La prueba de quien dominó la magia. Pide las esencias y un trozo de la quimera salvaje."
+	]
+	quest.08EC4A77C651349A.quest_subtitle: "Era 4"
+	quest.094C22593BDBD08E.quest_desc: [
+		"La rueda enorme que saca mineral de la veta sin abrir hoyos. Ponla donde dijo la muestra y conéctala a la trituradora."
+	]
+	quest.094C22593BDBD08E.quest_subtitle: "Era 3"
+	quest.094C22593BDBD08E.title: "Excavadora"
+	quest.0961189C2335B3E6.quest_desc: [
+		"Cambia tu propio cuerpo: más vida, más velocidad, más alcance. Investiga antes en las estaciones de al lado."
+	]
+	quest.0961189C2335B3E6.quest_subtitle: "Era 6"
+	quest.099E10F45057E7EE.quest_desc: [
+		"Lo mismo, para estructuras: aldeas, mazmorras, torres y las salas de los jefes de este pack."
+	]
+	quest.099E10F45057E7EE.quest_subtitle: "Era 1"
+	quest.09CD74D4176A21AB.quest_desc: [
+		"Una dimensión fuera del camino principal. Hay portales en ruinas en el mundo normal, y The Gatekeeper espera al lado. La Explorer's Compass encuentra uno."
+	]
+	quest.09CD74D4176A21AB.quest_subtitle: "Era 6"
+	quest.09CD74D4176A21AB.title: "Las ruinas del portal"
+	quest.09CF24F205843FEA.quest_desc: [
+		"Elige el lado de cada ingrediente en un patrón de procesamiento ya grabado."
+	]
+	quest.09CF24F205843FEA.quest_subtitle: "Era 7"
+	quest.09E86D22DC990461.quest_desc: [
+		"El corazón de un horno de tres por tres. Con fuego de almas, quema más rápido y rinde más por mineral."
+	]
+	quest.09E86D22DC990461.quest_subtitle: "Era 6"
+	quest.09F12289F49115B1.quest_desc: [
+		"Hace crecer crías con dulces y energía. Con el gen de una especie en el dulce, un huevo común pasa a ser de esa abeja."
+	]
+	quest.09F12289F49115B1.quest_subtitle: "Era 3"
+	quest.0A2B9BF0D6550FE8.quest_desc: [
+		"El líder de la tribu de la sabana. Ofrécele oro y te bendice; atácalo y enfrenta a toda la tribu. Su máscara llama seguidores."
+	]
+	quest.0A2B9BF0D6550FE8.quest_subtitle: "Era 1"
+	quest.0A2B9BF0D6550FE8.title: "Umvuthi, el ave solar"
+	quest.0A33DB69CE96D64B.quest_desc: [
+		"Cristal morado de las islas. Sus herramientas son más rápidas cuanto más gastadas están. Cada núcleo lleva dos, y el sello lleva cuatro bloques."
+	]
+	quest.0A33DB69CE96D64B.title: "Zanite"
+	quest.0A3AF44A797AE844.quest_desc: [
+		"Guarda rotación cuando sobra y la devuelve cuando falta. Buena para un molino que a veces no alcanza."
+	]
+	quest.0A3AF44A797AE844.quest_subtitle: "Era 1"
+	quest.0A485574B2241AB8.quest_desc: [
+		"Haz clic en dos ejes para tender una cinta. Lleva objetos, animales y a ti, y pasa por debajo de las prensas."
+	]
+	quest.0A485574B2241AB8.quest_subtitle: "Era 1"
+	quest.0A5F8E45F1CFEB05.quest_desc: [
+		"Mejora un solo poder sin tocar los demás. Se acabó la suerte: ahora eliges tú."
+	]
+	quest.0A5F8E45F1CFEB05.quest_subtitle: "Era 6"
+	quest.0A6B81E0D59DF27F.quest_desc: [
+		"La sala del tesoro de un bastión, en el Nether. A los piglins no les va a gustar."
+	]
+	quest.0A6B81E0D59DF27F.quest_subtitle: "Era 3"
+	quest.0A75309BFDB9E7C2.quest_desc: [
+		"El clérigo de una aldea, en el último nivel, lo cambia por esmeraldas y una pata de conejo."
+	]
+	quest.0A75309BFDB9E7C2.quest_subtitle: "Era 1"
+	quest.0A7FA630909968F2.quest_desc: [
+		"Tesoro enterrado. El mapa sale de naufragios y ruinas del mar. Más o menos uno de cada tres cofres."
+	]
+	quest.0A7FA630909968F2.quest_subtitle: "Era 1"
+	quest.0AAE6FA85CE906A9.quest_desc: [
+		"Oro y sal alquímica en la cuba de digestión, con agua. Un lote da veinte, y el sello lleva cuatro."
+	]
+	quest.0AAE6FA85CE906A9.title: "Oro purificado"
+	quest.0ACEADE0ACFBA197.quest_desc: [
+		"Tongbi, el Escultor, vive en paz en lo alto de una montaña. Acepta su desafío, sube sin hacer trampa y gana el bastón."
+	]
+	quest.0ACEADE0ACFBA197.quest_subtitle: "Era 1"
+	quest.0AD442FB234D7724.quest_desc: [
+		"La pasta aislante de carbón, arcilla y lava. Va en todas las piezas, así que haz mucha."
+	]
+	quest.0AD442FB234D7724.quest_subtitle: "Era 4"
+	quest.0AF3D36884920AB7.quest_desc: [
+		"El fuego de la alquimia. Casi todo aparato va encima de uno: carbón dentro y listo."
+	]
+	quest.0AF3D36884920AB7.quest_subtitle: "Era 4"
+	quest.0B296099B626A51D.quest_desc: [
+		"El hueso de dragón corta más que el diamante. Bañada en sangre, gana fuego, hielo o rayo."
+	]
+	quest.0B296099B626A51D.quest_subtitle: "Era 1"
+	quest.0B35AC6D273B4A73.quest_desc: [
+		"Une sal, azufre y mercurio, un recipiente a cada lado, y la cosa renace. Así rinde más el mineral."
+	]
+	quest.0B35AC6D273B4A73.quest_subtitle: "Era 4"
+	quest.0B451594A800372C.quest_desc: [
+		"Veinticinco huecos, para el sello del Undergarden. JEI llena la cuadrícula por ti con el botón de más."
+	]
+	quest.0B451594A800372C.quest_subtitle: "Era 3"
+	quest.0B59AFA3B4FCD9BF.quest_desc: [
+		"La armadura de las escamas del dragón del End. Toma la tuya de netherita y la transforma."
+	]
+	quest.0B59AFA3B4FCD9BF.quest_subtitle: "Era 7"
+	quest.0B9E7A4B78E2BBA9.quest_desc: [
+		"En la Dark Tower, mata tres Carminite Ghastlings junto a la trampa y pisa la placa de presión conectada. Al Ur-Ghast que esté encima lo arrastra hacia abajo."
+	]
+	quest.0B9E7A4B78E2BBA9.quest_subtitle: "Era 2"
+	quest.0B9E7A4B78E2BBA9.title: "La trampa para ghasts"
+	quest.0BC31387D9FBE0FE.quest_desc: [
+		"Saca de un sitio y manda a otro por un hilo de cobre y mercurio. La alquimia anda sola."
+	]
+	quest.0BC31387D9FBE0FE.quest_subtitle: "Era 4"
+	quest.0BEB9BCCE1BDAED7.quest_desc: [
+		"Cuatro vasijas de esencia de los elementos y un altar. Despierta el supremium, el mejor metal del huerto."
+	]
+	quest.0BEB9BCCE1BDAED7.quest_subtitle: "Era 3"
+	quest.0C15FC7159E771BC.quest_desc: [
+		"Ningún arma lo hiere. Devuelve los cristales de hielo que lanza y ataca mientras esté congelado. Los de fuego, solo esquívalos."
+	]
+	quest.0C15FC7159E771BC.title: "Espíritu del Sol"
+	quest.0C2745307933C086.quest_desc: [
+		"En el Aurora Palace, en el glaciar. Cuando te ataque con su rayo, golpea sin parar para cortarlo. Deja un arco especial."
+	]
+	quest.0C2745307933C086.quest_subtitle: "Era 2"
+	quest.0C44B2B555418E01.quest_desc: [
+		"Talla una Gloomgourd con tijeras y ponla sobre un Bloque de Metal Olvidado. El minion dispara a los monstruos y las pepitas lo reparan."
+	]
+	quest.0C44B2B555418E01.quest_subtitle: "Era 4"
+	quest.0C44B2B555418E01.title: "Centinela de metal"
+	quest.0C68C9B9BFFC2C2C.quest_desc: [
+		"Nueve juntos forman una mesa que trabaja sola. Las flechas deben llevar todas a la misma salida."
+	]
+	quest.0C68C9B9BFFC2C2C.quest_subtitle: "Era 2"
+	quest.0C711CD2ED5A749C.quest_desc: [
+		"Vence a la Hidra, el Ur-Ghast y la Snow Queen y cesa la lluvia ácida de las tierras altas. En las cuevas de trolls hay cofres con frijoles: plántalos en Uberous Soil."
+	]
+	quest.0C711CD2ED5A749C.quest_subtitle: "Era 2"
+	quest.0C711CD2ED5A749C.title: "La mata de frijoles"
+	quest.0CA1A9A8D77AFAF1.quest_desc: [
+		"Serán seis hasta el final del pack: la fusión, el libro del archimago, dos en el sello, la mesa 9x9 y la última pieza."
+	]
+	quest.0CA1A9A8D77AFAF1.title: "Núcleo del End"
+	quest.0CF72E0E8583BCE0.quest_desc: [
+		"Tu primera energía, con la dinamo en el eje. Deja libre el frente y cubre las aspas con tela de cáñamo. La lluvia la hace girar más."
+	]
+	quest.0CF72E0E8583BCE0.quest_subtitle: "Era 3"
+	quest.0D1363901EFE51CF.quest_desc: [
+		"Baja un tubo hasta el lago de petróleo y lo sube todo. Necesita tubos de perforación y presión."
+	]
+	quest.0D1363901EFE51CF.quest_subtitle: "Era 4"
+	quest.0D901EF7F6E24B81.quest_desc: [
+		"La quinta esencia. Sus herramientas y armaduras aceptan aumentos: vuelo, vida, visión, todo a la vez."
+	]
+	quest.0D901EF7F6E24B81.quest_subtitle: "Era 3"
+	quest.0DAE189C579E7565.quest_desc: [
+		"La armadura con energía del mod. Casco, pantalones y botas traen cada uno su ayuda."
+	]
+	quest.0DAE189C579E7565.quest_subtitle: "Era 6"
+	quest.0DC108F04F6AB8FF.quest_desc: [
+		"Lo mismo para la madera: tablas, puertas y trampillas."
+	]
+	quest.0DC108F04F6AB8FF.quest_subtitle: "Era 1"
+	quest.0DF53169A089CC48.quest_desc: [
+		"Un plato caliente da Nutrición: el hambre no baja durante minutos. Come antes de una pelea larga."
+	]
+	quest.0DF53169A089CC48.quest_subtitle: "Era 1"
+	quest.0E3F6A0B5655E440.quest_desc: [
+		"Ninguna máquina del mod funciona sin un capacitador dentro. Su nivel decide la velocidad."
+	]
+	quest.0E3F6A0B5655E440.quest_subtitle: "Era 4"
+	quest.0E41FC9BDCD9E4F9.quest_desc: [
+		"El metal que cae del cielo. Hace la túnica de quien usa magia y un gólem que derriba meteoros."
+	]
+	quest.0E41FC9BDCD9E4F9.quest_subtitle: "Era 6"
+	quest.0ED26E8826754A06.quest_desc: [
+		"Une todos los terminales inalámbricos en uno. Cambia de pantalla con un botón, sin cambiar de objeto."
+	]
+	quest.0ED26E8826754A06.quest_subtitle: "Era 5"
+	quest.0EFB56B82FECEADE.quest_desc: [
+		"Dos en la misma frecuencia comparten energía, objetos, líquidos y gases, incluso entre dimensiones. Jubila los tubos largos."
+	]
+	quest.0EFB56B82FECEADE.quest_subtitle: "Era 4"
+	quest.0F01557E19E911EC.quest_desc: [
+		"Cristal arcano, gema oscura, anglesita y los metales de Starlight: nueve semillas se abren en la era 6. La última mina puede cerrar."
+	]
+	quest.0F01557E19E911EC.quest_subtitle: "Era 6"
+	quest.0F24FEB64EE8E66C.quest_desc: [
+		"Abre un hueco en el objeto, en la mesa de herrería. Después, la gema va igual."
+	]
+	quest.0F24FEB64EE8E66C.quest_subtitle: "Era 1"
+	quest.0F63CFD4FDAB5B40.quest_desc: [
+		"El procesador de los discos gigantes. Su prensa se fabrica, no se encuentra."
+	]
+	quest.0F63CFD4FDAB5B40.quest_subtitle: "Era 6"
+	quest.0F827D9C74DDA26A.quest_desc: [
+		"El gólem suelta el acero oxidado: fúndelo. Para hacer más, el horno que deja une Deepsilver y dos pepitas del acero."
+	]
+	quest.0F827D9C74DDA26A.quest_subtitle: "Era 6"
+	quest.0F83367496740139.quest_desc: [
+		"Cuarenta y nueve huecos: los sellos del Otherside y del End salen de aquí."
+	]
+	quest.0F83367496740139.quest_subtitle: "Era 5"
+	quest.0F885FDB34EB57BE.quest_desc: [
+		"Ordeña, esquila y recoge tinta. Con el alimentador y el separador de crías, el rebaño crece solo."
+	]
+	quest.0F885FDB34EB57BE.quest_subtitle: "Era 4"
+	quest.0F9EB61140BB7AD1.quest_desc: [
+		"Elige un bioma de la lista y sigue la aguja. Puedes buscar por clima y por nombre."
+	]
+	quest.0F9EB61140BB7AD1.quest_subtitle: "Era 1"
+	quest.0FA553A7E80D582D.quest_desc: [
+		"Un cofre que mejora en su sitio, sin vaciarlo. Cada nivel añade espacio y ranuras de mejora."
+	]
+	quest.0FA553A7E80D582D.quest_subtitle: "Era 1"
+	quest.0FA553A7E80D582D.title: "Cofre de hierro"
+	quest.0FE9755AC6CABE35.quest_desc: [
+		"Una tumba guarda todo donde moriste. Rómpela para recuperarlo. El obituario que conservas dice dónde fue."
+	]
+	quest.0FE9755AC6CABE35.quest_subtitle: "Era 1"
+	quest.0FE9755AC6CABE35.title: "Si mueres"
+	quest.1026D69CDA58FF70.quest_desc: [
+		"Un anillo de imanes donde chocan partículas. Cuanto mayor el anillo, más velocidad y más raro lo que sale."
+	]
+	quest.1026D69CDA58FF70.quest_subtitle: "Era 6"
+	quest.10C59FF1FB0F462A.quest_desc: [
+		"Construye el portal de obsidiana. Allí el calor pesa y la sed llega tres veces más rápido: lleva agua limpia y armadura forrada."
+	]
+	quest.10C59FF1FB0F462A.title: "Calor de verdad"
+	quest.10DF216E56E49763.quest_desc: [
+		"Dispara varias flechas a la vez. Acércate y no te alejes. Junta sus partes para armar la armadura."
+	]
+	quest.10DF216E56E49763.quest_subtitle: "Era 1"
+	quest.10DF216E56E49763.title: "Esqueleto Mutante"
+	quest.10FC541AE031FA26.quest_desc: [
+		"Separa el panal en mineral, cera y miel. La miel se puede sacar por tubería."
+	]
+	quest.10FC541AE031FA26.quest_subtitle: "Era 3"
+	quest.11094EE1D239E1A2.quest_desc: [
+		"Vacío, no hace nada. Con runas de una escuela, mejora la armadura: hasta tres por pieza."
+	]
+	quest.11094EE1D239E1A2.quest_subtitle: "Era 5"
+	quest.11197828BF07509D.quest_desc: [
+		"Los pergaminos que no quieres se vuelven tinta en el caldero del alquimista. Mejor tinta, hechizo más fuerte."
+	]
+	quest.11197828BF07509D.quest_subtitle: "Era 5"
+	quest.111B518FF40FA4B0.quest_desc: [
+		"Una máquina dormida en una fábrica antigua. Una estrella del Nether la despierta: misiles, láser y ninguna piedad."
+	]
+	quest.111B518FF40FA4B0.quest_subtitle: "Era 3"
+	quest.111B518FF40FA4B0.title: "El Heraldo"
+	quest.114C6A56579560CA.quest_desc: [
+		"Hierro y sangre bajo el aliento del dragón. El acero más duro del mundo normal: pide paciencia, un dragón crecido y la era adecuada."
+	]
+	quest.114C6A56579560CA.quest_subtitle: "Era 1"
+	quest.11855FFC487FB785.quest_desc: [
+		"Se afila cuanto más come. Con mucha hambre, se vuelve contra su dueño."
+	]
+	quest.11855FFC487FB785.quest_subtitle: "Era 6"
+	quest.1185791183EE9779.quest_desc: [
+		"El vapor empuja las palas, y las bobinas de metal alrededor del eje dan energía. Mejor metal, más fuerza."
+	]
+	quest.1185791183EE9779.quest_subtitle: "Era 6"
+	quest.11F826F4AC48C190.quest_desc: [
+		"Ponla en la pestaña de mejoras, hasta ocho. Acelera mucho y gasta mucho: añade mejoras de energía."
+	]
+	quest.11F826F4AC48C190.quest_subtitle: "Era 4"
+	quest.11FD57F64978B875.quest_desc: [
+		"El mineral de gravitita sube cuando quitas el bloque de encima. Encántalo en el altar del Aether, con ambrosium, para poder usarlo."
+	]
+	quest.11FD57F64978B875.title: "Piedra que cae hacia arriba"
+	quest.1213EBC5EA1DC48E.quest_desc: [
+		"Trozos de un saber prohibido, en las ciudades antiguas. Juntos abren la escuela sin nombre."
+	]
+	quest.1213EBC5EA1DC48E.quest_subtitle: "Era 5"
+	quest.125690E4A51A8B90.quest_desc: [
+		"Carga los objetos que pasan por la cinta de abajo. Con señal de redstone, da descargas a quien se acerque."
+	]
+	quest.125690E4A51A8B90.quest_subtitle: "Era 3"
+	quest.129D364C9EB5EA47.quest_desc: [
+		"Guarda diez discos. Todo lo que contienen aparece en el terminal."
+	]
+	quest.129D364C9EB5EA47.quest_subtitle: "Era 5"
+	quest.12BBBC1DFBB00F55.quest_desc: [
+		"Rompe los cristales y guarda la piel: cada núcleo lleva dos, y el sello lleva seis. El aliento se recoge con un frasco vacío. Los cristales del End traen al dragón de vuelta."
+	]
+	quest.12BBBC1DFBB00F55.title: "El dragón"
+	quest.12EB7BE301D60EB7.quest_desc: [
+		"Pon un bloque y elige entre decenas de versiones. Muchas se unen a las vecinas y forman un solo dibujo."
+	]
+	quest.12EB7BE301D60EB7.quest_subtitle: "Era 1"
+	quest.12F55A4661F82D60.quest_desc: [
+		"Pelea sola dentro de una simulación. Gasta energía y devuelve predicciones de lo que soltaría la criatura."
+	]
+	quest.12F55A4661F82D60.quest_subtitle: "Era 7"
+	quest.132797A767DCA33C.quest_desc: [
+		"La sueltan magos y hechiceros. Es el polvo de todas las recetas del mod: no dejes ningún mago en pie."
+	]
+	quest.132797A767DCA33C.quest_subtitle: "Era 5"
+	quest.134E14A4719D6130.quest_desc: [
+		"La mesa del ingeniero usa planos para hacer lo que una mesa común no puede: componentes, válvulas y munición."
+	]
+	quest.134E14A4719D6130.quest_subtitle: "Era 3"
+	quest.137441BFF77B3149.quest_desc: [
+		"Vincula los cajones con la herramienta de enlace. Haz doble clic y todo lo que llevas va al cajón correcto."
+	]
+	quest.137441BFF77B3149.quest_subtitle: "Era 1"
+	quest.13865424019C9A5E.quest_desc: [
+		"Tomate, repollo, cebolla y arroz crecen silvestres. Llévate las semillas; el arroz se planta en agua poco profunda."
+	]
+	quest.13865424019C9A5E.quest_subtitle: "Era 1"
+	quest.139E3D857509E8B0.quest_desc: [
+		"Catorce tipos de arma, cada uno con su alcance y ritmo. Pruébalas en hierro antes de gastar diamantes."
+	]
+	quest.139E3D857509E8B0.quest_subtitle: "Era 1"
+	quest.13D70CB915B0C732.quest_desc: [
+		"Saca el azufre, el alma de cada cosa: el del hierro solo hace hierro. Los minerales dan más de uno."
+	]
+	quest.13D70CB915B0C732.quest_subtitle: "Era 4"
+	quest.13EF7688F9C99B5F.quest_desc: [
+		"Una tarjeta saca y otra mete. En el mismo canal, los objetos viajan."
+	]
+	quest.13EF7688F9C99B5F.quest_subtitle: "Era 5"
+	quest.13F254D259171065.quest_desc: [
+		"Llénalo en un río frío o cerca del fuego, y el agua guarda la temperatura. Beberla o mojarte con ella ayuda al cuerpo."
+	]
+	quest.13F254D259171065.quest_subtitle: "Era 1"
+	quest.142BF8BFC7E79482.quest_desc: [
+		"Era 4: un bloque de redstone en el altar de nivel 1. Los sellos de lava, vacío y viento se abren con él."
+	]
+	quest.142BF8BFC7E79482.quest_subtitle: "Era 4"
+	quest.143602D957278946.quest_desc: [
+		"Los moas adultos ponen huevos. Lleva uno a la Incubadora, de piedra sagrada y una antorcha de ambrosium, y quema antorchas: nace tu moa."
+	]
+	quest.143602D957278946.quest_subtitle: "Era 5"
+	quest.143602D957278946.title: "Incubar un moa"
+	quest.1470A34DF0D43E8A.quest_desc: [
+		"Mineral morado del End y de los cometas que flotan en él. El sello lleva veinte lingotes, y los núcleos de Draconic se llevan el resto."
+	]
+	quest.1470A34DF0D43E8A.title: "Draconio"
+	quest.1489C59D3AFF189C.quest_desc: [
+		"Salen de la excavación y de los jarrones antiguos. Guárdalos todos: un artefacto lleva nueve."
+	]
+	quest.1489C59D3AFF189C.quest_subtitle: "Era 1"
+	quest.149F37027937E57A.quest_desc: [
+		"Un cuenco, dos Frijoles Bajo y dos Mogmoss, que suelta el Mog. Sacia más que los frijoles crudos, pero te marea un momento."
+	]
+	quest.149F37027937E57A.quest_subtitle: "Era 4"
+	quest.14B6C573B678D32E.quest_desc: [
+		"Más panales por viaje. Caben varias en la misma colmena."
+	]
+	quest.14B6C573B678D32E.quest_subtitle: "Era 4"
+	quest.15096C0FD08E995A.quest_desc: [
+		"Ponlo contra un tronco y saca látex hasta agotarlo. La acacia rinde más."
+	]
+	quest.15096C0FD08E995A.quest_subtitle: "Era 4"
+	quest.150ED92E4427E61A.quest_desc: [
+		"El cofre en lo alto de un puesto de saqueadores."
+	]
+	quest.150ED92E4427E61A.quest_subtitle: "Era 1"
+	quest.1514450693705080.quest_desc: [
+		"Una caja cerrada de tres a cinco bloques de lado. Las aristas deben ser carcasa; el resto puede ser vidrio."
+	]
+	quest.1514450693705080.quest_subtitle: "Era 6"
+	quest.152182252CCFF775.quest_desc: [
+		"Palos y un Twistytwig de las hojas de Wigglewood. Sus piedritas pegan más fuerte desde lejos. El cortapiedras saca más de la Depthrock."
+	]
+	quest.152182252CCFF775.quest_subtitle: "Era 4"
+	quest.15233D2C010BFD45.quest_desc: [
+		"Vive en un patio de piedra. Apártate cuando embista y golpea cuando quede aturdida. Cada núcleo lleva cuatro escamas, y necesitarás dos."
+	]
+	quest.15233D2C010BFD45.title: "La Naga"
+	quest.15358FFEC36B249D.quest_desc: [
+		"Une cuatro esencias en una mejor y se gasta poco a poco. El cristal maestro, mucho más caro, no se acaba."
+	]
+	quest.15358FFEC36B249D.quest_subtitle: "Era 3"
+	quest.15C16C43BE24F511.quest_desc: [
+		"Se pone junto a la máquina. Cada lado tiene su pantalla, donde pones tarjetas que dicen qué hacer."
+	]
+	quest.15C16C43BE24F511.quest_subtitle: "Era 5"
+	quest.15C2CA1A06CFFC37.quest_desc: [
+		"El uranio de este mod. El mineral amarillo brilla en lo hondo, y el reactor empieza con él."
+	]
+	quest.15C2CA1A06CFFC37.quest_subtitle: "Era 6"
+	quest.15ED4F037502C2DD.quest_desc: [
+		"Varas de uranio en un cuadro que tú diseñas. Si enfría mal, explota: empieza pequeño y pon ventilación."
+	]
+	quest.15ED4F037502C2DD.quest_subtitle: "Era 6"
+	quest.15F5F67F0D293F19.quest_desc: [
+		"Monta las máquinas grandes: coloca los bloques como en el manual y golpéalas con el martillo."
+	]
+	quest.15F5F67F0D293F19.quest_subtitle: "Era 3"
+	quest.1614F9275B16C4D9.quest_desc: [
+		"Quema combustible y gira con fuerza, sin agua ni caldera. Ocupa solo un rincón de la fábrica."
+	]
+	quest.1614F9275B16C4D9.quest_subtitle: "Era 3"
+	quest.16157C0C1375BBBC.quest_desc: [
+		"Dispara dos puertas y pasa de una a otra. La avanzada guarda lugares y cruza dimensiones."
+	]
+	quest.16157C0C1375BBBC.quest_subtitle: "Era 6"
+	quest.1631C3C6E9EB5FFA.quest_desc: [
+		"Rodéalo de velas o lana y haz clic en él. Cuantas más velas, más fuerza, y sin necesitar un río."
+	]
+	quest.1631C3C6E9EB5FFA.quest_subtitle: "Era 1"
+	quest.16345915512925B5.quest_desc: [
+		"El segundo nivel: más cuadrícula, más escudo. Sin él, no te alejes de la isla principal."
+	]
+	quest.16345915512925B5.quest_subtitle: "Era 7"
+	quest.163AA28FAC53B7ED.quest_desc: [
+		"Del fondo de la tierra al cielo. Úsalo y se abre el Aether, junto con la red de almacenamiento de AE2 y la magia de combate."
+	]
+	quest.163AA28FAC53B7ED.title: "El sello del Aether"
+	quest.164069148918A3AE.quest_desc: [
+		"El trofeo, la máquina y la magia del bosque en una sola pieza. Úsalo y se abre el Nether, junto con la electricidad."
+	]
+	quest.164069148918A3AE.title: "El sello del Nether"
+	quest.16666D36ECF93787.quest_desc: [
+		"Un cristal mágico de las profundidades. Molido, es la base de todos los polvos del mod."
+	]
+	quest.16666D36ECF93787.quest_subtitle: "Era 6"
+	quest.166A2CC05A3168F5.quest_desc: [
+		"Agachado, envuelve un bloque con todo lo que tenga dentro, incluso un generador de monstruos. Un uso por caja."
+	]
+	quest.166A2CC05A3168F5.quest_subtitle: "Era 4"
+	quest.16B7085B7CA4105D.quest_desc: [
+		"Un trozo mediano de caos en el centro. La última pieza lleva dos lingotes. Lo que sobre se vuelve las armas más fuertes del juego."
+	]
+	quest.16B7085B7CA4105D.title: "Infinito"
+	quest.16B7C3ED9C074E8F.quest_desc: [
+		"También de la era 3, con prismarina. Las del mar tiran hacia la Arcana."
+	]
+	quest.16B7C3ED9C074E8F.quest_subtitle: "Era 3"
+	quest.16B8E1637DF7D904.quest_desc: [
+		"Cae y se levanta otra vez. Cuando esté en el suelo, préndele fuego para acabar con él."
+	]
+	quest.16B8E1637DF7D904.quest_subtitle: "Era 1"
+	quest.16B8E1637DF7D904.title: "Zombie Mutante"
+	quest.1734D407AA7058B8.quest_desc: [
+		"Cuando el cajón se llena, lo que sobra desaparece. Buena para piedra, peligrosa para diamantes."
+	]
+	quest.1734D407AA7058B8.quest_subtitle: "Era 1"
+	quest.17358BBDE6018AFF.quest_desc: [
+		"Guarda el efecto del agua en un solo bloque, sin charcos. Hay uno para cada efecto del ventilador."
+	]
+	quest.17358BBDE6018AFF.quest_subtitle: "Era 2"
+	quest.174491B511AB2334.quest_desc: [
+		"Ventanas con marco, persianas y cortinas que se abren."
+	]
+	quest.174491B511AB2334.quest_subtitle: "Era 1"
+	quest.178309A8B7E380FE.quest_desc: [
+		"Las compras de Amadron también entran en el autocrafteo: la red paga y recibe sola."
+	]
+	quest.178309A8B7E380FE.quest_subtitle: "Era 5"
+	quest.179B9C0B3E2F2826.quest_desc: [
+		"Una línea con taladro, láser y brazos que hace placas y turbinas sola. Todas las piezas deben tocarse."
+	]
+	quest.179B9C0B3E2F2826.quest_subtitle: "Era 4"
+	quest.17BEE07D0673253C.quest_desc: [
+		"Quema lava. Con una bomba en el Nether, la energía no se acaba."
+	]
+	quest.17BEE07D0673253C.quest_subtitle: "Era 4"
+	quest.17C16FFA11FB5113.quest_desc: [
+		"La plata hiere más a los no muertos. Es la mejor espada barata para las criptas."
+	]
+	quest.17C16FFA11FB5113.quest_subtitle: "Era 3"
+	quest.17E46884623C9DE8.quest_desc: [
+		"Las reliquias no se fabrican: están en los cofres de las estructuras. Los patines salen en ruinas del mundo normal y aceleran a quien corre sin parar."
+	]
+	quest.17E46884623C9DE8.quest_subtitle: "Era 1"
+	quest.185BB459AD2173B1.quest_desc: [
+		"Mete en el Congelador un anillo o colgante de hierro u oro. Con el de hielo puesto, agua y lava se congelan a tu paso, y la joya se gasta."
+	]
+	quest.185BB459AD2173B1.quest_subtitle: "Era 5"
+	quest.185BB459AD2173B1.title: "Joyas heladas"
+	quest.18690F1EFFE26DAD.quest_desc: [
+		"Un diamante en el altar y 2.000 de Vitae. El orbe guarda tu energía, y de él sacan fuerza los hechizos. Cada era abre un orbe mayor."
+	]
+	quest.18690F1EFFE26DAD.quest_subtitle: "Era 3"
+	quest.19498D824C0989E8.quest_desc: [
+		"Duplica lo que da cada mineral y abre el resto de la línea de Mekanism."
+	]
+	quest.19498D824C0989E8.title: "Cámara de enriquecimiento"
+	quest.1974A1B06185D35F.quest_desc: [
+		"Sostenla y los conductos se ven a través de las fachadas. También gira y recoge máquinas."
+	]
+	quest.1974A1B06185D35F.quest_subtitle: "Era 4"
+	quest.1990FBF9939507B7.quest_desc: [
+		"Apila dos de estos sobre una piedra oscura pulida arcana y usa el Polvo de Mundabitur. Cerca de la forja, el obelisco la llena de Aureal por sí solo."
+	]
+	quest.1990FBF9939507B7.quest_subtitle: "Era 6"
+	quest.1990FBF9939507B7.title: "Obelisco"
+	quest.1A0990B3D8449340.quest_desc: [
+		"Coloca mejoras en los lugares marcados de la máquina. Los extensores abren más."
+	]
+	quest.1A0990B3D8449340.quest_subtitle: "Era 6"
+	quest.1A0A4EDC8065DFB0.quest_desc: [
+		"Empieza por los pequeños, solos en la superficie. Los viejos duermen en guaridas llenas de oro: no te acerques sin armadura contra su aliento."
+	]
+	quest.1A0A4EDC8065DFB0.quest_subtitle: "Era 1"
+	quest.1A0A4EDC8065DFB0.title: "Matadragones"
+	quest.1A0CC76D2EEC9698.quest_desc: [
+		"Tablas y un cubo de creosota. No se pudre, y medio mod la pide."
+	]
+	quest.1A0CC76D2EEC9698.quest_subtitle: "Era 3"
+	quest.1A169B48F0A13F26.quest_desc: [
+		"Cobre, singularidades y singularidades destrozadas, con la infusión."
+	]
+	quest.1A169B48F0A13F26.quest_subtitle: "Era 7"
+	quest.1A2F9F80E15182FA.quest_desc: [
+		"La mesa simple, con nueve huecos. Hace poco sola, pero es la pieza interior de todas las demás."
+	]
+	quest.1A2F9F80E15182FA.quest_subtitle: "Era 2"
+	quest.1A4503D03DDA4A8A.quest_desc: [
+		"Monstruos y jefes errantes sueltan armas y armaduras con poderes al azar. El color indica la rareza."
+	]
+	quest.1A4503D03DDA4A8A.quest_subtitle: "Era 1"
+	quest.1A4503D03DDA4A8A.title: "Objetos con nombre"
+	quest.1AB86F6857047F41.quest_desc: [
+		"Era 6, con lo que deja el Warden. Prepara la armadura antes de ir por ello."
+	]
+	quest.1AB86F6857047F41.quest_subtitle: "Era 6"
+	quest.1ADB631A76A35597.quest_desc: [
+		"El orbe de la era 7. El metal hellforged, del reino de los demonios, se abre con él."
+	]
+	quest.1ADB631A76A35597.quest_subtitle: "Era 7"
+	quest.1AE2F4C94759ED5D.quest_desc: [
+		"A diez mil bloques del centro del End, el Chaos Guardian vigila un cristal. Rompe primero los cristales que lo curan."
+	]
+	quest.1AE2F4C94759ED5D.quest_subtitle: "Era 7"
+	quest.1AFC48591ED3566D.quest_desc: [
+		"Van alrededor de la forja con los ingredientes del ritual. La forja también bebe sangre, almas, experiencia y Aureal."
+	]
+	quest.1AFC48591ED3566D.quest_subtitle: "Era 6"
+	quest.1B04BA1C1D3CC56D.quest_desc: [
+		"El sol, la red y la magia en un solo disco. Úsalo y se abre el Otherside: lo que hay más allá de la ciudad antigua."
+	]
+	quest.1B04BA1C1D3CC56D.title: "El sello del Otherside"
+	quest.1B66379B32788FAC.quest_desc: [
+		"Un cubo hueco de tres a cinco bloques de lado, con una válvula y dos interfaces para meter y sacar objetos."
+	]
+	quest.1B66379B32788FAC.quest_subtitle: "Era 4"
+	quest.1B66379B32788FAC.title: "Cámara de presión"
+	quest.1B754A47DFE0A319.quest_desc: [
+		"Abre la cuadrícula del objeto y encaja los módulos como un rompecabezas. Escudo, energía y recuperación van juntos."
+	]
+	quest.1B754A47DFE0A319.quest_subtitle: "Era 7"
+	quest.1BED8D5FDEA99797.quest_desc: [
+		"Las armas únicas del mundo llegan dormidas. Aquí despiertan."
+	]
+	quest.1BED8D5FDEA99797.quest_subtitle: "Era 1"
+	quest.1BEEAE4EE9BA500B.quest_desc: [
+		"Una columna en el centro exacto. Cada rotor lleva dos palas, y el complejo rotacional va sobre el último."
+	]
+	quest.1BEEAE4EE9BA500B.quest_subtitle: "Era 4"
+	quest.1BF7872EAC53DCFB.quest_desc: [
+		"Hay colinas huecas, llenas de monstruos y cofres. Derrota un Redcap en una colina pequeña. En los cofres de las medianas y grandes hay mapas mágicos en blanco."
+	]
+	quest.1BF7872EAC53DCFB.quest_subtitle: "Era 2"
+	quest.1BF7872EAC53DCFB.title: "Colinas huecas"
+	quest.1BFA5D25C2753691.quest_desc: [
+		"El último orbe, y el último nivel del altar. Quien llega aquí ya no necesita ahorrar."
+	]
+	quest.1BFA5D25C2753691.quest_subtitle: "Era 8"
+	quest.1C7D69A85CB44412.quest_desc: [
+		"Los hechizos de vida y muerte duran más, la curación cura más y los no muertos ceden a tu encanto. Hasta tu corcel es un esqueleto."
+	]
+	quest.1C7D69A85CB44412.quest_subtitle: "Era 4"
+	quest.1C8DD6E8F9A11BE3.quest_desc: [
+		"El aceite del árbol que crece de almas perdidas. Recógelo con un frasco."
+	]
+	quest.1C8DD6E8F9A11BE3.quest_subtitle: "Era 6"
+	quest.1C97717F837AF49E.quest_desc: [
+		"Una planta bajo el cristal, con tierra, agua y luz eléctrica. Cáñamo y trigo sin huerto."
+	]
+	quest.1C97717F837AF49E.quest_subtitle: "Era 3"
+	quest.1C9D40587D76A253.quest_desc: [
+		"Los dos buses en uno: saca y mete en la misma máquina."
+	]
+	quest.1C9D40587D76A253.quest_subtitle: "Era 7"
+	quest.1CF23207299BCACF.quest_desc: [
+		"La pieza del primer nivel de verdad. Pide una estrella del Nether: el Wither vuelve a ser útil."
+	]
+	quest.1CF23207299BCACF.quest_subtitle: "Era 7"
+	quest.1D6A8C24F7AF12FE.quest_desc: [
+		"El bloque del que salen las demás partes de la computadora cuántica."
+	]
+	quest.1D6A8C24F7AF12FE.quest_subtitle: "Era 7"
+	quest.1D745BE5CCE633DC.quest_desc: [
+		"Una caja que es una fábrica entera de recetas de mesa. Dentro van patrones, montadores y aceleradores."
+	]
+	quest.1D745BE5CCE633DC.quest_subtitle: "Era 5"
+	quest.1D79C0D5CCEF99D0.quest_desc: [
+		"Afina la vara con un mineral y sigue la luz. Las mejores encuentran minerales más raros."
+	]
+	quest.1D79C0D5CCEF99D0.quest_subtitle: "Era 4"
+	quest.1E325BA38FAFBFFE.quest_desc: [
+		"En el pantano, bajo una colina. Cada jugador debe COMER el Meef Stroganoff que suelta la Minoseta. Sin eso el pantano de fuego quema, y la Hidra no siente los golpes."
+	]
+	quest.1E325BA38FAFBFFE.title: "El laberinto"
+	quest.1E79F193A2C52C91.quest_desc: [
+		"Los sellos ya no caben en la mesa común. Este y el próximo se hacen aquí."
+	]
+	quest.1E79F193A2C52C91.title: "La mesa 5x5"
+	quest.1E7A2E69ABB63F4F.quest_desc: [
+		"El jefe de la mazmorra de latón es un vendaval. Golpea las nubes sueltas, no el centro: cada golpe en ellas hiere a todo el cuerpo."
+	]
+	quest.1E7A2E69ABB63F4F.quest_subtitle: "Era 5"
+	quest.1E7A2E69ABB63F4F.title: "El Ojo de la Tormenta"
+	quest.1E87D844A530BFEA.quest_desc: [
+		"Una caja que dobla el eje sin invertir el giro. Las demás cajas de este mod resuelven otros enredos de engranajes."
+	]
+	quest.1E87D844A530BFEA.quest_subtitle: "Era 1"
+	quest.1E9B96C04E1439E2.quest_desc: [
+		"Una mesa con cofre dentro, que se abre con una tecla. Buena compañía lejos de casa."
+	]
+	quest.1E9B96C04E1439E2.quest_subtitle: "Era 6"
+	quest.1EB639863C5FCB4E.quest_desc: [
+		"Marca dos esquinas y copia toda la construcción. Para pegarla, lleva los bloques en la mochila."
+	]
+	quest.1EB639863C5FCB4E.quest_subtitle: "Era 4"
+	quest.1ECC386FAB80D09B.quest_desc: [
+		"Páginas perdidas, en cofres de mazmorra y guaridas de dragón. Cada una enseña la debilidad de una fiera."
+	]
+	quest.1ECC386FAB80D09B.quest_subtitle: "Era 1"
+	quest.1ED4BEA9C316F032.quest_desc: [
+		"El altar bebe vida, tuya o de criaturas, y guarda la Vitae en su cuenco. Consigue la guía Scriptura Vitae: muestra cada altar montado."
+	]
+	quest.1ED4BEA9C316F032.quest_subtitle: "Era 3"
+	quest.1ED9D18EB78571C5.quest_desc: [
+		"La primera máquina de Mekanism. La redstone y el osmio se vuelven circuito dentro de ella. Conéctala a un generador que ya tengas."
+	]
+	quest.1ED9D18EB78571C5.title: "El infusor"
+	quest.1EE21B996F0D180D.quest_desc: [
+		"El Liche suelta uno de cuatro cetros: rayos, drenar vida, zombi aliado o escudos. No se rompen: recárgalos en la mesa. Márcalo al probarlo."
+	]
+	quest.1EE21B996F0D180D.quest_subtitle: "Era 2"
+	quest.1EE21B996F0D180D.title: "Los cetros del Liche"
+	quest.1EF34C3B2A809234.quest_desc: [
+		"Un núcleo en el centro e inyectores alrededor, todos mirando hacia él. Cuanta más energía, más rápido."
+	]
+	quest.1EF34C3B2A809234.title: "Fusión"
+	quest.1F6DDC288A2FE707.quest_desc: [
+		"Un circuito básico pasa otra vez por el infusor, con mucha más redstone. El sello lleva cuatro."
+	]
+	quest.1F6DDC288A2FE707.title: "Circuito avanzado"
+	quest.1F9757DE1B6A3C5C.quest_desc: [
+		"La descripción del objeto dice su era. En rojo, todavía no te funciona: no se coloca, no se usa ni se viste. Puedes guardarlo y usarlo en recetas."
+	]
+	quest.1F9757DE1B6A3C5C.title: "Objetos de otra era"
+	quest.1F996789F8553CEB.quest_desc: [
+		"Solo existe en las zonas congeladas. Da buena armadura, y cada núcleo lleva dos lingotes."
+	]
+	quest.1F996789F8553CEB.title: "Acero helado"
+	quest.1FAF7B67A9C12693.quest_desc: [
+		"Encendido, los espíritus de las criaturas muertas vienen a por ti. Solo así puedes cazarlos."
+	]
+	quest.1FAF7B67A9C12693.quest_subtitle: "Era 6"
+	quest.1FDC997E51922D97.quest_desc: [
+		"Haz clic en una máquina o un brote y el tiempo corre solo ahí. Cada clic dobla la velocidad, y el coste."
+	]
+	quest.1FDC997E51922D97.quest_subtitle: "Era 6"
+	quest.202F303CA646FD8A.quest_desc: [
+		"Varios paneles en un mástil que sigue al sol. El desierto rinde más que el bosque."
+	]
+	quest.202F303CA646FD8A.quest_subtitle: "Era 4"
+	quest.20A3D47779FC423C.quest_desc: [
+		"Rompe hierba alta hasta que caigan semillas. La planta da cuerda, tela y velas de molino, y crece dos bloques."
+	]
+	quest.20A3D47779FC423C.quest_subtitle: "Era 3"
+	quest.20A3D47779FC423C.title: "Cáñamo"
+	quest.20F5C759229B631F.quest_desc: [
+		"Era 5: elige la presión y la red de AE2 mantiene la máquina ahí, sin pasar del límite."
+	]
+	quest.20F5C759229B631F.quest_subtitle: "Era 5"
+	quest.21251DEFFEAFDAEB.quest_desc: [
+		"Cruza el portal pequeño que deja el dragón. Cada núcleo lleva dos caparazones de shulker."
+	]
+	quest.21251DEFFEAFDAEB.title: "Ciudades del End"
+	quest.2138F0C2452537DB.quest_desc: [
+		"Un cubo de tres por tres por tres. El carbón se vuelve coque y deja creosota para tratar madera."
+	]
+	quest.2138F0C2452537DB.quest_subtitle: "Era 3"
+	quest.2138F0C2452537DB.title: "Horno de coque"
+	quest.2142A9DEEA1BA635.quest_desc: [
+		"Rompe el bloque de enfrente con la herramienta que pongas dentro, encantamientos incluidos."
+	]
+	quest.2142A9DEEA1BA635.quest_subtitle: "Era 6"
+	quest.2170EECE8660B055.quest_desc: [
+		"Los Stoneborn de los bosques y del Campo Olvidado pagan regalium por diamantes, hierro u oro, y cada uno tiene pocas ofertas. Fuera del Undergarden, explotan."
+	]
+	quest.2170EECE8660B055.quest_subtitle: "Era 4"
+	quest.2170EECE8660B055.title: "Negocios de piedra"
+	quest.21B00AE5B1F44F00.quest_desc: [
+		"Envía cada ingrediente por el lado correcto de la máquina. Bueno para las que tienen una entrada en cada lado."
+	]
+	quest.21B00AE5B1F44F00.quest_subtitle: "Era 7"
+	quest.21DFBE1052B38284.quest_desc: [
+		"Aquí el crepúsculo no termina. Los monstruos pegan tan fuerte como los del Otherside: ven con la armadura de la era 6."
+	]
+	quest.21DFBE1052B38284.quest_subtitle: "Era 6"
+	quest.21DFBE1052B38284.title: "Un cielo de un millón de estrellas"
+	quest.21E92E34F0838BEE.quest_desc: [
+		"Lleva energía de cualquier mod. No pierde nada por el camino."
+	]
+	quest.21E92E34F0838BEE.quest_subtitle: "Era 1"
+	quest.21F9C5E137EC6A8F.quest_desc: [
+		"Las ruinas del desierto rojo guardan uno: hiere al objetivo y te devuelve vida."
+	]
+	quest.21F9C5E137EC6A8F.quest_subtitle: "Era 1"
+	quest.2223FF6B18BD07D8.quest_desc: [
+		"Nueve Pepitas Olvidadas hacen un lingote. El Guardián Olvidado suelta varias si lo matas tú, y un cofre de las catacumbas rara vez tiene una."
+	]
+	quest.2223FF6B18BD07D8.quest_subtitle: "Era 4"
+	quest.2223FF6B18BD07D8.title: "Metal olvidado"
+	quest.225E8CEE3D382742.quest_desc: [
+		"Deja crecer robles alrededor: cambia sus ramas grandes por Aura."
+	]
+	quest.225E8CEE3D382742.quest_subtitle: "Era 3"
+	quest.23360431B8CA7E78.quest_desc: [
+		"Llévalo con un modelo dentro y mata a esa criatura. Cuantas más mates, más aprende el modelo."
+	]
+	quest.23360431B8CA7E78.quest_subtitle: "Era 7"
+	quest.234FB3AE55A696EA.quest_desc: [
+		"La sexta esencia, ya al otro lado del End. De ella salen las plantas de estrella del Nether y huevo de dragón."
+	]
+	quest.234FB3AE55A696EA.quest_subtitle: "Era 7"
+	quest.23AE9F1A50D4EF1B.quest_desc: [
+		"El mineral da el doble de polvo. Quien caiga dentro también se tritura: pon una valla alrededor."
+	]
+	quest.23AE9F1A50D4EF1B.quest_subtitle: "Era 3"
+	quest.23AE9F1A50D4EF1B.title: "Trituradora"
+	quest.23B7D84970379CA9.quest_desc: [
+		"No abre una dimensión. Abre la mesa 9x9 y todo lo que Avaritia guardaba hasta ahora."
+	]
+	quest.23B7D84970379CA9.title: "El último sello"
+	quest.23C49DF7DC975627.quest_desc: [
+		"El mineral de Utherium solo suelta cúmulos. En el infusor, con Rogdorium como combustible, cada uno se vuelve un cristal. El sello lleva doce."
+	]
+	quest.23C49DF7DC975627.title: "Cristales de Utherium"
+	quest.24025DD2DE647FF3.quest_desc: [
+		"Llénalo de aire conectándole un eje. Con el casco de buceo respiras bajo el agua, y las herramientas gastan aire en vez de durabilidad."
+	]
+	quest.24025DD2DE647FF3.quest_subtitle: "Era 1"
+	quest.241315CFF4E7E955.quest_desc: [
+		"Caucho seco en el horno. Todo el mod está hecho de plástico: llena un cofre antes de seguir."
+	]
+	quest.241315CFF4E7E955.quest_subtitle: "Era 4"
+	quest.241A113F04012119.quest_desc: [
+		"Arma el dibujo con piedras de ritual alrededor y despiértala con un cristal de activación. La guía muestra cada ritual montado."
+	]
+	quest.241A113F04012119.quest_subtitle: "Era 5"
+	quest.2483E5723592D8D7.quest_desc: [
+		"Úsalo en arena de almas y suelta un alma. El suelo queda sin alma y la forja gana combustible."
+	]
+	quest.2483E5723592D8D7.quest_subtitle: "Era 6"
+	quest.2492AF07EE9AD3D2.quest_desc: [
+		"La armadura que acepta módulos: escudo de energía, vuelo, protección contra radiación. Instálalos en la estación de modificación."
+	]
+	quest.2492AF07EE9AD3D2.quest_subtitle: "Era 4"
+	quest.24A404CAA81668EA.quest_desc: [
+		"Aplasta miles del mismo objeto en una singularidad. Esto es solo el ensayo: el de verdad es el de neutrones."
+	]
+	quest.24A404CAA81668EA.quest_subtitle: "Era 2"
+	quest.24A84FF92C9C5AFA.quest_desc: [
+		"Un mineral de las profundidades que exige el Pico Olvidado. Comer Rogdorium quita la infección, y una pepita la alivia un poco."
+	]
+	quest.24A84FF92C9C5AFA.quest_subtitle: "Era 4"
+	quest.24B616A39E449C37.quest_desc: [
+		"Planta y cosecha alrededor, con la semilla que le pongas."
+	]
+	quest.24B616A39E449C37.quest_subtitle: "Era 5"
+	quest.24BF39CBBF9E0722.quest_desc: [
+		"La pieza que une el bosque con las máquinas y la magia. Haz dos: uno enciende el fuego de Create, el otro mejora el libro de Ars."
+	]
+	quest.24BF39CBBF9E0722.title: "Núcleo Crepuscular"
+	quest.2516FEF6E113D961.quest_desc: [
+		"Del mineral y de los monstruos. Es la primera de cinco esencias, y cuatro de una hacen una de la siguiente."
+	]
+	quest.2516FEF6E113D961.quest_subtitle: "Era 3"
+	quest.251902DE84B4B30D.quest_desc: [
+		"El primer generador: quema carbón y madera. Sirve para cargar los primeros lingotes."
+	]
+	quest.251902DE84B4B30D.quest_subtitle: "Era 4"
+	quest.2545594FCB1E61E3.quest_desc: [
+		"Una placa expuesta a la luz, bañada en ácido y montada con piezas. Cuanto más tiempo en la luz, menos placas fallan."
+	]
+	quest.2545594FCB1E61E3.quest_subtitle: "Era 4"
+	quest.25C1C4D33EA799EA.quest_desc: [
+		"Fabrica sin parar, directo de las existencias de la red, hasta el límite que marques."
+	]
+	quest.25C1C4D33EA799EA.quest_subtitle: "Era 7"
+	quest.25F57186BA196B09.quest_desc: [
+		"Un mineral oscuro, común en cualquier piedra. Es la entrada a todo lo sombrío de este mod."
+	]
+	quest.25F57186BA196B09.quest_subtitle: "Era 6"
+	quest.263A118DFBD2D4A9.quest_desc: [
+		"El cristal azul de la parte avanzada: aceleradores, forja atómica y armas."
+	]
+	quest.263A118DFBD2D4A9.quest_subtitle: "Era 6"
+	quest.264121F87E2DDE2D.quest_desc: [
+		"La tiza común pasa por el fuego de los espíritus y empieza a retenerlos. Cada trazo la gasta un poco."
+	]
+	quest.264121F87E2DDE2D.quest_subtitle: "Era 3"
+	quest.26557631E9989DAA.quest_desc: [
+		"Crea una criatura a partir de lo que soltaría, con un espíritu y un poco de Aura."
+	]
+	quest.26557631E9989DAA.quest_subtitle: "Era 3"
+	quest.268077FED1548356.quest_desc: [
+		"Tablas y una botella de miel. Haz clic en una abeja para guardarla y en el suelo para soltarla."
+	]
+	quest.268077FED1548356.quest_subtitle: "Era 3"
+	quest.268CB942D3A2866D.quest_desc: [
+		"Era 7, en las ciudades del End. El bastón te lleva adelante en un parpadeo."
+	]
+	quest.268CB942D3A2866D.quest_subtitle: "Era 7"
+	quest.26A938CB1F66ABCC.quest_desc: [
+		"Cada tipo de nido guarda una abeja solitaria. Rómpelo con ella dentro y llévalo a casa: al cruzarlas surgen las demás."
+	]
+	quest.26A938CB1F66ABCC.quest_subtitle: "Era 3"
+	quest.26A938CB1F66ABCC.title: "Nido silvestre"
+	quest.26DC4D57FDF32984.quest_desc: [
+		"El libro de las fieras. Lleva manuscritos a su atril y elige qué página abrir."
+	]
+	quest.26DC4D57FDF32984.quest_subtitle: "Era 1"
+	quest.26EAD189384EF709.quest_desc: [
+		"Un cubo de dos por dos. Une dos metales, como cobre con níquel u oro con plata, sin electricidad."
+	]
+	quest.26EAD189384EF709.quest_subtitle: "Era 3"
+	quest.26EAD189384EF709.title: "Horno de aleación"
+	quest.276CBD23F47C420E.quest_desc: [
+		"Una planta por bloque, sin tierra y mucho más rápida. Una junto a otra, comparten el agua."
+	]
+	quest.276CBD23F47C420E.quest_subtitle: "Era 4"
+	quest.27CBD722E52CD7B8.quest_desc: [
+		"Golpe en área y daño que crece con los módulos. Mantenla cargada: sin energía, es solo una espada."
+	]
+	quest.27CBD722E52CD7B8.quest_subtitle: "Era 7"
+	quest.27F199C5D466B805.quest_desc: [
+		"Dibuja la matriz en el suelo, con redstone y una tabla. El sello muestra cuánta Vitae hay en el altar y en tu orbe."
+	]
+	quest.27F199C5D466B805.quest_subtitle: "Era 4"
+	quest.27F324C5A3B9A63E.quest_desc: [
+		"Haz tarjetas de energía, líquido y redstone, y usa la misma red de luz para todo."
+	]
+	quest.27F324C5A3B9A63E.quest_subtitle: "Era 5"
+	quest.2837B31468073EBC.quest_desc: [
+		"Una cocina de ladrillos: asa seis cosas encima y calienta la olla. Se enciende como una hoguera."
+	]
+	quest.2837B31468073EBC.quest_subtitle: "Era 1"
+	quest.2841A8F2DCCB757A.quest_desc: [
+		"Con oxígeno, cada mineral rinde tres. Lo que sale pasa por la trituradora y la cámara de enriquecimiento."
+	]
+	quest.2841A8F2DCCB757A.quest_subtitle: "Era 4"
+	quest.2880CBFA9FE522B2.quest_desc: [
+		"Un golpe. Cualquier cosa."
+	]
+	quest.2880CBFA9FE522B2.quest_subtitle: "Era 8"
+	quest.289B28D53443429B.quest_desc: [
+		"Encuentra una fortaleza. Cada núcleo lleva cuatro varas, y harás cinco núcleos en esta era."
+	]
+	quest.289B28D53443429B.title: "Varas de blaze"
+	quest.28BB5E89B0391A51.quest_desc: [
+		"Funciona con láser y gasta mucha energía. Es la hora del reactor grande."
+	]
+	quest.28BB5E89B0391A51.title: "Atomic Forge"
+	quest.28CA554BC167E2A1.quest_desc: [
+		"El petróleo del mod se vuelve resina, y la resina plástico. Lo piden las piezas electrónicas."
+	]
+	quest.28CA554BC167E2A1.quest_subtitle: "Era 6"
+	quest.28D6EAE97051D1BE.quest_desc: [
+		"Corta y cose cabezas con piezas electrónicas. Pide un hacha y unas tijeras dentro."
+	]
+	quest.28D6EAE97051D1BE.quest_subtitle: "Era 4"
+	quest.290FB17B83CC8505.quest_desc: [
+		"Piedras de viaje. Encuentra o haz dos, haz clic en cada una y viaja entre ellas."
+	]
+	quest.290FB17B83CC8505.quest_subtitle: "Era 1"
+	quest.2932C4770CBB41BD.quest_desc: [
+		"Más maná en el dedo. Busca también los anillos de recuperación y de lanzamiento rápido."
+	]
+	quest.2932C4770CBB41BD.quest_subtitle: "Era 5"
+	quest.29D9D062CDD439F8.quest_desc: [
+		"Una esfera de energía en la base, con cuatro estabilizadores alrededor. Ocho tamaños: el mayor guarda más de lo que gastarás jamás."
+	]
+	quest.29D9D062CDD439F8.quest_subtitle: "Era 7"
+	quest.2A24CD5E6E477291.quest_desc: [
+		"Está en las torres del nexo, en el mundo normal. Guarda nueve pergaminos y viaja incluso entre dimensiones. Fuera de la torre, gasta Fuente."
+	]
+	quest.2A24CD5E6E477291.quest_subtitle: "Era 2"
+	quest.2A30F569306CD4E3.quest_desc: [
+		"Todos los hechizos de Ars, sin límite de nivel. Prepara ahora lo que usarás contra el último jefe."
+	]
+	quest.2A30F569306CD4E3.title: "Libro del archimago"
+	quest.2AB13937F60C9478.quest_desc: [
+		"El centro del mod. Pon objetos en él y las varas de alrededor descargan energía hasta transformarlos."
+	]
+	quest.2AB13937F60C9478.quest_subtitle: "Era 4"
+	quest.2ACF55EB956AA9E1.quest_desc: [
+		"Quema carbón y llena la red de aire. Para cuando la aguja llegue al amarillo."
+	]
+	quest.2ACF55EB956AA9E1.quest_subtitle: "Era 4"
+	quest.2AD47C21740DECF1.quest_desc: [
+		"Mineral sin fin, de la nada. Apunta cuatro taladros láser y usa lentes de color para elegir lo que sale."
+	]
+	quest.2AD47C21740DECF1.quest_subtitle: "Era 4"
+	quest.2ADB423D713D797F.quest_desc: [
+		"La carcasa vacía de todas las máquinas del mod."
+	]
+	quest.2ADB423D713D797F.quest_subtitle: "Era 4"
+	quest.2B00B614F72940A3.quest_desc: [
+		"Va en la punta que saca. Sube la velocidad y abre opciones: por igual, el más cercano o al azar."
+	]
+	quest.2B00B614F72940A3.quest_subtitle: "Era 1"
+	quest.2B21DE8CB143ED63.quest_desc: [
+		"Convierte cristales de mercurio en flujo, la energía que viaja por el aire entre los aparatos."
+	]
+	quest.2B21DE8CB143ED63.quest_subtitle: "Era 4"
+	quest.2B533E48D93EDCDA.quest_desc: [
+		"Junta medallas venciendo valquirias y reta a la reina. La Lanza de Valquiria, que puede salir en el cofre de bronce, llega lejos y ayuda mucho."
+	]
+	quest.2B533E48D93EDCDA.quest_subtitle: "Era 5"
+	quest.2B533E48D93EDCDA.title: "La mazmorra de plata"
+	quest.2B7963BC159718C1.quest_desc: [
+		"Parece una planta de la selva hasta que te acercas. Lleva la semilla a casa y ten una de guardia."
+	]
+	quest.2B7963BC159718C1.quest_subtitle: "Era 1"
+	quest.2B7963BC159718C1.title: "Foliaath"
+	quest.2B7A71BA308B3CF5.quest_desc: [
+		"Atraviesa la lenta Dreadrock del fondo hasta las profundidades. Allí algunos biomas te infectan poco a poco, y al límite la infección hiere."
+	]
+	quest.2B7A71BA308B3CF5.quest_subtitle: "Era 4"
+	quest.2B7A71BA308B3CF5.title: "Bajo la Dreadrock"
+	quest.2B8D37AE9DCF7B6D.quest_desc: [
+		"Las vigas de la esfera. Cada una sostiene seis velas alrededor del sol."
+	]
+	quest.2B8D37AE9DCF7B6D.quest_subtitle: "Era 8"
+	quest.2B9614A5DD667EDA.quest_desc: [
+		"Da poderes nuevos a un arma común, o sortea otros. Gasta experiencia y el material de la rareza que quieras."
+	]
+	quest.2B9614A5DD667EDA.quest_subtitle: "Era 1"
+	quest.2BC893330CFD74ED.quest_desc: [
+		"Plástico, fibra de carbono, electrum y redstone. Va en los núcleos y en todo chip que viene después."
+	]
+	quest.2BC893330CFD74ED.title: "Unidad de procesamiento"
+	quest.2BD278C03141FBDD.quest_desc: [
+		"Pon ocho alrededor de un brote, con polvo de oro en el suelo y un objeto en cada uno. Al crecer, el árbol se vuelve lo que pediste."
+	]
+	quest.2BD278C03141FBDD.quest_subtitle: "Era 2"
+	quest.2BD85E75282E8387.quest_desc: [
+		"La mejora vacía. De ella salen martillo, fundición, visión de mineral, vuelo y decenas más."
+	]
+	quest.2BD85E75282E8387.quest_subtitle: "Era 6"
+	quest.2C01598B364F9821.quest_desc: [
+		"Marca un objetivo y corta de lejos. Apuntado a amatista, crea fluxita; a una máquina, le da energía."
+	]
+	quest.2C01598B364F9821.quest_subtitle: "Era 6"
+	quest.2C0A401691D3A0CF.quest_desc: [
+		"Látex, agua y energía se vuelven caucho seco, poco a poco."
+	]
+	quest.2C0A401691D3A0CF.quest_subtitle: "Era 4"
+	quest.2C62858022990B8F.quest_desc: [
+		"Cruza abejas sin soltarlas. Pide a las dos, su comida, energía y una jaula vacía para la cría."
+	]
+	quest.2C62858022990B8F.quest_subtitle: "Era 3"
+	quest.2C69BF3259D48234.quest_desc: [
+		"Cuarzo del Nether, redstone y un cristal cargado, tirados juntos al agua."
+	]
+	quest.2C69BF3259D48234.quest_subtitle: "Era 5"
+	quest.2C6A6CAF20B7FDA3.quest_desc: [
+		"El corazón del dragón despierta el metal en la fusión. Al dragón se le llama de vuelta con cristales del End."
+	]
+	quest.2C6A6CAF20B7FDA3.quest_subtitle: "Era 7"
+	quest.2C85E40E1A40384A.quest_desc: [
+		"Abre un mapa de estrellas. Elige una estructura o un bioma y el ojo señala el camino. Así se encuentran los dos jefes."
+	]
+	quest.2C85E40E1A40384A.quest_subtitle: "Era 6"
+	quest.2C8BFADFECC71219.quest_desc: [
+		"Elige un elemento. El foco menor hace sus hechizos más fuertes y baratos, pero debilita los demás."
+	]
+	quest.2C8BFADFECC71219.quest_subtitle: "Era 2"
+	quest.2C9ADD46DD54D6FF.quest_desc: [
+		"Atrae los objetos caídos alrededor. Ponlo junto a la granja de monstruos."
+	]
+	quest.2C9ADD46DD54D6FF.quest_subtitle: "Era 4"
+	quest.2CD9D90F6207187B.quest_desc: [
+		"Arma el marco, dale energía y pon un teletransportador en cada punta. Con la misma frecuencia, la puerta se abre."
+	]
+	quest.2CD9D90F6207187B.quest_subtitle: "Era 4"
+	quest.2D0FAF102E676B7A.quest_desc: [
+		"Tira una gema oscura en sangre quieta y espera. Después, el infusor lo hace por mucho menos."
+	]
+	quest.2D0FAF102E676B7A.quest_subtitle: "Era 6"
+	quest.2D27439505B4B7EB.quest_desc: [
+		"El Aether ganó bosques, pantanos y nubes de tormenta. Vuela lejos de la primera isla: todo eso es de la era 5."
+	]
+	quest.2D27439505B4B7EB.quest_subtitle: "Era 5"
+	quest.2D27439505B4B7EB.title: "El otro lado del cielo"
+	quest.2D550EC58F25873A.quest_desc: [
+		"Atrapa una criatura y la suelta donde quieras. Los jefes no entran."
+	]
+	quest.2D550EC58F25873A.quest_subtitle: "Era 3"
+	quest.2D7A2EEAED525991.quest_desc: [
+		"El primer conjunto de mago. Protege poco: tu defensa es no dejar que nadie se acerque."
+	]
+	quest.2D7A2EEAED525991.quest_subtitle: "Era 5"
+	quest.2D7E747EA3C20D4A.quest_desc: [
+		"Hay botones en la pantalla del inventario y de los cofres: uno ordena todo y otros guardan solo lo que el cofre ya tiene. Las teclas se cambian en Controles."
+	]
+	quest.2D7E747EA3C20D4A.quest_subtitle: "Era 1"
+	quest.2D7E747EA3C20D4A.title: "Mochila ordenada"
+	quest.2DA44035C4829149.quest_desc: [
+		"Antes de colocarlo, haz clic con él en los sitios de recogida y entrega. También alimenta el quemador."
+	]
+	quest.2DA44035C4829149.quest_subtitle: "Era 2"
+	quest.2DB81A1FE5744D09.quest_desc: [
+		"Vive en cuevas a la orilla del mar, con sus ovejas y un tesoro. Una flecha en el ojo lo ciega un rato."
+	]
+	quest.2DB81A1FE5744D09.quest_subtitle: "Era 1"
+	quest.2DB81A1FE5744D09.title: "Cíclope"
+	quest.2DD0BDA6F7C1E7BF.quest_desc: [
+		"Un cofre enorme que va contigo sin vaciarse, con horno y mesa dentro."
+	]
+	quest.2DD0BDA6F7C1E7BF.quest_subtitle: "Era 7"
+	quest.2E6A53926214D0B0.quest_desc: [
+		"El metal del mod. Su mineral es azulado y común a cualquier altura: junta mucho, todo aquí lo pide."
+	]
+	quest.2E6A53926214D0B0.quest_subtitle: "Era 4"
+	quest.2E866774222A76FE.quest_desc: [
+		"Hace clic por ti, con el objeto que quieras, en el bloque o la criatura de enfrente."
+	]
+	quest.2E866774222A76FE.quest_subtitle: "Era 6"
+	quest.2F6E0718D7C2BDBF.quest_desc: [
+		"Guisos, pastas y bebidas. Ponla sobre la cocina, con los ingredientes dentro y cuencos al lado."
+	]
+	quest.2F6E0718D7C2BDBF.quest_subtitle: "Era 1"
+	quest.2F96B934EFE675C1.quest_desc: [
+		"El libro muestra cada pentáculo en el suelo, bloque a bloque. Haz clic en el ojo de la página para verlo en el mundo."
+	]
+	quest.2F96B934EFE675C1.quest_subtitle: "Era 3"
+	quest.2F96E479189827DC.quest_desc: [
+		"Sale en cofres. Al morir se gasta y salva la armadura y el objeto de la mano secundaria. Cuatro iguales dan el nivel siguiente, que salva también la barra rápida."
+	]
+	quest.2F96E479189827DC.quest_subtitle: "Era 2"
+	quest.2FA19793D2EDEA9B.quest_desc: [
+		"Un buen primer pedido para la fábrica nueva. Todos van en el sello."
+	]
+	quest.2FA19793D2EDEA9B.title: "Ocho componentes de 4k"
+	quest.2FB7C55C4F8CBE8E.quest_desc: [
+		"Aparece en cofres. En la mesa de herrería, graba una runa en un arma de netherita, con un poder al azar."
+	]
+	quest.2FB7C55C4F8CBE8E.quest_subtitle: "Era 1"
+	quest.2FBD2033A212F592.quest_desc: [
+		"Un controlador, energía, una unidad y una terminal: todo lo que tienes, en una sola pantalla."
+	]
+	quest.2FBD2033A212F592.title: "La red"
+	quest.2FD3B714F1A87FA6.quest_desc: [
+		"Cada lado da treinta y dos canales, y cada aparato gasta uno. Si algo dice que le falta canal, mira aquí."
+	]
+	quest.2FD3B714F1A87FA6.quest_subtitle: "Era 5"
+	quest.2FF52B27BD38F6C8.quest_desc: [
+		"Un sol en la sala. No explota ni contamina, pero necesita un láser potente para encender. El final de la línea de energía."
+	]
+	quest.2FF52B27BD38F6C8.quest_subtitle: "Era 4"
+	quest.2FF99CDFD3EF73EE.quest_desc: [
+		"Pon una tablilla ritual y enciéndelo. Hay rituales para el clima, el vuelo, la cosecha y las invocaciones."
+	]
+	quest.2FF99CDFD3EF73EE.quest_subtitle: "Era 1"
+	quest.2FFC305DB8FF25CF.quest_desc: [
+		"Zanita, gravitita y ambrosium crecen en el huerto. La semilla pide la misma era que su material: antes del portal, no sirve."
+	]
+	quest.2FFC305DB8FF25CF.quest_subtitle: "Era 5"
+	quest.300A55F754A70ECE.quest_desc: [
+		"Atrae objetos caídos desde lejos. En la mina, ni tienes que agacharte."
+	]
+	quest.300A55F754A70ECE.quest_subtitle: "Era 1"
+	quest.3046D1F0CA66F927.quest_desc: [
+		"En la entrada de la fortaleza, en el Bosque oscuro, hay un pedestal. Vence al Liche y pon encima un trofeo de jefe: la barrera del suelo se abre."
+	]
+	quest.3046D1F0CA66F927.quest_subtitle: "Era 2"
+	quest.3046D1F0CA66F927.title: "El cazatrofeos"
+	quest.308AA63BB8833D85.quest_desc: [
+		"El Wither casi siempre deja uno."
+	]
+	quest.308AA63BB8833D85.quest_subtitle: "Era 3"
+	quest.30C955AAA05B1EDD.quest_desc: [
+		"Haz clic en una criatura para guardarla en el frasco. Vacío o lleno, va en el vinculador de almas."
+	]
+	quest.30C955AAA05B1EDD.quest_subtitle: "Era 4"
+	quest.3166F68977680C2B.quest_desc: [
+		"Un mineral común de la piedra profunda. Junta níquel, hierro y carbón antes de empezar."
+	]
+	quest.3166F68977680C2B.quest_subtitle: "Era 6"
+	quest.319090EADB0B0DF8.quest_desc: [
+		"El mismo generador en el bolsillo: carga todo lo que llevas."
+	]
+	quest.319090EADB0B0DF8.quest_subtitle: "Era 6"
+	quest.31961A44197244F6.quest_desc: [
+		"Arriba, el Giant Miner suelta el Giant's Pickaxe. Con él abre la cámara de obsidiana gigante de la cueva. La lámpara quema las espinas."
+	]
+	quest.31961A44197244F6.quest_subtitle: "Era 2"
+	quest.31A562F8523A85BC.quest_desc: [
+		"Una baba viva. Aliméntala y ponle bloques de hierro al lado: poco a poco los convierte en otra cosa."
+	]
+	quest.31A562F8523A85BC.quest_subtitle: "Era 6"
+	quest.31B18B72B3EAC74D.quest_desc: [
+		"Un solo tipo, sin límite de cantidad. El disco de la piedra, el hierro y la redstone."
+	]
+	quest.31B18B72B3EAC74D.quest_subtitle: "Era 6"
+	quest.31BA51CB4C3DEB47.quest_desc: [
+		"Cava un estanque de 2 por 2, rodéalo de flores y lanza un diamante al agua. Los monstruos de allí aguantan y pegan más."
+	]
+	quest.31BA51CB4C3DEB47.title: "El estanque con flores"
+	quest.321BD9344DF10AEB.quest_desc: [
+		"Ponla en el suelo, congela un espíritu cerca y la caja se lo traga. En el horno de espíritus, rinde sin parar."
+	]
+	quest.321BD9344DF10AEB.quest_subtitle: "Era 6"
+	quest.323DA0FC62491AFE.quest_desc: [
+		"Carga la armadura y las herramientas de quien esté en la red, donde esté."
+	]
+	quest.323DA0FC62491AFE.quest_subtitle: "Era 6"
+	quest.3289C5B6EB5FE670.quest_desc: [
+		"Serán cinco: la mesa 7x7, la terminal de patrones, el yunque arcano y dos para el sello. Cada uno lleva un Núcleo del Undergarden."
+	]
+	quest.3289C5B6EB5FE670.title: "Núcleo del Aether"
+	quest.328A2FBF8687C3B6.quest_desc: [
+		"Tírale una pepita de oro a un Carbuncle salvaje y deja una ficha. El amuleto crea uno que lleva objetos de cofre en cofre."
+	]
+	quest.328A2FBF8687C3B6.quest_subtitle: "Era 1"
+	quest.328D1539DA7CF70C.quest_desc: [
+		"La señora de la tormenta, en una acrópolis sobre el mar. Los rayos caen donde te paras: no te pares."
+	]
+	quest.328D1539DA7CF70C.quest_subtitle: "Era 3"
+	quest.328D1539DA7CF70C.title: "Scylla"
+	quest.32A50093F3E82D35.quest_desc: [
+		"Cuida criaturas sin matar a ninguna: sus objetos y experiencia aparecen igual. Úsalo en piedra musgosa."
+	]
+	quest.32A50093F3E82D35.quest_subtitle: "Era 1"
+	quest.32A559FFB193AE9C.quest_desc: [
+		"El alto horno también es un cubo de 3 por 3. El hierro y el coque se vuelven acero, despacio. El sello del Undergarden pide mucho: construye más de uno."
+	]
+	quest.32A559FFB193AE9C.title: "Acero"
+	quest.33153AF0D8E4B1ED.quest_desc: [
+		"Puentes de tabla, cuerda y piedra, con barandilla que aparece sola."
+	]
+	quest.33153AF0D8E4B1ED.quest_subtitle: "Era 1"
+	quest.3328E20F2509A2CF.quest_desc: [
+		"Lava de un lado, agua fría del otro, y toda la casa queda agradable. Los tubos llevan el aire a otros cuartos."
+	]
+	quest.3328E20F2509A2CF.quest_subtitle: "Era 1"
+	quest.338AEC6811FA9A46.quest_desc: [
+		"Sosténlo y el rayo congela al espíritu en el aire. Necesitas el anillo para verlo."
+	]
+	quest.338AEC6811FA9A46.quest_subtitle: "Era 6"
+	quest.33D646E4577640FA.quest_desc: [
+		"Dice qué veta hay bajo este trozo de mapa. Es la pareja de la excavadora."
+	]
+	quest.33D646E4577640FA.quest_subtitle: "Era 3"
+	quest.34012A92A13DF320.quest_desc: [
+		"Tinta, papel y un foco de la escuela que quieras: vara de blaze para fuego, perla para ender, y así."
+	]
+	quest.34012A92A13DF320.quest_subtitle: "Era 5"
+	quest.3404AD2FED2AC381.quest_desc: [
+		"La nieve, el desierto y la noche cambian la temperatura de tu cuerpo. El fuego calienta, el agua refresca y la mesa de costura forra la armadura. Los primeros cinco minutos no cuentan."
+	]
+	quest.3404AD2FED2AC381.title: "Frío y calor"
+	quest.34052BAD0B244265.quest_desc: [
+		"Vigila las catacumbas. La brújula de exploración las encuentra: Catacombs. Las flechas rebotan en él, así que ve de cerca y aléjate cuando levante los brazos."
+	]
+	quest.34052BAD0B244265.title: "Guardián Olvidado"
+	quest.3454D0C6CB216CE7.quest_desc: [
+		"Quema carbón y madera. Suficiente para las primeras máquinas."
+	]
+	quest.3454D0C6CB216CE7.quest_subtitle: "Era 6"
+	quest.345E14C1426F4544.quest_desc: [
+		"La batería del mod. Mejórala en la mesa y la energía guardada se conserva."
+	]
+	quest.345E14C1426F4544.quest_subtitle: "Era 4"
+	quest.347620F8FF9C13E1.quest_desc: [
+		"Llénalo de jaulas y atrapa a la abeja que pase por encima."
+	]
+	quest.347620F8FF9C13E1.quest_subtitle: "Era 3"
+	quest.34AA55FD1C896605.quest_desc: [
+		"Léelo y aprende un hechizo que nadie enseña. Se queda contigo para siempre."
+	]
+	quest.34AA55FD1C896605.quest_subtitle: "Era 5"
+	quest.34D3CF60E82255B0.quest_desc: [
+		"Tres colores en la tapa forman la dirección: todo cofre con los mismos colores abre el mismo espacio, incluso en otra dimensión."
+	]
+	quest.34D3CF60E82255B0.quest_subtitle: "Era 4"
+	quest.35ACA6D2AD19312B.quest_desc: [
+		"Viste el conjunto de Cloggrum, el metal de estas cuevas. Con las botas, el Scintling Goo del suelo ya no te frena."
+	]
+	quest.35ACA6D2AD19312B.quest_subtitle: "Era 4"
+	quest.35C2006E07EAA2A7.quest_desc: [
+		"El sótano de un iglú, en la nieve. Busca la trampilla debajo de la alfombra."
+	]
+	quest.35C2006E07EAA2A7.quest_subtitle: "Era 1"
+	quest.35EA33B94611492E.quest_desc: [
+		"Quema biocombustible, hecho de cualquier planta en la trituradora. Una granja automática se vuelve central eléctrica."
+	]
+	quest.35EA33B94611492E.quest_subtitle: "Era 4"
+	quest.36734F96D15D46D7.quest_desc: [
+		"Aliméntalo con bloques, por tubos, y espera. Cada material da una singularidad distinta."
+	]
+	quest.36734F96D15D46D7.quest_subtitle: "Era 8"
+	quest.369F945A3F4C4664.quest_desc: [
+		"Un banquete para poner en la mesa: todos se sirven con un cuenco. También hay jamón, pastel y calabaza rellena."
+	]
+	quest.369F945A3F4C4664.quest_subtitle: "Era 1"
+	quest.36C95DAA30555120.quest_desc: [
+		"Una vaca, un jarro de leche y un yunque que cae. No preguntes. La leche ya no se acaba."
+	]
+	quest.36C95DAA30555120.quest_subtitle: "Era 1"
+	quest.37596573D50062BC.quest_desc: [
+		"Agachado, corta la unión entre dos tubos. En la punta que saca, abre el orden y los filtros."
+	]
+	quest.37596573D50062BC.quest_subtitle: "Era 1"
+	quest.37917EA4AACFC238.quest_desc: [
+		"Un Forgotten raro, con armadura antigua, lleva esta hacha y siempre la suelta si lo matas tú. Sus golpes lanzan lejos al enemigo."
+	]
+	quest.37917EA4AACFC238.quest_subtitle: "Era 4"
+	quest.37917EA4AACFC238.title: "Hacha de guerra"
+	quest.37CB4FD3D2037633.quest_desc: [
+		"Un hechizo es una forma y lo que hace: proyectil y daño, toque y romper. Abre el libro y junta las piezas."
+	]
+	quest.37CB4FD3D2037633.quest_subtitle: "Era 1"
+	quest.37D178E50E9C3E80.quest_desc: [
+		"El manual del mod. Muestra los siete niveles: cada máquina existe en todos, y su nombre dice el nivel."
+	]
+	quest.37D178E50E9C3E80.quest_subtitle: "Era 1"
+	quest.37DD385A303B5609.quest_desc: [
+		"Hace copias de sí mismo y lanza bloques. La mano que deja lleva un bloque, o te teletransporta."
+	]
+	quest.37DD385A303B5609.quest_subtitle: "Era 1"
+	quest.37DD385A303B5609.title: "Enderman Mutante"
+	quest.37F904BDE9904E84.quest_desc: [
+		"Pasa objetos de la cinta a la máquina, o al revés. La flecha indica hacia dónde trabaja."
+	]
+	quest.37F904BDE9904E84.quest_subtitle: "Era 1"
+	quest.37FE7384E11DD6E4.quest_desc: [
+		"Un cinturón para herramientas. Mantén la tecla y cambia la de la mano por una del cinturón."
+	]
+	quest.37FE7384E11DD6E4.quest_subtitle: "Era 1"
+	quest.3825AD67BF4A701F.quest_desc: [
+		"Escribe recetas demasiado grandes para AE2, como las de las mesas de cuarenta y nueve y ochenta y una piezas."
+	]
+	quest.3825AD67BF4A701F.quest_subtitle: "Era 5"
+	quest.385F1FCBB87D7167.quest_desc: [
+		"En las ruinas bajo el mar. Da un impulso fuerte, incluso en tierra."
+	]
+	quest.385F1FCBB87D7167.quest_subtitle: "Era 1"
+	quest.3874B28BD52273F5.quest_desc: [
+		"Un bloque de piedra que se desliza y aplasta. Solo lo hiere un pico. No te quedes en su línea."
+	]
+	quest.3874B28BD52273F5.title: "Deslizante"
+	quest.389DF7F551B3750F.quest_desc: [
+		"La mesa de este mod: hace cristales, procesadores y aparatos mayores en cantidad."
+	]
+	quest.389DF7F551B3750F.quest_subtitle: "Era 5"
+	quest.38D9113D40C923C2.quest_desc: [
+		"Un Foliot con hacha: marca el área y un cofre, y corta y replanta. Otros barren, siembran y cargan."
+	]
+	quest.38D9113D40C923C2.quest_subtitle: "Era 3"
+	quest.38E1DA770FA3C6BE.quest_desc: [
+		"Ponlo junto al bloque que hace cristales y dale energía: crecen mucho más rápido."
+	]
+	quest.38E1DA770FA3C6BE.quest_subtitle: "Era 5"
+	quest.38FE327185A00B8E.quest_desc: [
+		"Cocina sobre la marcha: cerca del fuego, con la sartén en una mano y la comida en la otra. También pega fuerte."
+	]
+	quest.38FE327185A00B8E.quest_subtitle: "Era 1"
+	quest.3904840E6069B68E.quest_desc: [
+		"Quema cualquier combustible. Con un mejor capacitador dentro, rinde más por carbón."
+	]
+	quest.3904840E6069B68E.quest_subtitle: "Era 4"
+	quest.391A01D7322C6B05.quest_desc: [
+		"Una antorcha enorme que impide que nazcan monstruos mucho más allá de su luz. Una basta para la aldea entera."
+	]
+	quest.391A01D7322C6B05.quest_subtitle: "Era 1"
+	quest.393B6822DCE5A9CA.quest_desc: [
+		"La base de la forja: cuarenta y cinco de estas, trece cinceladas, una mesa de herrería en el centro y el polvo encima. Busca la forja en JEI y mantén la tecla de reflexión para ver el montaje."
+	]
+	quest.393B6822DCE5A9CA.quest_subtitle: "Era 6"
+	quest.393B6822DCE5A9CA.title: "Forja de Hefesto"
+	quest.395F44DD9764F0BC.quest_desc: [
+		"Vuela por las montañas. Tírale varias patas de conejo cerca: cuando coma bastante, se tumba y te acepta."
+	]
+	quest.395F44DD9764F0BC.quest_subtitle: "Era 1"
+	quest.395F44DD9764F0BC.title: "Hipogrifo"
+	quest.397C3CDD28319C4E.quest_desc: [
+		"Pluma, hierro y palo. Campamentos de arqueólogos, círculos de piedra y túmulos antiguos esconden tierra y arena sospechosas: cepilla despacio."
+	]
+	quest.397C3CDD28319C4E.quest_subtitle: "Era 1"
+	quest.3985386476291FF4.quest_desc: [
+		"Prende fuego al fruto en el suelo: la llama se vuelve violeta. Tírale un diamante."
+	]
+	quest.3985386476291FF4.quest_subtitle: "Era 3"
+	quest.39A2BC14134479E8.quest_desc: [
+		"Convierte el giro de la rueda o del molino en energía. A partir de aquí, tiende cables."
+	]
+	quest.39A2BC14134479E8.quest_subtitle: "Era 3"
+	quest.39C1F92550843103.quest_desc: [
+		"En una arboleda, el Questing Ram espera lana de los dieciséis colores. A cambio da el Crumble Horn y un saco con bloques valiosos."
+	]
+	quest.39C1F92550843103.quest_subtitle: "Era 2"
+	quest.39C1F92550843103.title: "El carnero de la lana"
+	quest.39C65577DDDCB63B.quest_desc: [
+		"Energía sin cables para las máquinas de alrededor. Un solo cable hasta él y olvídate del resto."
+	]
+	quest.39C65577DDDCB63B.quest_subtitle: "Era 6"
+	quest.39DA574A6147E51E.quest_desc: [
+		"Muestra cuánto de un objeto entra o sale de la red por segundo."
+	]
+	quest.39DA574A6147E51E.quest_subtitle: "Era 7"
+	quest.39FD892F3B7A2961.quest_desc: [
+		"Corta los peces con un cuchillo de filetear: los grandes rinden mucho más que un pez común."
+	]
+	quest.39FD892F3B7A2961.quest_subtitle: "Era 1"
+	quest.3A1D78BA650E13A0.quest_desc: [
+		"Hierve agua con uranio y alimenta la turbina. Sin agua se funde; con el tanque de residuos lleno, suelta radiación."
+	]
+	quest.3A1D78BA650E13A0.quest_subtitle: "Era 4"
+	quest.3A299E6129530491.quest_desc: [
+		"El Ferrous Wroughtnaut siempre entrega uno. También aparece en cofres de minas abandonadas."
+	]
+	quest.3A299E6129530491.quest_subtitle: "Era 1"
+	quest.3A3C483A904EF8D6.quest_desc: [
+		"El panel. Solo uno por reactor, y muestra el calor y el combustible."
+	]
+	quest.3A3C483A904EF8D6.quest_subtitle: "Era 6"
+	quest.3A72E01437A71B6F.quest_desc: [
+		"El Forgotten Guardian del Undergarden siempre entrega uno. El guardián anciano del océano, a veces."
+	]
+	quest.3A72E01437A71B6F.quest_subtitle: "Era 1"
+	quest.3A827484A1DDEF26.quest_desc: [
+		"Separa grumos en gemas de metal y líquidos en sus partes. Con ella, cada mineral rinde al máximo."
+	]
+	quest.3A827484A1DDEF26.quest_subtitle: "Era 6"
+	quest.3A9F85DFEE2A6111.quest_desc: [
+		"El armazón de las máquinas de cultivo, ganadería y energía."
+	]
+	quest.3A9F85DFEE2A6111.quest_subtitle: "Era 4"
+	quest.3AD3B37B44405EF7.quest_desc: [
+		"El latón abre la parte que piensa: filtros, brazos y máquinas que solo trabajan cuando quieres."
+	]
+	quest.3AD3B37B44405EF7.quest_subtitle: "Era 2"
+	quest.3AD54717D866A7F9.quest_desc: [
+		"El Djinni es más fuerte: cambia el tiempo, tritura mejor y cuida máquinas. Su ritual pide más tiza."
+	]
+	quest.3AD54717D866A7F9.quest_subtitle: "Era 3"
+	quest.3AD72C2B51DFFA21.quest_desc: [
+		"El libro va en su propia ranura, no en la mano. Mantén la tecla de hechizos y gira la rueda para elegir."
+	]
+	quest.3AD72C2B51DFFA21.quest_subtitle: "Era 5"
+	quest.3BD872331F5C8E4E.quest_desc: [
+		"Junta solo los genes iguales hasta que sean puros. Pide señal de redstone. El gen va en el dulce de miel, y el dulce, a la abeja."
+	]
+	quest.3BD872331F5C8E4E.quest_subtitle: "Era 3"
+	quest.3BEB9838842DFA66.quest_desc: [
+		"Déjalo en el suelo, cerca de agua, sol y setas: se vuelve tierra rica, donde las plantas crecen más rápido."
+	]
+	quest.3BEB9838842DFA66.quest_subtitle: "Era 1"
+	quest.3BF72D6364980B50.quest_desc: [
+		"Usa el libro en ella para aprender glifos nuevos: cada uno pide objetos y experiencia. También graba hechizos en pergaminos."
+	]
+	quest.3BF72D6364980B50.quest_subtitle: "Era 1"
+	quest.3C2B80D3FD978A4F.quest_desc: [
+		"Muestra lo que ya probaste. Cada pocas comidas nuevas dan un corazón más, hasta veinte: la mejor armadura de este pack."
+	]
+	quest.3C2B80D3FD978A4F.quest_subtitle: "Era 1"
+	quest.3CB4005AA7A7A559.quest_desc: [
+		"Cosecha plantas y tala árboles enteros. Deja un lodo: el refinador saca de él arena, arcilla y tierra."
+	]
+	quest.3CB4005AA7A7A559.quest_subtitle: "Era 4"
+	quest.3CD359E54D403133.quest_desc: [
+		"Busca nodos de mineral en la piedra base y pon el taladro encima. El nodo nunca se agota."
+	]
+	quest.3CD359E54D403133.quest_subtitle: "Era 6"
+	quest.3D0D72AFB6B3EC85.quest_desc: [
+		"Con un espíritu en la caja y sangre en el tanque, da los objetos de esa criatura para siempre. Necesita una sala de ladrillos de sangre oscura."
+	]
+	quest.3D0D72AFB6B3EC85.quest_subtitle: "Era 6"
+	quest.3D2B6C5EE1A4E73A.quest_desc: [
+		"Cepilla la tierra con fósiles de los huesos que asoman del suelo. Cada animal tiene dos partes: cabeza y cuerpo."
+	]
+	quest.3D2B6C5EE1A4E73A.quest_subtitle: "Era 1"
+	quest.3D2B6C5EE1A4E73A.title: "Un fósil"
+	quest.3D53553F1507E93B.quest_desc: [
+		"Puesto en un tubo, suelta el aire antes de que reviente. La pieza más barata que salva toda la base."
+	]
+	quest.3D53553F1507E93B.quest_subtitle: "Era 4"
+	quest.3D54DC15976C6637.quest_desc: [
+		"Era 3: ladrillo del Nether, varas de blaze y una poción de regeneración. Las estanterías del Nether tiran hacia la Quanta."
+	]
+	quest.3D54DC15976C6637.quest_subtitle: "Era 3"
+	quest.3D54DDB50189D145.quest_desc: [
+		"Vincúlala a un bloque y se aclara cuanto más cerca estés. Encuentra piedra del otro mundo."
+	]
+	quest.3D54DDB50189D145.quest_subtitle: "Era 3"
+	quest.3D7EC1578F980305.quest_desc: [
+		"Gases y lodos de Mekanism guardados en la red, como si fueran objetos."
+	]
+	quest.3D7EC1578F980305.quest_subtitle: "Era 5"
+	quest.3DA718BCE1D2DEB1.quest_desc: [
+		"El primer armazón, hecho a mano. Sirve solo para las dos o tres máquinas que abren el mod."
+	]
+	quest.3DA718BCE1D2DEB1.quest_subtitle: "Era 4"
+	quest.3DAC1EBE717E5450.quest_desc: [
+		"Diez mil velas: dos millones de FE por tick."
+	]
+	quest.3DAC1EBE717E5450.quest_subtitle: "Era 8"
+	quest.3DAC1EBE717E5450.title: "Media esfera"
+	quest.3DCA7A99656FBBAE.quest_desc: [
+		"Hierve lo que sea y recoge el mercurio, la energía de todo. La piedra sirve, pero rinde poco."
+	]
+	quest.3DCA7A99656FBBAE.quest_subtitle: "Era 4"
+	quest.3DD90504D785EDB9.quest_desc: [
+		"Tira lingotes de hierro al suelo y explota dinamita encima. Algunos se pierden; luego la cámara de presión lo hace sin pérdidas."
+	]
+	quest.3DD90504D785EDB9.quest_subtitle: "Era 4"
+	quest.3E1B8C57523ED642.quest_desc: [
+		"El calendario muestra la estación y su día. El frío y el calor cambian con ella, y cada planta tiene su época: pasa el ratón por la semilla para verla."
+	]
+	quest.3E1B8C57523ED642.quest_subtitle: "Era 1"
+	quest.3E1B8C57523ED642.title: "Las estaciones del año"
+	quest.3E292A22260B2A8A.quest_desc: [
+		"Aceite de semillas y etanol hacen biodiésel; el generador hace el resto. Es la energía fuerte del mod."
+	]
+	quest.3E292A22260B2A8A.quest_subtitle: "Era 3"
+	quest.3E292A22260B2A8A.title: "Generador diésel"
+	quest.3E494050BF7D0308.quest_desc: [
+		"Mil velas en órbita. Empaquetarlas de ocho en ocho facilita el transporte."
+	]
+	quest.3E494050BF7D0308.quest_subtitle: "Era 8"
+	quest.3E494050BF7D0308.title: "El sol ha sido avisado"
+	quest.3E77F7392592B357.quest_desc: [
+		"Netherita, aleación y toda la red a la espalda. Funciona con energía y solo se viste en la era 8."
+	]
+	quest.3E77F7392592B357.quest_subtitle: "Era 8"
+	quest.3E77F7392592B357.title: "Armadura cuántica"
+	quest.3EADE3895C5AF576.quest_desc: [
+		"Llena herramientas de aire y recibe sus mejoras. Las máquinas también aceptan mejoras: mira la pestaña de cada una."
+	]
+	quest.3EADE3895C5AF576.quest_subtitle: "Era 4"
+	quest.3ECEBCFC7038CE24.quest_desc: [
+		"Habla con él y acepta el combate. Cambia de arma a mitad de la pelea y se detiene a comer cuando está mal: golpéalo entonces para que se cure menos."
+	]
+	quest.3ECEBCFC7038CE24.quest_subtitle: "Era 6"
+	quest.3ECEBCFC7038CE24.title: "La prueba del Guardián"
+	quest.3ED2C11481C3CF48.quest_desc: [
+		"Era 4, de lo hondo de la tierra. Da más Eterna que las anteriores."
+	]
+	quest.3ED2C11481C3CF48.quest_subtitle: "Era 4"
+	quest.3ED9C83A9F5B1CE1.quest_desc: [
+		"La máquina central de EvilCraft. Hace las gemas de poder sin necesidad del charco."
+	]
+	quest.3ED9C83A9F5B1CE1.title: "Infusor de sangre"
+	quest.3EF106C002366EA2.quest_desc: [
+		"Ponla junto a la colmena: caben cinco abejas en vez de tres, y empieza a aceptar mejoras."
+	]
+	quest.3EF106C002366EA2.quest_subtitle: "Era 3"
+	quest.3F011578CE9A091D.quest_desc: [
+		"El mineral da el doble de polvo. Después, la forja de fragmentos rinde aún más."
+	]
+	quest.3F011578CE9A091D.quest_subtitle: "Era 6"
+	quest.3FC6BB1403EE6162.quest_desc: [
+		"Más manos para el mismo pedido: hace pasos a la vez."
+	]
+	quest.3FC6BB1403EE6162.quest_subtitle: "Era 5"
+	quest.3FCDC35AB49A8733.quest_desc: [
+		"Entran cuatro piezas y sale una terminada, gastando menos que en la mesa. El núcleo de la era empieza aquí."
+	]
+	quest.3FCDC35AB49A8733.quest_subtitle: "Era 6"
+	quest.40459388DB005822.quest_desc: [
+		"Las brujas sueltan la pupila, una de cada diez. Únela a un ojo de ender."
+	]
+	quest.40459388DB005822.quest_subtitle: "Era 3"
+	quest.40AB5349E147E25E.quest_desc: [
+		"La cabeza aún funciona después de cortada. Una sola vez: guárdala para quien lo merezca."
+	]
+	quest.40AB5349E147E25E.quest_subtitle: "Era 1"
+	quest.40B2D533DFACC288.quest_desc: [
+		"Lo que se mina tras cada portal también se vuelve planta. Lleva cuatro del material al altar, con la esencia correcta."
+	]
+	quest.40B2D533DFACC288.quest_subtitle: "Era 4"
+	quest.40B2D533DFACC288.title: "Semillas de otro mundo"
+	quest.40C6E4FC590CE7DD.quest_desc: [
+		"El horno de sangre. Transforma objetos y llena tanques; las promesas puestas en él lo hacen más rápido y fuerte."
+	]
+	quest.40C6E4FC590CE7DD.quest_subtitle: "Era 6"
+	quest.40C700A55A876EE6.quest_desc: [
+		"Una singularidad, polvo de perla y polvo de piedra celeste, con lava."
+	]
+	quest.40C700A55A876EE6.quest_subtitle: "Era 7"
+	quest.40D2EDEA674712AA.quest_desc: [
+		"El bastón da órdenes: quedarse, seguir, vigilar. Agachado, marca dónde está su casa."
+	]
+	quest.40D2EDEA674712AA.quest_subtitle: "Era 1"
+	quest.40D7F0CC3E2D3EF2.quest_desc: [
+		"Sale de los cofres de sus campamentos o, raramente, de los Denizens. Con ella puesta no te encaran. No rompas su fogata."
+	]
+	quest.40D7F0CC3E2D3EF2.quest_subtitle: "Era 4"
+	quest.40E42F976441EBB2.quest_desc: [
+		"Tala el árbol de enfrente y lo recoge todo. Con un colocador al lado, madera sin fin."
+	]
+	quest.40E42F976441EBB2.quest_subtitle: "Era 6"
+	quest.40F88F6F86703EF7.quest_desc: [
+		"La misma mesa, con memoria y energía: graba la receta y la monta sola con lo que traigan los tubos."
+	]
+	quest.40F88F6F86703EF7.quest_subtitle: "Era 6"
+	quest.41343FF1BD6BEDDE.quest_desc: [
+		"La cápsula que enciende la fusión. Llénala con el combustible de deuterio y tritio y solo entonces ponla en el controlador."
+	]
+	quest.41343FF1BD6BEDDE.quest_subtitle: "Era 4"
+	quest.4172A49E840D8567.quest_desc: [
+		"Mejórala en la mesa con la mochila llena: nada se cae. La de netherita no arde."
+	]
+	quest.4172A49E840D8567.quest_subtitle: "Era 1"
+	quest.41B668AF3BE42D0E.quest_desc: [
+		"Haz clic en una criatura y entra; haz clic en el suelo y sale. También sirve con aldeanos."
+	]
+	quest.41B668AF3BE42D0E.quest_subtitle: "Era 4"
+	quest.4210C273EBA48B0D.quest_desc: [
+		"Resina de los árboles torreya. Quita la corteza del tronco con un hacha: a veces sale un trozo."
+	]
+	quest.4210C273EBA48B0D.quest_subtitle: "Era 6"
+	quest.4216B08B15F16344.quest_desc: [
+		"El último jefe. Vive en islas a diez mil bloques del centro del End. Derriba los cristales, rompe el escudo, vence al dragón y solo entonces rompe el cristal del caos. Ve con armadura dracónica cargada."
+	]
+	quest.4216B08B15F16344.title: "Chaos Guardian"
+	quest.42C221A8D97D5215.quest_desc: [
+		"Una pantalla para miles de objetos, sin electricidad. Los estabilizadores que la apuntan dan más espacio."
+	]
+	quest.42C221A8D97D5215.quest_subtitle: "Era 3"
+	quest.42CA8D30A88A2A5C.quest_desc: [
+		"Rompe un generador de monstruos, vincula el alma que quieras y dale energía. Nadie tiene que estar cerca."
+	]
+	quest.42CA8D30A88A2A5C.quest_subtitle: "Era 4"
+	quest.42CBBB2FCFD10415.quest_desc: [
+		"Más fuerte que la caña común y con lugar para anzuelo, cebo e hilo. Cada bioma tiene sus peces."
+	]
+	quest.42CBBB2FCFD10415.quest_subtitle: "Era 1"
+	quest.42E3EDB99E5B593D.quest_desc: [
+		"Separa el agua en hidrógeno y oxígeno. El oxígeno va a la cámara de purificación; el hidrógeno, a la mochila propulsora."
+	]
+	quest.42E3EDB99E5B593D.quest_subtitle: "Era 4"
+	quest.42F46CA560954D80.quest_desc: [
+		"Hace crecer a la cría. Obedece a quien la incubó y, de adulta, te lleva en su lomo."
+	]
+	quest.42F46CA560954D80.quest_subtitle: "Era 1"
+	quest.430776D48CA7E3C1.quest_desc: [
+		"Solo él extrae Dreadrock y Rogdorium. Las pepitas del Guardián dan el lingote y los cofres de las catacumbas, la plantilla: une ambos a un pico de Cloggrum en la mesa de herrería. Los cofres de minas abandonadas a veces traen uno listo."
+	]
+	quest.430776D48CA7E3C1.title: "Pico Olvidado"
+	quest.43169F6D43C4F582.quest_desc: [
+		"El templo de la jungla. Cuidado con los hilos del suelo."
+	]
+	quest.43169F6D43C4F582.quest_subtitle: "Era 1"
+	quest.433A1C2A54FBE35E.quest_desc: [
+		"Viste la armadura que protege del frío y muestra otra. El botón está en el inventario, junto al muñeco. La de encima es solo apariencia."
+	]
+	quest.433A1C2A54FBE35E.quest_subtitle: "Era 1"
+	quest.433A1C2A54FBE35E.title: "Otra ropa por encima"
+	quest.4366118965480F84.quest_desc: [
+		"La última baba, hecha de oscuridad. Cambia bloques de netherita."
+	]
+	quest.4366118965480F84.quest_subtitle: "Era 6"
+	quest.4385FC1B0A308ACA.quest_desc: [
+		"El ritual de Ars llama a la Quimera cuando ofreces espina, cuerno y ala de los Wilden. Necesitas tres tributos: uno para el libro y dos para el sello."
+	]
+	quest.4385FC1B0A308ACA.title: "La Quimera"
+	quest.43972B0B047F5BCE.quest_desc: [
+		"De las montañas. Agáchate y salta: rebotas en el suelo sin daño, y cada rebote refuerza tu golpe."
+	]
+	quest.43972B0B047F5BCE.quest_subtitle: "Era 1"
+	quest.43AA985E09A404E8.quest_desc: [
+		"Elige bloques en un filtro y los trae en un radio de hasta 32, sin dejar hoyos. La mejor máquina del mod."
+	]
+	quest.43AA985E09A404E8.quest_subtitle: "Era 4"
+	quest.43E5C45F12AFF5E9.quest_desc: [
+		"La piedra de molino saca un poco de cuarzo de la diorita. Es para los tubos de electrones; el resto espera al Nether."
+	]
+	quest.43E5C45F12AFF5E9.title: "Cuarzo de la diorita"
+	quest.43F89C3B7151D857.quest_desc: [
+		"Solo le duele de verdad un golpe en la boca abierta. Ayudan el arco y los hechizos. El escudo no detiene la mordida. En los cofres de la torre del Liche hay pociones de resistencia al fuego."
+	]
+	quest.43F89C3B7151D857.title: "La Hidra"
+	quest.44392F9BCE37855C.quest_desc: [
+		"El más barato. Ponle lava a los lados y trabaja solo; con combustible dentro rinde mucho más."
+	]
+	quest.44392F9BCE37855C.quest_subtitle: "Era 4"
+	quest.4454E1AD4C47ADEF.quest_desc: [
+		"Puntos unidos por luz. Haz clic en dos con la llave y el camino está hecho, sin tubo en medio."
+	]
+	quest.4454E1AD4C47ADEF.quest_subtitle: "Era 5"
+	quest.445D4D5688E469F8.quest_desc: [
+		"Veinte discos en el espacio de diez."
+	]
+	quest.445D4D5688E469F8.quest_subtitle: "Era 5"
+	quest.446C646B7EF8E5D6.quest_desc: [
+		"Quema carbón y carga las herramientas. Los carbones de las mejores babas rinden mucho más."
+	]
+	quest.446C646B7EF8E5D6.quest_subtitle: "Era 6"
+	quest.4479512B0A282E4D.quest_desc: [
+		"Dibuja el círculo del djinni, pon los ingredientes en los cuencos y usa el libro ya vinculado al espíritu. El sello lleva cuatro matrices."
+	]
+	quest.4479512B0A282E4D.title: "El djinni"
+	quest.44C07CE115DDA08B.quest_desc: [
+		"Une ingredientes del Aether en algo nuevo. Hay uno en cada mazmorra de latón, pero se puede fabricar."
+	]
+	quest.44C07CE115DDA08B.quest_subtitle: "Era 5"
+	quest.44E83F633493B31E.quest_desc: [
+		"En la cámara de imbuición, con tres pedestales alrededor: botón de piedra, redstone y reloj. El sello lleva cuatro."
+	]
+	quest.44E83F633493B31E.title: "Esencia de manipulación"
+	quest.44F0518A3B6584DE.quest_desc: [
+		"Una calavera que frena el fuego por ti. La eterna, hecha con la estrella del mod, no se acaba nunca."
+	]
+	quest.44F0518A3B6584DE.quest_subtitle: "Era 6"
+	quest.4505FA4B8997C0C8.quest_desc: [
+		"La puerta de la esfera: uno mete energía y otro la saca. Pon vidrio encima o debajo y haz clic para enlazar."
+	]
+	quest.4505FA4B8997C0C8.quest_subtitle: "Era 7"
+	quest.45189153AD80D217.quest_desc: [
+		"Atrae el Aura cercana e infunde lo que tenga encima. La estructura de piedra y oro está en el libro."
+	]
+	quest.45189153AD80D217.quest_subtitle: "Era 2"
+	quest.4554078203E28330.quest_desc: [
+		"Un huerto creciendo alrededor ya da Fuente. Los otros bloques del tipo usan fuego, pociones, comida o animales."
+	]
+	quest.4554078203E28330.quest_subtitle: "Era 1"
+	quest.45676F0F3A9A8A63.quest_desc: [
+		"Ponle agua y con el tiempo se vuelve el disolvente que separa el azufre. Un cristal dentro lo acelera mucho."
+	]
+	quest.45676F0F3A9A8A63.quest_subtitle: "Era 4"
+	quest.4580D8A4D279EF34.quest_desc: [
+		"Cuanta más energía guarda, más grande el hoyo que abre de una vez. Cuidado con el suelo de tu casa."
+	]
+	quest.4580D8A4D279EF34.quest_subtitle: "Era 4"
+	quest.45A3B32A9358189E.quest_desc: [
+		"Junta polvo de neutrón de la nada, sin energía y sin prisa. Haz varios pronto: la última pieza lleva cerca de cien lingotes, contando los del Infinito."
+	]
+	quest.45A3B32A9358189E.title: "Recolector de neutrones"
+	quest.45C5CE8652C3870D.quest_desc: [
+		"Quita maldiciones y, lleno de sangre, pasa encantamientos de un objeto a un libro."
+	]
+	quest.45C5CE8652C3870D.quest_subtitle: "Era 6"
+	quest.461F68EAC84F47B5.quest_desc: [
+		"Cose lana, cuero o piel de cabra en la armadura contra el frío. La piel de hoglin y las escamas de camaleón, contra el calor."
+	]
+	quest.461F68EAC84F47B5.quest_subtitle: "Era 1"
+	quest.466325C353312336.quest_desc: [
+		"El metal raro de las profundidades. Va en las piezas más altas del mod."
+	]
+	quest.466325C353312336.quest_subtitle: "Era 5"
+	quest.46729FE2E238370F.quest_desc: [
+		"Guarda Fuente, la fuerza de los aparatos mágicos. Ponlo cerca de los bloques que la producen."
+	]
+	quest.46729FE2E238370F.quest_subtitle: "Era 1"
+	quest.467D574AC3B3DF1C.quest_desc: [
+		"Saca el encantamiento que elijas y lo pone en un libro. El objeto sigue entero."
+	]
+	quest.467D574AC3B3DF1C.quest_subtitle: "Era 7"
+	quest.467FF3B6D641F3EF.quest_desc: [
+		"Ocho pedestales alrededor, una semilla vacía en el centro. Pon esencia y el material y se vuelve planta: hierro, redstone, hasta diamante."
+	]
+	quest.467FF3B6D641F3EF.quest_subtitle: "Era 3"
+	quest.46B8B038586BA09D.quest_desc: [
+		"Calma a las abejas enfadadas y hace crecer a las crías. Dentro de un nido vacío, atrae una abeja nueva."
+	]
+	quest.46B8B038586BA09D.quest_subtitle: "Era 3"
+	quest.46BDFAC9732AE9A6.quest_desc: [
+		"Pide plástico: la creosota se vuelve resina, y la resina, láminas. Es hora de conectar los primeros generadores y cables. El sello lleva cuatro."
+	]
+	quest.46BDFAC9732AE9A6.title: "Electrónica avanzada"
+	quest.46E65E5C37D58DB4.quest_desc: [
+		"En un proveedor de patrones, también manda energía a la máquina. Un cable menos."
+	]
+	quest.46E65E5C37D58DB4.quest_subtitle: "Era 5"
+	quest.470B722031E6BCBC.quest_desc: [
+		"Mata todo en un área enfrente, con energía. En su pantalla, activa la recogida: los objetos van al cofre de al lado y la experiencia se guarda."
+	]
+	quest.470B722031E6BCBC.quest_subtitle: "Era 7"
+	quest.470BDE88CC40808C.quest_desc: [
+		"El primer molino. Hace harina, tintes y polvo de hueso, y da cuarzo antes del Nether."
+	]
+	quest.470BDE88CC40808C.quest_subtitle: "Era 1"
+	quest.471867428538FC2C.quest_desc: [
+		"Dos pergaminos iguales se vuelven uno de mayor nivel. También pone un hechizo en una espada y orbes en la armadura."
+	]
+	quest.471867428538FC2C.quest_subtitle: "Era 5"
+	quest.472920604D6D0703.quest_desc: [
+		"Guarda un lugar y te lleva hasta él. La versión avanzada tiene una lista entera y sirve al grupo."
+	]
+	quest.472920604D6D0703.quest_subtitle: "Era 7"
+	quest.474AD3B9AC2D2233.quest_desc: [
+		"Muele criaturas en carne líquida y slime rosa, sin soltar objetos. El slime rosa es el secreto del siguiente armazón."
+	]
+	quest.474AD3B9AC2D2233.quest_subtitle: "Era 4"
+	quest.4752CD1C73474E77.quest_desc: [
+		"Un Carbuncle corriendo en la rueda gira las máquinas de Create. Pon un bloque de oro delante y corre más."
+	]
+	quest.4752CD1C73474E77.quest_subtitle: "Era 2"
+	quest.4772290BABAACD70.quest_desc: [
+		"Elige el encantamiento y el nivel, sin suerte. Gasta almas guardadas en el Arcane Catalyst."
+	]
+	quest.4772290BABAACD70.quest_subtitle: "Era 6"
+	quest.47835D27D8094418.quest_desc: [
+		"Las emociones se vuelven objetos. Alegría, miedo, ira y tristeza: los aparatos de la naturaleza las piden todas."
+	]
+	quest.47835D27D8094418.quest_subtitle: "Era 2"
+	quest.478F3026E085BFA1.quest_desc: [
+		"Las hembras viejas guardan huevos. El de fuego eclosiona en llamas, el de hielo en agua fría y el de rayo bajo la lluvia."
+	]
+	quest.478F3026E085BFA1.quest_subtitle: "Era 1"
+	quest.478F3026E085BFA1.title: "Huevo de dragón"
+	quest.47A56ED4E8236D8A.quest_desc: [
+		"La carcasa de la computadora grande. Dentro caben memoria, aceleradores y más."
+	]
+	quest.47A56ED4E8236D8A.quest_subtitle: "Era 7"
+	quest.47BC4DD53630B9C4.quest_desc: [
+		"El Ancient Remnant siempre entrega uno. Las pirámides del desierto y las mazmorras guardan otros."
+	]
+	quest.47BC4DD53630B9C4.quest_subtitle: "Era 1"
+	quest.47C63A5C5CC07E74.quest_desc: [
+		"Usa la reliquia y gana experiencia. Abre su pantalla y gasta los puntos en la habilidad que más uses."
+	]
+	quest.47C63A5C5CC07E74.quest_subtitle: "Era 1"
+	quest.47C63A5C5CC07E74.title: "Toda reliquia crece"
+	quest.47F869ABFA157B45.quest_desc: [
+		"Vive en cuevas bajo las montañas, y el sol lo convierte en piedra. Su piel da armadura, y su arma te la llevas."
+	]
+	quest.47F869ABFA157B45.quest_subtitle: "Era 1"
+	quest.47F869ABFA157B45.title: "Trol"
+	quest.47F8CE6ABF69E6AF.quest_desc: [
+		"Todo ritual de fabricación usa esta tiza. Haz la versión impura y échala al fuego de los espíritus."
+	]
+	quest.47F8CE6ABF69E6AF.title: "Tiza morada"
+	quest.47F9A74529190566.quest_desc: [
+		"Hierro con Aura. Las herramientas hechas de él se reparan con el Aura que llevas."
+	]
+	quest.47F9A74529190566.quest_subtitle: "Era 2"
+	quest.48009818B2611922.quest_desc: [
+		"Guarda los patrones y manda los ingredientes a la máquina de al lado. Lo que devuelva vuelve a la red."
+	]
+	quest.48009818B2611922.quest_subtitle: "Era 5"
+	quest.482033C4BCE50755.quest_desc: [
+		"Una mesa para los dioses, rodeada de oro y flores. Pon la ofrenda, lanza el espíritu y espera el rayo."
+	]
+	quest.482033C4BCE50755.quest_subtitle: "Era 3"
+	quest.48374507D116E4F0.quest_desc: [
+		"Haz clic con él en una máquina y se convierte en fábrica: varias piezas a la vez, sin desmontar nada."
+	]
+	quest.48374507D116E4F0.quest_subtitle: "Era 4"
+	quest.4838861248383A00.quest_desc: [
+		"Sale en cofres de las colinas medianas. O rodea de mesas de trabajo un Maze Map Focus, raro en los Minotauros. Desmonta, repara y pasa encantamientos, por experiencia."
+	]
+	quest.4838861248383A00.quest_subtitle: "Era 2"
+	quest.48417CD2633175F6.quest_desc: [
+		"Con cuatro salidas apiladas y calor, separa el petróleo en diésel, queroseno, gasolina y GLP."
+	]
+	quest.48417CD2633175F6.quest_subtitle: "Era 4"
+	quest.4883E18B84CAB2A2.quest_desc: [
+		"Pez de mar abierto. Atún, halibut y bacalao solo vienen del océano; piraña y tambaquí, de la selva."
+	]
+	quest.4883E18B84CAB2A2.quest_subtitle: "Era 1"
+	quest.48893E90B4498EC7.quest_desc: [
+		"El desplegador usa un objeto como si fueras tú. Es quien monta piezas por etapas."
+	]
+	quest.48893E90B4498EC7.title: "La mano de la fábrica"
+	quest.48A1373CB42FE5BD.quest_desc: [
+		"Calienta los odres guardados dentro. La nevera hace lo contrario. Lleva uno de cada al viajar."
+	]
+	quest.48A1373CB42FE5BD.quest_subtitle: "Era 1"
+	quest.48B8EAC36D6EB3D1.quest_desc: [
+		"El reactor grande. Puede hervir agua en vez de dar energía directa, y entonces la turbina rinde mucho más."
+	]
+	quest.48B8EAC36D6EB3D1.quest_subtitle: "Era 6"
+	quest.48E6F07FB2C8463F.quest_desc: [
+		"Raíz viva, hierro y oro, y luego el horno. Va en el núcleo y da buenas herramientas."
+	]
+	quest.48E6F07FB2C8463F.title: "Madera de hierro"
+	quest.48F83736C44C622F.quest_desc: [
+		"Elige qué es basura: el jarro la destruye al recogerla y da un poco de experiencia. Agachado, lo enciendes y apagas."
+	]
+	quest.48F83736C44C622F.quest_subtitle: "Era 2"
+	quest.49093105E966285C.quest_desc: [
+		"Saca la energía guardada en la red y la entrega a las máquinas de alrededor."
+	]
+	quest.49093105E966285C.quest_subtitle: "Era 5"
+	quest.494085CD8DA68C7E.quest_desc: [
+		"Sus hojas devuelven Aura al lugar mientras mueren. Así se repara lo que gastaste."
+	]
+	quest.494085CD8DA68C7E.quest_subtitle: "Era 2"
+	quest.4942CA9EAE05FCF1.quest_desc: [
+		"Una lanza hecha con su pétalo y su enredadera."
+	]
+	quest.4942CA9EAE05FCF1.quest_subtitle: "Era 6"
+	quest.497EB347E05C5D82.quest_desc: [
+		"Una sierra solo para marcos: elige la forma y paga en cubos."
+	]
+	quest.497EB347E05C5D82.quest_subtitle: "Era 1"
+	quest.49B469D377D33F3A.quest_desc: [
+		"La primera pieza de la última era. Haz muchas: la mesa y las máquinas de neutrones se hacen con ellas."
+	]
+	quest.49B469D377D33F3A.quest_subtitle: "Era 8"
+	quest.49DAD3ED468295E5.quest_desc: [
+		"Duerme en la nieve con un cristal en la mano. Pelea de frente, o agáchate e intenta quitárselo sin despertarlo."
+	]
+	quest.49DAD3ED468295E5.quest_subtitle: "Era 1"
+	quest.49DAD3ED468295E5.title: "Frostmaw"
+	quest.49E73DB708FE40D5.quest_desc: [
+		"Recibe energía y la mete en tu red inalámbrica. Crea la red en su pantalla y ponle nombre."
+	]
+	quest.49E73DB708FE40D5.quest_subtitle: "Era 6"
+	quest.49ECC96DAEB183DA.quest_desc: [
+		"Vierte el plástico fundido en el suelo y espera a que endurezca. Drones, placas y mejores tubos lo piden."
+	]
+	quest.49ECC96DAEB183DA.quest_subtitle: "Era 4"
+	quest.49F3E188DDFD9335.quest_desc: [
+		"Una puerta demasiado pequeña para ti, pero no para un espíritu. Pon un minero dentro y vacíala siempre."
+	]
+	quest.49F3E188DDFD9335.quest_subtitle: "Era 3"
+	quest.4A6F19395E68275E.quest_desc: [
+		"Una gema rara de las islas. Sus herramientas empiezan más rápidas que las de diamante y se frenan al gastarse."
+	]
+	quest.4A6F19395E68275E.quest_subtitle: "Era 5"
+	quest.4A86E34943CC4562.quest_desc: [
+		"Un cofre que crece: junta varios y se vuelven uno. Las cintas y los brazos lo ven entero."
+	]
+	quest.4A86E34943CC4562.quest_subtitle: "Era 1"
+	quest.4AB586AD7B112B78.quest_desc: [
+		"Tu almacén en el bolsillo. Vincúlalo en un punto de acceso inalámbrico y carga la batería."
+	]
+	quest.4AB586AD7B112B78.quest_subtitle: "Era 5"
+	quest.4B31F43E80BA0F0C.quest_desc: [
+		"Todos los que pones comparten la misma Fuente, en cualquier lugar. Se acabaron las filas de repetidores."
+	]
+	quest.4B31F43E80BA0F0C.quest_subtitle: "Era 2"
+	quest.4B34EDAE853FF04C.quest_desc: [
+		"El Stalker sale de las vasijas del templo antiguo y lleva uno. La fuente del templo también guarda algunos."
+	]
+	quest.4B34EDAE853FF04C.title: "Cristal de alma"
+	quest.4B53813407E7D5A7.quest_desc: [
+		"Agua sin fin para las recetas y para llenar cubos."
+	]
+	quest.4B53813407E7D5A7.quest_subtitle: "Era 1"
+	quest.4B5A6DD468986EC1.quest_desc: [
+		"Láminas de plástico para las piezas finales: traje contra la radiación, élitros reforzados y la armadura MekaSuit."
+	]
+	quest.4B5A6DD468986EC1.quest_subtitle: "Era 4"
+	quest.4B5B5660486B9055.quest_desc: [
+		"Pico, hacha, pala y espada en una sola herramienta eléctrica. La tecla de modo cambia la velocidad."
+	]
+	quest.4B5B5660486B9055.quest_subtitle: "Era 4"
+	quest.4B8FCB945B06E200.quest_desc: [
+		"Create cocina por ti: el Blaze Burner calienta la olla, el Mechanical Arm mueve los ingredientes y un Deployer con cuchillo corta en la tabla."
+	]
+	quest.4B8FCB945B06E200.quest_subtitle: "Era 2"
+	quest.4B8FCB945B06E200.title: "Cocina automática"
+	quest.4B91FD7A8CF469C5.quest_desc: [
+		"Ochenta y un huecos. Todo lo que viene después solo cabe aquí."
+	]
+	quest.4B91FD7A8CF469C5.quest_subtitle: "Era 8"
+	quest.4C5B550138585C72.quest_desc: [
+		"Pon obsidiana dos bloques por encima de la piedra base, tira redstone en el hueco y golpea la obsidiana: baja y la aplasta."
+	]
+	quest.4C5B550138585C72.quest_subtitle: "Era 6"
+	quest.4C9E2B0B74848D14.quest_desc: [
+		"Entrega el collar al esqueleto que duerme en el fondo de la pirámide. Se enfurece más con cada golpe. Lucha alrededor de las columnas."
+	]
+	quest.4C9E2B0B74848D14.title: "Remanente Antiguo"
+	quest.4D06CD5357D9BC0F.quest_desc: [
+		"Una cámara del laberinto del Minotauro guarda el Mazebreaker, mucho más rápido con la piedra de allí. Cuidado: las placas de presión junto a los cofres activan TNT."
+	]
+	quest.4D06CD5357D9BC0F.quest_subtitle: "Era 2"
+	quest.4D11779DA16246DD.quest_desc: [
+		"Lánzalo a una criatura y queda guardada. Lánzalo otra vez y vuelve."
+	]
+	quest.4D11779DA16246DD.quest_subtitle: "Era 6"
+	quest.4D37738D3B264D43.quest_desc: [
+		"Une las dos partes en la mesa de trabajo. El fósil del ocelote espanta a los creepers, y el del lobo, a los esqueletos."
+	]
+	quest.4D37738D3B264D43.quest_subtitle: "Era 1"
+	quest.4DA05D1AEE850547.quest_desc: [
+		"Montarlos a mano llevaría días. Conecta la forja a la red y pide los ocho de una vez."
+	]
+	quest.4DA05D1AEE850547.title: "Ocho chips que piensan"
+	quest.4DB4F2A0BC0BE19B.quest_desc: [
+		"La mesa donde se descubre qué es un artefacto."
+	]
+	quest.4DB4F2A0BC0BE19B.quest_subtitle: "Era 1"
+	quest.4DC3F65F4F3A9435.quest_desc: [
+		"Oscuro, silencioso y lleno de cosas que escuchan. Camina agachado cerca del sculk."
+	]
+	quest.4DC3F65F4F3A9435.title: "El otro lado"
+	quest.4E06F5FA9B768138.quest_desc: [
+		"Consigue una pieza del tesoro de oro. Con las cinco no te quemas y nadas en lava. Demasiado tiempo en agua o lluvia la vuelve obsidiana: más dura, sin ese poder."
+	]
+	quest.4E06F5FA9B768138.quest_subtitle: "Era 5"
+	quest.4E06F5FA9B768138.title: "A prueba de fuego"
+	quest.4E5EB30987C01B65.quest_desc: [
+		"Guarda tres abejas y lo muestra todo en una pantalla. Puedes romperla con ellas dentro, y cosechar no pide hoguera."
+	]
+	quest.4E5EB30987C01B65.quest_subtitle: "Era 3"
+	quest.4E9A53EC182BECF3.quest_desc: [
+		"Otro cubo de veintisiete ladrillos. Hierro con coque da acero, despacio: déjalo trabajar mientras exploras."
+	]
+	quest.4E9A53EC182BECF3.quest_subtitle: "Era 3"
+	quest.4E9A53EC182BECF3.title: "Alto horno"
+	quest.4EA5AB7F94CDD919.quest_desc: [
+		"Mantiene el lugar despierto cuando te vas. Gasta Aura para eso."
+	]
+	quest.4EA5AB7F94CDD919.quest_subtitle: "Era 3"
+	quest.4ECFB295CE027169.quest_desc: [
+		"El último paso del cambio: el nitro toma la forma del azufre del pedestal objetivo. El hierro se vuelve oro, por fin."
+	]
+	quest.4ECFB295CE027169.quest_subtitle: "Era 4"
+	quest.4ED4287651338FE7.quest_desc: [
+		"Una silla de verdad, para sentarse. Hay sofás, mesas, camas y estantes en todas las maderas."
+	]
+	quest.4ED4287651338FE7.quest_subtitle: "Era 1"
+	quest.4ED97B3867B8FAEF.quest_desc: [
+		"Un hechizo para todos los de alrededor a la vez. Cuanto más soplas, más lejos llega."
+	]
+	quest.4ED97B3867B8FAEF.quest_subtitle: "Era 2"
+	quest.4F03F19A9363CBB6.quest_desc: [
+		"Era 7: los cuatro elementos. Une dos focos dobles en el aparato y usa la escuela que quieras."
+	]
+	quest.4F03F19A9363CBB6.quest_subtitle: "Era 7"
+	quest.4F0FC374CFDF7839.quest_desc: [
+		"Sin el Espíritu del Sol, el sol vuelve a ponerse y el día dura el triple que abajo. Cuando anochezca, duerme en una cama de raicielo."
+	]
+	quest.4F0FC374CFDF7839.quest_subtitle: "Era 5"
+	quest.4F0FC374CFDF7839.title: "Por fin, la noche"
+	quest.4F47AFF573017FC1.quest_desc: [
+		"La baba del vacío, para bloques de diamante."
+	]
+	quest.4F47AFF573017FC1.quest_subtitle: "Era 6"
+	quest.4F552BA78B191FBB.quest_desc: [
+		"El líquido de casi todas las reacciones. Sale de agua con polvo cuántico."
+	]
+	quest.4F552BA78B191FBB.quest_subtitle: "Era 7"
+	quest.4F5AAA8013177A00.quest_desc: [
+		"Dolor y tristeza en forma sólida. Los espíritus vengativos sueltan la esencia, y el infusor hace el resto. El sello lleva cuatro."
+	]
+	quest.4F5AAA8013177A00.title: "Garmonbozia"
+	quest.4F5C712AFAF2D62E.quest_desc: [
+		"Une cofres y barriles contiguos en un solo depósito. Un tubo en él los alcanza a todos."
+	]
+	quest.4F5C712AFAF2D62E.quest_subtitle: "Era 1"
+	quest.4F79474D2229894F.quest_desc: [
+		"Entiérralo bajo la tierra de la planta y crecerá más rápido. Los niveles altos llegan más lejos."
+	]
+	quest.4F79474D2229894F.quest_subtitle: "Era 3"
+	quest.4F830C1B22AA5DE6.quest_desc: [
+		"Abre la pantalla del cajón agachado y encájala. Cobre, oro, diamante y netherita multiplican el espacio."
+	]
+	quest.4F830C1B22AA5DE6.quest_subtitle: "Era 1"
+	quest.4F8E488FCA29D8B9.quest_desc: [
+		"El cable del mod. Tiene cuatro niveles, y se mejora ya puesto haciendo clic con una aleación."
+	]
+	quest.4F8E488FCA29D8B9.quest_subtitle: "Era 4"
+	quest.4F934DD53B680AEE.quest_desc: [
+		"Busca petróleo debajo de ti. Camina con él antes de elegir dónde montar la bomba."
+	]
+	quest.4F934DD53B680AEE.quest_subtitle: "Era 3"
+	quest.4FD1B44197DDAEC3.quest_desc: [
+		"Desmonta lo que no sirve y devuelve material. Nunca tires un objeto con nombre."
+	]
+	quest.4FD1B44197DDAEC3.quest_subtitle: "Era 1"
+	quest.505E48794A4E04E7.quest_desc: [
+		"Plántala y la esencia crece en el huerto. Empieza por aquí: todo lo demás es esencia."
+	]
+	quest.505E48794A4E04E7.quest_subtitle: "Era 3"
+	quest.50A973C7E8558DDA.quest_desc: [
+		"Era 6. Desde aquí el altar pide mejores runas y mucha más sangre: una granja de criaturas ayuda."
+	]
+	quest.50A973C7E8558DDA.quest_subtitle: "Era 6"
+	quest.50ACEC4F83199704.quest_desc: [
+		"Un cofre a la espalda. Va en la ranura de accesorio y se abre con una tecla, sin ocupar la armadura."
+	]
+	quest.50ACEC4F83199704.quest_subtitle: "Era 1"
+	quest.50DCFFA115FD3EFA.quest_desc: [
+		"Haz clic en un conector y luego en el otro. No toques un cable activo: da descargas."
+	]
+	quest.50DCFFA115FD3EFA.quest_subtitle: "Era 3"
+	quest.50DCFFA115FD3EFA.title: "Cable de baja tensión"
+	quest.50E99D13B236DCCC.quest_desc: [
+		"Acero en segundos y aleaciones sin esperar. Gasta electrodos de grafito y mucha energía."
+	]
+	quest.50E99D13B236DCCC.quest_subtitle: "Era 3"
+	quest.50E99D13B236DCCC.title: "Horno de arco"
+	quest.519364198BC5E1CD.quest_desc: [
+		"Cobre y zinc en la cuenca caliente. Con él llegan las máquinas que piensan: filtros, brazos y montaje."
+	]
+	quest.519364198BC5E1CD.title: "Latón"
+	quest.51E8F22BAB5A4C78.quest_desc: [
+		"La memoria de la fábrica: guarda el plan mientras monta. Un pedido grande pide mucha memoria."
+	]
+	quest.51E8F22BAB5A4C78.quest_subtitle: "Era 5"
+	quest.52002D592CBEFF98.quest_desc: [
+		"Barato y de un solo uso: vuelve a la última piedra que tocaste. Ten uno antes de cada jefe."
+	]
+	quest.52002D592CBEFF98.quest_subtitle: "Era 1"
+	quest.522A84F9006D6B20.quest_desc: [
+		"Un agujero sin fondo, con filtro. Ponlo al final de la granja para que el cofre nunca se atasque."
+	]
+	quest.522A84F9006D6B20.quest_subtitle: "Era 1"
+	quest.522F032270AF872F.quest_desc: [
+		"El foco mayor refuerza tu elemento sin debilitar los demás y devuelve maná en ciertos lugares. Hay uno para cada elemento."
+	]
+	quest.522F032270AF872F.quest_subtitle: "Era 4"
+	quest.522F35AD29CE1EF9.quest_desc: [
+		"Gira piezas en su sitio. Agachado, recoge la máquina de una vez, sin romper nada."
+	]
+	quest.522F35AD29CE1EF9.quest_subtitle: "Era 1"
+	quest.523DEDAE81F0B01D.quest_desc: [
+		"El Espíritu del Sol del Aether siempre entrega uno. También se fabrica: un ojo de ender, tinta brillante y cuatro corales vivos."
+	]
+	quest.523DEDAE81F0B01D.quest_subtitle: "Era 3"
+	quest.5246EEF10804AAE8.quest_desc: [
+		"Une los cofres con empaquetadores en un solo inventario. Pide en el mostrador y el paquete llega por la cinta o la rana."
+	]
+	quest.5246EEF10804AAE8.quest_subtitle: "Era 1"
+	quest.5255633BB4C88BBC.quest_desc: [
+		"Ocho runas alrededor del altar, un bloque más abajo, y sube de nivel. Las cuatro del medio aceptan runas especiales: más rápida, más honda."
+	]
+	quest.5255633BB4C88BBC.quest_subtitle: "Era 3"
+	quest.52D8C7F8D2EA6CAE.quest_desc: [
+		"Métete en una aeronube azul y te lanzará muy alto. Agachado, solo amortigua la caída. Sirve para subir sin construir nada."
+	]
+	quest.52D8C7F8D2EA6CAE.quest_subtitle: "Era 5"
+	quest.52D8C7F8D2EA6CAE.title: "Hasta el infinito"
+	quest.52F8CD2BE1A15DBB.quest_desc: [
+		"Consigue una pieza del tesoro de plata. Las herramientas llegan lejos y la armadura completa, con guantes, deja volar un poco al mantener el salto."
+	]
+	quest.52F8CD2BE1A15DBB.quest_subtitle: "Era 5"
+	quest.52F8CD2BE1A15DBB.title: "Ganando alas"
+	quest.5302624B86E53D7F.quest_desc: [
+		"Lleva el libro en su propio espacio y añade pergaminos en la mesa de inscripción. Contra los jefes del cielo, curar y protegerse vale más que el daño."
+	]
+	quest.5302624B86E53D7F.title: "Magia de combate"
+	quest.53CF87EACDC89DD2.quest_desc: [
+		"Marca un aparato y pon el emisor en el catalizador: calor a distancia, sin brasero ni carbón."
+	]
+	quest.53CF87EACDC89DD2.quest_subtitle: "Era 4"
+	quest.53D07F7D72781738.quest_desc: [
+		"Ábrela para montar la caña: anzuelo, cebo e hilo. También guarda todo lo de pesca."
+	]
+	quest.53D07F7D72781738.quest_subtitle: "Era 1"
+	quest.5429B4F4680B64D7.quest_desc: [
+		"Piedra sagrada alrededor de una zanita. Con ambrosium como combustible, repara equipo y transforma objetos: de piedra sagrada hace Piedra curativa."
+	]
+	quest.5429B4F4680B64D7.quest_subtitle: "Era 5"
+	quest.544130DCF85DB29F.quest_desc: [
+		"Era 3, en los bastiones del Nether. Los piglins no atacan primero, defienden a quien la lleva y dan más en los trueques."
+	]
+	quest.544130DCF85DB29F.quest_subtitle: "Era 3"
+	quest.545A939F8E72E9EB.quest_desc: [
+		"En la fortaleza los Knight Phantoms pelean en grupo. Golpea al que te embiste: los otros resisten mucho más. Vencerlos abre la Dark Tower."
+	]
+	quest.545A939F8E72E9EB.quest_subtitle: "Era 2"
+	quest.54672AAB0936A900.quest_desc: [
+		"Envuelve el cofre lleno y llévatelo. Se abre igual en el sitio nuevo."
+	]
+	quest.54672AAB0936A900.quest_subtitle: "Era 1"
+	quest.5470646EE09F0523.quest_desc: [
+		"El Foliot es el espíritu más débil y más útil. Escribe su nombre en el libro con el diccionario y responde."
+	]
+	quest.5470646EE09F0523.quest_subtitle: "Era 3"
+	quest.547BF9DD0201D1E5.quest_desc: [
+		"Entra rotación y sale electricidad. Conéctalo a una rueda o a un motor de vapor y alimenta máquinas de otros mods."
+	]
+	quest.547BF9DD0201D1E5.quest_subtitle: "Era 3"
+	quest.54ACB0901065DA20.quest_desc: [
+		"Mira la otra ancla y salta: apareces encima de ella."
+	]
+	quest.54ACB0901065DA20.quest_subtitle: "Era 4"
+	quest.55B52DAC42F01A44.quest_desc: [
+		"Guarda energía. El lado azul recibe y el naranja entrega: cambia cada lado con el martillo."
+	]
+	quest.55B52DAC42F01A44.quest_subtitle: "Era 3"
+	quest.55BD975B438AB32F.quest_desc: [
+		"Una pantalla para todos tus cofres, con mesa incluida. El almacén de quien prefiere la magia a los cables."
+	]
+	quest.55BD975B438AB32F.quest_subtitle: "Era 1"
+	quest.55C085B1076FAE4F.quest_desc: [
+		"Llénalo de hidrógeno y vuela. El modo flotar te sostiene en el aire para construir."
+	]
+	quest.55C085B1076FAE4F.quest_subtitle: "Era 4"
+	quest.55DD33BA3C73D619.quest_desc: [
+		"Puede venir en el tesoro de la mazmorra de plata. En el hueco de accesorio, te cura poco a poco. Gran compañía para el último jefe."
+	]
+	quest.55DD33BA3C73D619.quest_subtitle: "Era 5"
+	quest.5653A5C57F3C5CE9.quest_desc: [
+		"La forja usa Spiritus, la voluntad que dejan los monstruos muertos. De ella salen gemas y las armas sintientes."
+	]
+	quest.5653A5C57F3C5CE9.quest_subtitle: "Era 3"
+	quest.56B5BAB4162556A1.quest_desc: [
+		"Cada ranura guarda más de un montón. Dos de ellas se multiplican entre sí."
+	]
+	quest.56B5BAB4162556A1.quest_subtitle: "Era 1"
+	quest.56E2AAE208A6E97C.quest_desc: [
+		"Más fuerte que el amarillo. El reprocesador lo hace con residuo y agua: nada se pierde."
+	]
+	quest.56E2AAE208A6E97C.quest_subtitle: "Era 6"
+	quest.57000757B74FEAEA.quest_desc: [
+		"Las semillas caen al romper hierba. Come el fruto y por un rato verás el mineral y la madera del otro mundo."
+	]
+	quest.57000757B74FEAEA.quest_subtitle: "Era 3"
+	quest.5719445CED375528.quest_desc: [
+		"Cuanto más alto, más energía, de día y de noche. Varios en la cima de una montaña sostienen la base."
+	]
+	quest.5719445CED375528.quest_subtitle: "Era 4"
+	quest.57619303888165A7.quest_desc: [
+		"Pasa un pergamino al libro y sácalo cuando quieras cambiar. Se puede usar el pergamino directo, pero se gasta."
+	]
+	quest.57619303888165A7.quest_subtitle: "Era 5"
+	quest.57B6BF0CC5C6F891.quest_desc: [
+		"Encuadernado con la piel del dragón del End. El mayor libro que hace una mano mortal."
+	]
+	quest.57B6BF0CC5C6F891.quest_subtitle: "Era 7"
+	quest.57D99CAD5A494EA0.quest_desc: [
+		"Carbón en el horno. Dentro del reactor, frena los neutrones y mejora el rendimiento."
+	]
+	quest.57D99CAD5A494EA0.quest_subtitle: "Era 6"
+	quest.57DC501B09B83451.quest_desc: [
+		"Copia libros encantados y escritos gastando experiencia líquida. Un buen libro basta para toda la base."
+	]
+	quest.57DC501B09B83451.quest_subtitle: "Era 2"
+	quest.5843F96D74F6F944.quest_desc: [
+		"Lo que recoges va directo a la mochila. Con un filtro, solo lo que interesa."
+	]
+	quest.5843F96D74F6F944.quest_subtitle: "Era 1"
+	quest.5862D5BA36CE719E.quest_desc: [
+		"Llena frascos. Con un pistón encima, es la forma cruel de sacar los genes de una abeja."
+	]
+	quest.5862D5BA36CE719E.quest_subtitle: "Era 3"
+	quest.58639776B847F528.quest_desc: [
+		"Toda pieza que gira empieza aquí. La mezcladora hace la aleación en cantidad: deja una siempre encendida."
+	]
+	quest.58639776B847F528.quest_subtitle: "Era 1"
+	quest.586D70994652BE9D.quest_desc: [
+		"Todas las singularidades, un guiso de todo lo comestible y una piedra base. Haz cuatro: cada lingote lleva dos. El guiso lleva una vaina de planta odre, que solo desentierra el Sniffer."
+	]
+	quest.586D70994652BE9D.title: "Catalizador del Infinito"
+	quest.58ACBB86A10B3B0E.quest_desc: [
+		"Encaja las piezas como un rompecabezas: área, objeto, acción. El dron siembra, mina, pelea y carga cajas."
+	]
+	quest.58ACBB86A10B3B0E.quest_subtitle: "Era 4"
+	quest.59549DC50FE76554.quest_desc: [
+		"Dale una azada y un hacha y cuida un área cuadrada: siembra, cosecha y tala."
+	]
+	quest.59549DC50FE76554.quest_subtitle: "Era 4"
+	quest.59675E8391DD2E7D.quest_desc: [
+		"Más maná y hechizos de segundo nivel. Vale la pena antes de la Hidra."
+	]
+	quest.59675E8391DD2E7D.title: "Libro del aprendiz"
+	quest.597983808F75E1F3.quest_desc: [
+		"La base de las tarjetas de la armadura cuántica: vuelo, fuerza, suerte, alcance y muchas más."
+	]
+	quest.597983808F75E1F3.quest_subtitle: "Era 7"
+	quest.599E1FD441C6A30C.quest_desc: [
+		"Serán cuatro: uno para la cámara de enriquecimiento, uno para la incubadora y dos para el sello. Cada uno lleva un Núcleo del Nether."
+	]
+	quest.599E1FD441C6A30C.title: "Núcleo del Undergarden"
+	quest.59A2974BD062D8F7.quest_desc: [
+		"Pon un libro o un mapa y todos lo leen de lejos. Bueno para la lista de tareas del grupo."
+	]
+	quest.59A2974BD062D8F7.quest_subtitle: "Era 1"
+	quest.59CF6A4C86E79C51.quest_desc: [
+		"Corta hierba con él para juntar paja. Los animales muertos con cuchillo sueltan más: jamón, cuero, plumas."
+	]
+	quest.59CF6A4C86E79C51.quest_subtitle: "Era 1"
+	quest.59D074B3ADC4393E.quest_desc: [
+		"Atrae objetos del suelo directo a la red. La minería ya no llena tu mochila."
+	]
+	quest.59D074B3ADC4393E.quest_subtitle: "Era 5"
+	quest.59FA3F494D60EF10.quest_desc: [
+		"Apunta al meteorito más cercano. En el centro hay una caja con las prensas de la inscriptora."
+	]
+	quest.59FA3F494D60EF10.quest_subtitle: "Era 5"
+	quest.5A27B9F018B9CA85.quest_desc: [
+		"Hilo de oro y hierba. Úsalo en las hojas de un árbol y se vuelven doradas una a una."
+	]
+	quest.5A27B9F018B9CA85.quest_subtitle: "Era 2"
+	quest.5A3B13F442F66A57.quest_desc: [
+		"La mesa completa: trabaja con todas las rarezas y muestra tres opciones."
+	]
+	quest.5A3B13F442F66A57.quest_subtitle: "Era 3"
+	quest.5A5B4A1B9BBC2EBE.quest_desc: [
+		"Dos pergaminos iguales se vuelven uno más fuerte. Mejora tu magia antes del Espíritu del Sol."
+	]
+	quest.5A5B4A1B9BBC2EBE.title: "Yunque arcano"
+	quest.5A654C606FD6D1D3.quest_desc: [
+		"Piedras en cientos de diseños. Cada mesa de Chipped se ocupa de un material."
+	]
+	quest.5A654C606FD6D1D3.quest_subtitle: "Era 1"
+	quest.5A732CCD7E47485A.quest_desc: [
+		"Echa datura al fuego y se vuelve morado. Un diamante lanzado a ese fuego se convierte en la gema que pide el núcleo. El diccionario de espíritus enseña el resto."
+	]
+	quest.5A732CCD7E47485A.title: "Fuego de los espíritus"
+	quest.5A871484D0FD0E22.quest_desc: [
+		"Ochenta y una casillas. Es la última mesa, y todo lo que falta pasa por ella."
+	]
+	quest.5A871484D0FD0E22.title: "La mesa 9x9"
+	quest.5AB81B9227C13168.quest_desc: [
+		"Hierro y oro energizados. Abre los niveles siguientes y mejora todo lo que montaste."
+	]
+	quest.5AB81B9227C13168.quest_subtitle: "Era 4"
+	quest.5ABD2DE7E8C62A00.quest_desc: [
+		"Abre el paquete y pone cada pieza en su lugar de la máquina."
+	]
+	quest.5ABD2DE7E8C62A00.quest_subtitle: "Era 5"
+	quest.5AE62F1311079784.quest_desc: [
+		"Carga el cristal con energía. Necesita cable o una manivela girada a mano."
+	]
+	quest.5AE62F1311079784.quest_subtitle: "Era 5"
+	quest.5B1BC86CE64830C0.quest_desc: [
+		"Conéctale una palanca: sin señal, el reactor se detiene. Hazlo antes de encenderlo por primera vez."
+	]
+	quest.5B1BC86CE64830C0.quest_subtitle: "Era 4"
+	quest.5B2005579B6EA234.quest_desc: [
+		"Cosecha la esencia de hierro y forma el lingote en la mesa. Las plantas más fuertes piden mejor tierra para dar semillas."
+	]
+	quest.5B2005579B6EA234.quest_subtitle: "Era 3"
+	quest.5B35017D21F2744E.quest_desc: [
+		"Elige un objeto y una cantidad: cuando baja la reserva, la red fabrica más sin que lo pidas."
+	]
+	quest.5B35017D21F2744E.quest_subtitle: "Era 5"
+	quest.5B510C4804A7628B.quest_desc: [
+		"El árbol muerto sangra. Un tanque debajo es la fuente más tranquila del mod."
+	]
+	quest.5B510C4804A7628B.quest_subtitle: "Era 6"
+	quest.5B939B752BF96058.quest_desc: [
+		"Energía, objetos, líquidos y redstone comparten un solo bloque. Haz clic en la punta para elegir qué entra y qué sale."
+	]
+	quest.5B939B752BF96058.quest_subtitle: "Era 4"
+	quest.5BE65025A640EB56.quest_desc: [
+		"Vincula cada una a la esfera con la llave del mod, en modo vincular. Más varas, menos espera."
+	]
+	quest.5BE65025A640EB56.quest_subtitle: "Era 4"
+	quest.5C1F4D5293E60507.quest_desc: [
+		"La misma visión del fruto, sin límite de tiempo. Combínalas con el pico infundido."
+	]
+	quest.5C1F4D5293E60507.quest_subtitle: "Era 3"
+	quest.5C2C4E016F10F5A9.quest_desc: [
+		"El metal más fuerte del mod. Sus herramientas abren áreas enormes y su armadura vuela."
+	]
+	quest.5C2C4E016F10F5A9.quest_subtitle: "Era 6"
+	quest.5C3EFE5351554CE2.quest_desc: [
+		"Llénala de aire en la estación de carga. Gira y recoge máquinas de este mod y de otros."
+	]
+	quest.5C3EFE5351554CE2.quest_subtitle: "Era 4"
+	quest.5C76CBCC4FA7FFDE.quest_desc: [
+		"Viste el conjunto y vuela. Nada más te hiere: los Nueve Portales quedaron atrás."
+	]
+	quest.5C76CBCC4FA7FFDE.quest_subtitle: "Era 8"
+	quest.5C7DEB25A8DE5E05.quest_desc: [
+		"Los próximos dos sellos tienen cuarenta y nueve piezas. Aquí es donde caben."
+	]
+	quest.5C7DEB25A8DE5E05.title: "La mesa 7x7"
+	quest.5C81BCA320B9AF40.quest_desc: [
+		"Guarda el dragón entero dentro. Lleva el tuyo al Nether, o lejos de casa."
+	]
+	quest.5C81BCA320B9AF40.quest_subtitle: "Era 1"
+	quest.5CAA46F71330EA21.quest_desc: [
+		"Llévalo como accesorio y verás cuánta Aura hay cerca. Si la barra baja demasiado, la tierra enferma."
+	]
+	quest.5CAA46F71330EA21.quest_subtitle: "Era 3"
+	quest.5D2E1D3ED709D20A.quest_desc: [
+		"Quema madera y carbón, y rinde mucho más con la madera del propio mod. Uno solo sostiene una sala entera."
+	]
+	quest.5D2E1D3ED709D20A.quest_subtitle: "Era 1"
+	quest.5D2F0389017072F6.quest_desc: [
+		"Una batería que crece con la forma que quieras. Junta los bloques y se vuelven uno."
+	]
+	quest.5D2F0389017072F6.quest_subtitle: "Era 4"
+	quest.5D31E8DC0EE471C6.quest_desc: [
+		"Tus objetos quedan en una tumba donde caíste. Cada muerte quita un corazón, hasta cuatro. Una manzana dorada devuelve uno."
+	]
+	quest.5D31E8DC0EE471C6.title: "Morir sale caro"
+	quest.5D37CA5736072FF3.quest_desc: [
+		"Cada mineral se vuelve dos. También comprime redstone, carbón y diamante, que rinden mucho más en el infusor."
+	]
+	quest.5D37CA5736072FF3.quest_subtitle: "Era 4"
+	quest.5D42FFB58EDF2B5A.quest_desc: [
+		"Los pixies te roban de la mano y huyen. En el jarro sueltan polvo; domado con pastel, uno te sigue."
+	]
+	quest.5D42FFB58EDF2B5A.quest_subtitle: "Era 1"
+	quest.5D506976AA580248.quest_desc: [
+		"La pantalla de la red con una mesa dentro. JEI rellena la receta con lo que tienes guardado."
+	]
+	quest.5D506976AA580248.quest_subtitle: "Era 5"
+	quest.5D744C390A96EA18.quest_desc: [
+		"Fino y silencioso. Necesita cielo abierto, y cada nivel rinde mucho más que el anterior."
+	]
+	quest.5D744C390A96EA18.quest_subtitle: "Era 4"
+	quest.5DD1D781B25209A1.quest_desc: [
+		"Lanza disipar a una bruja herida para ganar la ficha. En un caldero, la Wixie hace recetas y pociones sola."
+	]
+	quest.5DD1D781B25209A1.quest_subtitle: "Era 3"
+	quest.5DE86759675D03C4.quest_desc: [
+		"Entran biocombustible, agua e hidrógeno; salen sustrato y etileno. De aquí sale el plástico del mod."
+	]
+	quest.5DE86759675D03C4.quest_subtitle: "Era 4"
+	quest.5E2257CE1AABBF41.quest_desc: [
+		"El Nether sigue cerrado, así que el núcleo enciende el quemador. El quemador vacío pide una netherrack: la hay en los portales en ruinas del mundo normal. Dale carbón, bajo la cuenca."
+	]
+	quest.5E2257CE1AABBF41.title: "Fuego sin blazes"
+	quest.5E2DDA6FDEBC6FB1.quest_desc: [
+		"Úsala en el suelo, en un lugar abierto: un portal suelta oleadas de monstruos con tiempo límite. El premio sale tras cada oleada."
+	]
+	quest.5E2DDA6FDEBC6FB1.quest_subtitle: "Era 1"
+	quest.5E3A44AF2222DE7C.quest_desc: [
+		"Enséñale una receta a la red: arrástrala desde JEI y grábala. Hay modo de mesa y modo de máquina."
+	]
+	quest.5E3A44AF2222DE7C.quest_subtitle: "Era 5"
+	quest.5E6BF9CC20B11788.quest_desc: [
+		"Hierro crudo y obsidiana dentro del Clibano, con una reliquia de artesano. El metal de las armas del dragón."
+	]
+	quest.5E6BF9CC20B11788.quest_subtitle: "Era 6"
+	quest.5EA53AEF1090CEC9.quest_desc: [
+		"Une objetos y un líquido con mucha energía. Todo lo cuántico empieza aquí. También hace singularidades sin el condensador."
+	]
+	quest.5EA53AEF1090CEC9.quest_subtitle: "Era 7"
+	quest.5ED6099879471951.quest_desc: [
+		"Hace láminas de metal. El sello de la próxima era lleva dos prensas, así que haz de más."
+	]
+	quest.5ED6099879471951.title: "La prensa"
+	quest.5EFE462A23618210.quest_desc: [
+		"Una para que entre el combustible y otra para que salga el residuo. Haz clic para cambiar el sentido."
+	]
+	quest.5EFE462A23618210.quest_subtitle: "Era 6"
+	quest.5F472636ED82BE78.quest_desc: [
+		"Con ella, la mochila caída nunca desaparece. Vale cada pieza."
+	]
+	quest.5F472636ED82BE78.quest_subtitle: "Era 6"
+	quest.5F8EC48389EEE56E.quest_desc: [
+		"Su recompensa. Usa el orbe en el marco del portal para abrirlo."
+	]
+	quest.5F8EC48389EEE56E.quest_subtitle: "Era 6"
+	quest.5F93D9FC1369BA35.quest_desc: [
+		"Apunta los inyectores al núcleo de fusión, dejando un hueco. Cada uno sostiene un ingrediente y gasta energía."
+	]
+	quest.5F93D9FC1369BA35.quest_subtitle: "Era 7"
+	quest.5FF322A0F9070C31.quest_desc: [
+		"Junta los ingredientes en paquetes, y la red mueve paquetes en vez de montones sueltos."
+	]
+	quest.5FF322A0F9070C31.quest_subtitle: "Era 5"
+	quest.600EE987D349A7CC.quest_desc: [
+		"Guarda una construcción en la mesa de esquemas y el cañón la repite bloque a bloque, con lo que haya en el cofre de al lado. Las piezas de una era cerrada quedan fuera."
+	]
+	quest.600EE987D349A7CC.quest_subtitle: "Era 1"
+	quest.6047F562A8ABB3ED.quest_desc: [
+		"De los cofres de las aldeas. Cada enemigo muerto puede dejar una albóndiga: comida lista en plena pelea."
+	]
+	quest.6047F562A8ABB3ED.quest_subtitle: "Era 1"
+	quest.605239E9E12DE53D.quest_desc: [
+		"Planea sobre acantilados y playas y escupe veneno. Un arco la derriba; en el suelo es mucho más fácil."
+	]
+	quest.605239E9E12DE53D.quest_subtitle: "Era 1"
+	quest.605239E9E12DE53D.title: "Naga"
+	quest.60CFE42BAE99C324.quest_desc: [
+		"Un millón de bytes. Siguen siendo sesenta y tres tipos: sirve para mucho de pocas cosas."
+	]
+	quest.60CFE42BAE99C324.quest_subtitle: "Era 6"
+	quest.60D4088C18668D3C.quest_desc: [
+		"El Thirst Walker vive en el desierto de cristal, muerde por la espalda y huye. Matarlo o bloquear el mordisco da el diente."
+	]
+	quest.60D4088C18668D3C.quest_subtitle: "Era 6"
+	quest.60EC69AE463AFC49.quest_desc: [
+		"Con un plano dentro, hace piezas que la mesa común no puede: componentes, circuitos y válvulas."
+	]
+	quest.60EC69AE463AFC49.title: "Mesa del ingeniero"
+	quest.60EF8F3E94A551A7.quest_desc: [
+		"Un marco vacío: haz clic con cualquier bloque y toma su aspecto. Hay rampas, esquinas y curvas."
+	]
+	quest.60EF8F3E94A551A7.quest_subtitle: "Era 1"
+	quest.610A3FB130568976.quest_desc: [
+		"Ocho objetos y un líquido se vuelven los mejores armazones y las mejoras. Es la verdadera mesa del mod."
+	]
+	quest.610A3FB130568976.quest_subtitle: "Era 4"
+	quest.612DEF0AF49C9DF6.quest_desc: [
+		"Ponlo en medio del cable y mira cuánta energía pasa. Encuentra rápido la máquina que pasa hambre."
+	]
+	quest.612DEF0AF49C9DF6.quest_subtitle: "Era 1"
+	quest.61ACDAE11984E52C.quest_desc: [
+		"El cuerno, la electrónica y el djinni en una sola pieza. Úsalo y se abre el camino hacia abajo, junto con las máquinas de Mekanism."
+	]
+	quest.61ACDAE11984E52C.title: "El sello del Undergarden"
+	quest.61BD0A4D6EDAD802.quest_desc: [
+		"Se hace en la grabadora como los demás procesadores, con la aleación en lugar del metal."
+	]
+	quest.61BD0A4D6EDAD802.quest_subtitle: "Era 7"
+	quest.61C9FA7D26723661.quest_desc: [
+		"El peto y los pantalones llevan quince escamas: cuenta con más de una Naga. Salen ya encantados. El conjunto no tiene casco ni botas."
+	]
+	quest.61C9FA7D26723661.quest_subtitle: "Era 2"
+	quest.6267CE0776C2B780.quest_desc: [
+		"Dice la temperatura del lugar. El desierto y el Nether queman, la nieve y la altura congelan: mira antes de viajar."
+	]
+	quest.6267CE0776C2B780.quest_subtitle: "Era 1"
+	quest.628857922C815E41.quest_desc: [
+		"El polvo que despierta las cosas. Guarda uno: es el que enciende la forja."
+	]
+	quest.628857922C815E41.quest_subtitle: "Era 6"
+	quest.6299368F3771C252.quest_desc: [
+		"Más espacio, más maná y glifos de segundo nivel. El núcleo del Bosque Crepuscular entra en la receta."
+	]
+	quest.6299368F3771C252.quest_subtitle: "Era 2"
+	quest.62B4D3F7CCB1646E.quest_desc: [
+		"Dos con el mismo código guardan lo mismo, en cualquier lugar del mundo."
+	]
+	quest.62B4D3F7CCB1646E.quest_subtitle: "Era 3"
+	quest.62C4D549559D74BA.quest_desc: [
+		"Hiere a toda criatura que la pisa, pero no a ti, y sueltan objetos como si las hubieras matado tú."
+	]
+	quest.62C4D549559D74BA.quest_subtitle: "Era 6"
+	quest.62CD14996EA1CE1F.quest_desc: [
+		"El libro del novato une formas y efectos en hechizos tuyos. Un proyectil con daño ya ayuda en los combates."
+	]
+	quest.62CD14996EA1CE1F.title: "Primer hechizo"
+	quest.62E182AA0F5FB138.quest_desc: [
+		"Recibe el rayo de la esfera y lo entrega a los cables. También funciona solo de día, a cielo abierto."
+	]
+	quest.62E182AA0F5FB138.quest_subtitle: "Era 8"
+	quest.62E783D7A4D417AD.quest_desc: [
+		"Las mejoras pasan del segundo nivel: 3 y 4 en la era 5, 5 y 6 en la 6, 7 y 8 en la 7."
+	]
+	quest.62E783D7A4D417AD.quest_subtitle: "Era 5"
+	quest.63619F7CF0479A55.quest_desc: [
+		"Un cubo de 3 por 3 de ladrillos de coque, activado con el martillo del ingeniero. Da coque para el acero y creosota para tratar madera."
+	]
+	quest.63619F7CF0479A55.title: "Horno de coque"
+	quest.6367ED9B0357D1AD.quest_desc: [
+		"El mismo tubo, para agua, lava y combustible."
+	]
+	quest.6367ED9B0357D1AD.quest_subtitle: "Era 1"
+	quest.639477B6744C3506.quest_desc: [
+		"Agachado, graba el lugar donde estás. Después te lleva de vuelta, una vez, en la misma dimensión."
+	]
+	quest.639477B6744C3506.quest_subtitle: "Era 1"
+	quest.63A58D348CD2A091.quest_desc: [
+		"Vuelve al mundo normal y encuentra la pirámide maldita: Cursed Pyramid, en la brújula. Pasa el pincel por la arena sospechosa de dentro hasta que aparezca."
+	]
+	quest.63A58D348CD2A091.title: "El collar del desierto"
+	quest.63ACDDDAEE53A9E0.quest_desc: [
+		"Era 7, la estantería más alta. El pack frena los encantamientos antes del exceso: Filo llega a 7 y Protección sigue en 4."
+	]
+	quest.63ACDDDAEE53A9E0.quest_subtitle: "Era 7"
+	quest.63B4AAB1D68F1048.quest_desc: [
+		"Un taladro fijo frente a agua y lava da piedra sin fin. En una vagoneta con cofre, abre túneles por ti."
+	]
+	quest.63B4AAB1D68F1048.quest_subtitle: "Era 1"
+	quest.63B9ACFA7104EAD2.quest_desc: [
+		"El maná vuelve más rápido. Combínalo con otros accesorios de maná en sus ranuras."
+	]
+	quest.63B9ACFA7104EAD2.quest_subtitle: "Era 1"
+	quest.63CB1EB79F618BCA.quest_desc: [
+		"Póntela antes de entrar al templo de la Gorgona: quien la mira a los ojos se vuelve piedra."
+	]
+	quest.63CB1EB79F618BCA.quest_subtitle: "Era 1"
+	quest.63F5AC9287CB2CD1.quest_desc: [
+		"Bájala para gastar menos combustible, súbela para más potencia. Un ochenta por ciento suele ser económico."
+	]
+	quest.63F5AC9287CB2CD1.quest_subtitle: "Era 6"
+	quest.64C363AAFF81CB56.quest_desc: [
+		"Guarda todos los libros encantados en un solo bloque y devuelve el encantamiento al nivel que pidas."
+	]
+	quest.64C363AAFF81CB56.quest_subtitle: "Era 3"
+	quest.64DF25A4DE179815.quest_desc: [
+		"Los magos y hechiceros sueltan esencia arcana. Ocho alrededor de un lingote hacen el metal. El sello lleva ocho, además de los núcleos."
+	]
+	quest.64DF25A4DE179815.title: "Metal arcano"
+	quest.64FB0F22E303C7CF.quest_desc: [
+		"Duerme en la lava de la forja de almas. La brújula de exploración la encuentra: Soul Black Smith. La resistencia al fuego es obligatoria, y no te quedes bajo sus pies."
+	]
+	quest.64FB0F22E303C7CF.title: "Monstruosidad de Netherita"
+	quest.650114C65B59BA1C.quest_desc: [
+		"Junta nevera, armarios, fregadero y horno: todo lo que se toca forma parte de la misma cocina."
+	]
+	quest.650114C65B59BA1C.quest_subtitle: "Era 1"
+	quest.6503A322BAA7515D.quest_desc: [
+		"La semilla que sobra vuelve a ser esencia."
+	]
+	quest.6503A322BAA7515D.quest_subtitle: "Era 3"
+	quest.664DC38525E659DA.quest_desc: [
+		"Separa el petróleo en combustibles, con calor debajo. Cada piso de la torre recoge uno."
+	]
+	quest.664DC38525E659DA.quest_subtitle: "Era 3"
+	quest.665DD5E93B745BCC.quest_desc: [
+		"Únela a una herramienta en la mesa de herrería y nunca más se rompe. Pide la forja de tercer nivel."
+	]
+	quest.665DD5E93B745BCC.quest_subtitle: "Era 6"
+	quest.6662A2C491CFFF9F.quest_desc: [
+		"Guarda varios tipos de flecha y cambia entre ellos con el arco en la mano."
+	]
+	quest.6662A2C491CFFF9F.quest_subtitle: "Era 1"
+	quest.668DD802430451DC.quest_desc: [
+		"Hasta la llanura se congela, y fuera de época la planta casi se detiene. Forra la ropa y guarda comida en otoño. Bajo cristal o muy bajo tierra, la planta ignora la estación."
+	]
+	quest.668DD802430451DC.quest_subtitle: "Era 1"
+	quest.668DD802430451DC.title: "Antes del invierno"
+	quest.66B400FBE003BC1E.quest_desc: [
+		"Funde hasta tres cosas en una. De aquí salen todas las aleaciones del mod."
+	]
+	quest.66B400FBE003BC1E.quest_subtitle: "Era 4"
+	quest.66F01F69760A6A43.quest_desc: [
+		"Era 5: una espada de hierro y una gema en la forja. Cuanto más Spiritus lleves, más corta."
+	]
+	quest.66F01F69760A6A43.quest_subtitle: "Era 5"
+	quest.66FBA8AED931FD9D.quest_desc: [
+		"Se lleva con la armadura y sostiene los módulos. Sin energía ni escudo, no protege nada."
+	]
+	quest.66FBA8AED931FD9D.quest_subtitle: "Era 7"
+	quest.66FE7248F24B287A.quest_desc: [
+		"Un tanque que se lleva lleno. Junta varios en la mesa para uno mayor; agachado, llena lo que lleves."
+	]
+	quest.66FE7248F24B287A.quest_subtitle: "Era 6"
+	quest.670815B2E3531BAE.quest_desc: [
+		"Espera a que la hoja esté toda dorada antes de romperla. Molida, se vuelve el polvo que dibuja los rituales."
+	]
+	quest.670815B2E3531BAE.quest_subtitle: "Era 2"
+	quest.6728267BA189D7C5.quest_desc: [
+		"Haz clic en el origen y luego en el destino: así se conectan jarros, repetidores y criaturas ayudantes."
+	]
+	quest.6728267BA189D7C5.quest_subtitle: "Era 1"
+	quest.676E15C406BE9343.quest_desc: [
+		"La sed agota y luego mata. El agua quieta está sucia y sienta mal: calienta la botella o el cuenco en la fogata o el horno. La de río, montaña y cueva es mejor."
+	]
+	quest.676E15C406BE9343.title: "Agua limpia"
+	quest.68048F331D05CDCA.quest_desc: [
+		"El hada del bosque. Cuanto más variada la naturaleza alrededor de su flor, más madera, frutas y semillas trae."
+	]
+	quest.68048F331D05CDCA.quest_subtitle: "Era 1"
+	quest.68573540FBCE49DC.quest_desc: [
+		"Su escudo no se rompe. Cuando se recalienta y se detiene, apaga los bloques de energía de alrededor: el escudo cae, y entonces golpeas."
+	]
+	quest.68573540FBCE49DC.quest_subtitle: "Era 6"
+	quest.68573540FBCE49DC.title: "Starlight Golem"
+	quest.6861D44DB09E1BAA.quest_desc: [
+		"Guarda cien dosis de una poción. Con un difusor, el efecto queda activo en la sala."
+	]
+	quest.6861D44DB09E1BAA.quest_subtitle: "Era 3"
+	quest.686294161838BB72.quest_desc: [
+		"El cañón que lanza las piezas. Funciona de día, sin lluvia y a cielo abierto. Con energía, lanza cada vez más rápido."
+	]
+	quest.686294161838BB72.quest_subtitle: "Era 8"
+	quest.6881E1CB8F8349D4.quest_desc: [
+		"El Phyg, un cerdo alado, acepta una montura, hecha de cuero e hilo. Montado, salta y baja planeando despacio: una forma tranquila de bajar de lo alto."
+	]
+	quest.6881E1CB8F8349D4.quest_subtitle: "Era 5"
+	quest.6881E1CB8F8349D4.title: "Cerdos voladores"
+	quest.68C1DBAE49E65B10.quest_desc: [
+		"Saca la sal de cualquier cosa. La sal es el cuerpo: una para metales, otra para gemas, otra para plantas."
+	]
+	quest.68C1DBAE49E65B10.quest_subtitle: "Era 4"
+	quest.68CCC8F7692323F0.quest_desc: [
+		"En lo alto de una torre. Devuélvele las esferas con la espada para romper sus escudos. Huye de la bomba de fuego: explota al golpearla, y el escudo no la detiene."
+	]
+	quest.68CCC8F7692323F0.title: "El Liche"
+	quest.68CD59CCBD60AEDC.quest_desc: [
+		"El compresor aplasta mil unidades de un material en una sola esfera. El catalizador pide una de cada. Conecta el compresor a la red de AE2."
+	]
+	quest.68CD59CCBD60AEDC.title: "Singularidades"
+	quest.68EFA3EE7F56F9EE.quest_desc: [
+		"Pisa y viaja. Con el fragmento de una en la otra, dos placas quedan unidas."
+	]
+	quest.68EFA3EE7F56F9EE.quest_subtitle: "Era 1"
+	quest.68FE4E8F683975F3.quest_desc: [
+		"Lleva aire de una máquina a otra. Cada tubo aguanta hasta 5 bar: por encima, explota."
+	]
+	quest.68FE4E8F683975F3.quest_subtitle: "Era 4"
+	quest.68FE4F1DD33CCD59.quest_desc: [
+		"El metal del mar, dentro de las cajas que el anzuelo saca del océano. Insiste: vale la espera."
+	]
+	quest.68FE4F1DD33CCD59.quest_subtitle: "Era 1"
+	quest.69048EA06E668A60.quest_desc: [
+		"Mata lo que pase enfrente y recoge objetos y experiencia. Ponla junto a un generador de monstruos."
+	]
+	quest.69048EA06E668A60.quest_subtitle: "Era 4"
+	quest.691280408D46C189.quest_desc: [
+		"Vive al final de un laberinto. Su corteza frena casi todo golpe: préndele fuego primero y lleva algo contra el veneno."
+	]
+	quest.691280408D46C189.quest_subtitle: "Era 6"
+	quest.691280408D46C189.title: "Lunar Monstrosity"
+	quest.6958659AD4B88795.quest_desc: [
+		"Guarda pepita, lingote y bloque como una sola cosa. Sácalos en la forma que necesites."
+	]
+	quest.6958659AD4B88795.quest_subtitle: "Era 1"
+	quest.696654AD3619075A.quest_desc: [
+		"El armazón de las máquinas fuertes: láseres, triturador de monstruos y duplicador."
+	]
+	quest.696654AD3619075A.quest_subtitle: "Era 4"
+	quest.6980732F71ADE83E.quest_desc: [
+		"Junta polvo de neutrones de la nada, muy despacio. Haz varios pronto y deja que el tiempo trabaje."
+	]
+	quest.6980732F71ADE83E.quest_subtitle: "Era 8"
+	quest.69C0B380D915844D.quest_desc: [
+		"Azufre con azúcar y agua se vuelve nitro: ya no es hierro ni cobre, solo metal común. El cambio empieza aquí."
+	]
+	quest.69C0B380D915844D.quest_subtitle: "Era 4"
+	quest.69F1CF222CDB4FDA.quest_desc: [
+		"Piedra sagrada, piedra helada y tablas de raicielo. Quema piedra helada y hace hielo del agua, obsidiana de la lava y aeronube azul de la fría."
+	]
+	quest.69F1CF222CDB4FDA.quest_subtitle: "Era 5"
+	quest.69F209B833EF4204.quest_desc: [
+		"Haz clic con uno en un desagüe de objetos, pon el otro encima y gíralo. El objeto pierde el encantamiento y la experiencia se vuelve líquida."
+	]
+	quest.69F209B833EF4204.quest_subtitle: "Era 2"
+	quest.6A0AA88204F8589B.quest_desc: [
+		"Aldeano, ocelote, lobo, oveja, gallina, creeper y guardián: las dos partes de cada uno."
+	]
+	quest.6A0AA88204F8589B.quest_subtitle: "Era 1"
+	quest.6A0AA88204F8589B.title: "La colección completa"
+	quest.6A30563669DD3FED.quest_desc: [
+		"El tercer orbe, de la era 5. Con él llegan los rituales."
+	]
+	quest.6A30563669DD3FED.quest_subtitle: "Era 5"
+	quest.6A3E451CCB36657C.quest_desc: [
+		"Farolas, candelabros y luces. Los monstruos no nacen con luz: deja la aldea bonita y segura."
+	]
+	quest.6A3E451CCB36657C.quest_subtitle: "Era 1"
+	quest.6A7A346389076BCA.quest_desc: [
+		"Rompe un área enfrente. Con el filtro de cultivos, solo quita plantas maduras."
+	]
+	quest.6A7A346389076BCA.quest_subtitle: "Era 6"
+	quest.6A8C76BAE73B3CCB.quest_desc: [
+		"Guarda tres \"flores\" en un solo bloque. Bueno para una colmena con abejas distintas."
+	]
+	quest.6A8C76BAE73B3CCB.quest_subtitle: "Era 3"
+	quest.6A980A473DACC3C6.quest_desc: [
+		"Guarda Aura contigo, para reparar y para las herramientas mágicas."
+	]
+	quest.6A980A473DACC3C6.quest_subtitle: "Era 2"
+	quest.6A9B212CE11082E5.quest_desc: [
+		"El draconio aguanta el calor. Cada vela en el cielo rinde 200 FE por tick, para siempre."
+	]
+	quest.6A9B212CE11082E5.quest_subtitle: "Era 8"
+	quest.6B1B905DC9210E80.quest_desc: [
+		"El último nivel. Pide una estrella del Nether y la esfera llena de varas: raro, pero es el techo del mod."
+	]
+	quest.6B1B905DC9210E80.quest_subtitle: "Era 6"
+	quest.6B3AB760B6E69E2A.quest_desc: [
+		"Carga lo que llevas a cualquier distancia, incluso desde otra dimensión, con una tarjeta de vínculo."
+	]
+	quest.6B3AB760B6E69E2A.quest_subtitle: "Era 4"
+	quest.6B494DF04FD4C5CE.quest_desc: [
+		"Respira bajo el agua. El conjunto entero hace del fondo del mar tu casa, y el Leviatán da mucho menos miedo."
+	]
+	quest.6B494DF04FD4C5CE.quest_subtitle: "Era 1"
+	quest.6B4DD1202C26728B.quest_desc: [
+		"El mineral morado del End. Coge todo lo que veas: cada pieza de aquí se come decenas de lingotes."
+	]
+	quest.6B4DD1202C26728B.quest_subtitle: "Era 7"
+	quest.6B61D6F7641C3201.quest_desc: [
+		"Graba un hechizo en ella y dale un pulso de redstone. Se vuelve puerta, cosechadora o trampa."
+	]
+	quest.6B61D6F7641C3201.quest_subtitle: "Era 1"
+	quest.6BA2FDDE95647183.quest_desc: [
+		"Muele mineral. Ponle bolas de molienda: aumentan lo que sale y ahorran energía."
+	]
+	quest.6BA2FDDE95647183.quest_subtitle: "Era 4"
+	quest.6BC8AE6FF27C3E1E.quest_desc: [
+		"Era 5: dos elementos en un solo foco. Este une agua y aire; hay uno para cada par."
+	]
+	quest.6BC8AE6FF27C3E1E.quest_subtitle: "Era 5"
+	quest.6BDCD625442F69CE.quest_desc: [
+		"Lo suelta el Sludge. Cuatro trozos y cuatro escamas de armadillo o tortuga hacen una placa. Cada núcleo lleva dos."
+	]
+	quest.6BDCD625442F69CE.title: "Resonarium"
+	quest.6C0845105D1DDEC6.quest_desc: [
+		"El último nivel. Las armas y armaduras hechas con él no tienen rival antes del infinito."
+	]
+	quest.6C0845105D1DDEC6.quest_subtitle: "Era 7"
+	quest.6C26D2C16F45BA9E.quest_desc: [
+		"Dos ruedas que giran una contra otra. El mineral rinde más que en el molino y suelta experiencia."
+	]
+	quest.6C26D2C16F45BA9E.quest_subtitle: "Era 2"
+	quest.6C607D58360267DC.quest_desc: [
+		"Hace las recetas de mesa. Pon varios junto al proveedor de patrones y se reparten el trabajo."
+	]
+	quest.6C607D58360267DC.quest_subtitle: "Era 5"
+	quest.6C769CF41698BCC8.quest_desc: [
+		"Un ayudante volador. Solo no sabe nada: le enseña el programador."
+	]
+	quest.6C769CF41698BCC8.quest_subtitle: "Era 4"
+	quest.6C7DD89E4C255C4F.quest_desc: [
+		"Ocho alrededor de una cámara unen dos redes, a cualquier distancia y entre dimensiones, con un par de singularidades."
+	]
+	quest.6C7DD89E4C255C4F.quest_subtitle: "Era 5"
+	quest.6C8771C277E6EF97.quest_desc: [
+		"Haz clic en el cuerpo del dragón, varias veces: huesos, escamas y carne. Con un frasco vacío, sangre."
+	]
+	quest.6C8771C277E6EF97.quest_subtitle: "Era 1"
+	quest.6C9D127068CC7256.quest_desc: [
+		"Cava la Dreadrock del fondo del Undergarden y busca Rogdorium en las profundidades. Lleva trece: uno va en el infusor y cada cristal gasta otro."
+	]
+	quest.6C9D127068CC7256.title: "Infusor"
+	quest.6CD10AD5ABF0CA20.quest_desc: [
+		"Siembra un área enfrente. Con la recolectora al lado y un tubo entre ambas, el huerto funciona solo."
+	]
+	quest.6CD10AD5ABF0CA20.quest_subtitle: "Era 4"
+	quest.6D0D0A15930958E5.quest_desc: [
+		"Los lingotes se vuelven polvo y las plantas biocombustible. Es la pieza que falta entre las demás máquinas."
+	]
+	quest.6D0D0A15930958E5.quest_subtitle: "Era 4"
+	quest.6D0F990A74CB7BD6.quest_desc: [
+		"Derriba al Deslizante con un pico. Su llave abre el cofre del tesoro, que siempre trae una pieza de Neptuno. Ojo: hay cofres que muerden."
+	]
+	quest.6D0F990A74CB7BD6.quest_subtitle: "Era 5"
+	quest.6D0F990A74CB7BD6.title: "La mazmorra de bronce"
+	quest.6D37E6327E620E76.quest_desc: [
+		"Vive en una ciudad en el fondo del océano. Solo sufre dentro del agua: lleva pociones de respiración y velocidad."
+	]
+	quest.6D37E6327E620E76.quest_subtitle: "Era 3"
+	quest.6D37E6327E620E76.title: "El Leviatán"
+	quest.6D3FBC1BE7A562C1.quest_desc: [
+		"Recibes el Libro de Historia al llegar. Pon en él un objeto del Aether y lee para qué sirve. ¿Lo perdiste? Un libro y un ambrosium hacen otro."
+	]
+	quest.6D3FBC1BE7A562C1.quest_subtitle: "Era 1"
+	quest.6D3FBC1BE7A562C1.title: "El libro del cielo"
+	quest.6D433585E1DBB3C0.quest_desc: [
+		"Lanza una Dark Gem en medio de un charco de cinco bloques de sangre. La sangre se junta matando monstruos sobre púas oscuras."
+	]
+	quest.6D433585E1DBB3C0.title: "Dark Power Gem"
+	quest.6D4F59653963B3F3.quest_desc: [
+		"Guarda la ciudadela en ruinas, lejos de la isla del dragón. La brújula de exploración la encuentra: Ruined Citadel. Se teletransporta y te atrae: no dejes de moverte."
+	]
+	quest.6D4F59653963B3F3.title: "Guardián Ender"
+	quest.6D98AE4B2AAAB393.quest_desc: [
+		"Enciende fuego sobre la piedra base, en lo más hondo, y espera a que se apague. El polvo negro que queda es la base del mod."
+	]
+	quest.6D98AE4B2AAAB393.quest_subtitle: "Era 4"
+	quest.6DCA8EE7C45FE469.quest_desc: [
+		"Lleva acero y no depende del viento. Cuanta más agua pase alrededor, mejor. Hasta tres en fila giran la misma dinamo."
+	]
+	quest.6DCA8EE7C45FE469.quest_subtitle: "Era 3"
+	quest.6E241DDAFD344130.quest_desc: [
+		"Graba la receta en un patrón y la red la hace sola. Desde aquí, pide en vez de montar: el sello esconde veinticuatro componentes de 1k."
+	]
+	quest.6E241DDAFD344130.title: "Fabricar bajo pedido"
+	quest.6E3D77BE223EDE13.quest_desc: [
+		"Una lombricera con compost las hace sola. Con cebo, el pez pica mucho más rápido."
+	]
+	quest.6E3D77BE223EDE13.quest_subtitle: "Era 1"
+	quest.6E5F85C21674C177.quest_desc: [
+		"Munición hecha en la mesa: de plata, de fuego, explosiva. Buen apoyo si no quieres acercarte al jefe."
+	]
+	quest.6E5F85C21674C177.quest_subtitle: "Era 3"
+	quest.6EB1F7762A326692.quest_desc: [
+		"Ponlo sobre algo caliente y llénalo de agua. No gasta el calor: magma, lava o algo más caliente."
+	]
+	quest.6EB1F7762A326692.quest_subtitle: "Era 4"
+	quest.6EB35748481EFD9F.quest_desc: [
+		"Una batería que crece como un tanque. Más bloques, más energía guardada."
+	]
+	quest.6EB35748481EFD9F.quest_subtitle: "Era 3"
+	quest.6ED6A2E6DE656AF1.quest_desc: [
+		"El portal del End ya no acepta el ojo común. Pide doce ojos, todos distintos. Siete vienen de los jefes del camino; elige los otros cinco. ¡Empieza pronto!"
+	]
+	quest.6ED6A2E6DE656AF1.quest_subtitle: "Era 1"
+	quest.6ED6A2E6DE656AF1.title: "Doce ojos distintos"
+	quest.6EDD9843CD5FB0DB.quest_desc: [
+		"Duerme en cualquier sitio sin perder el punto de tu cama. La hamaca, de día, trae la noche."
+	]
+	quest.6EDD9843CD5FB0DB.quest_subtitle: "Era 1"
+	quest.6F45C9BADDE87021.quest_desc: [
+		"El pegamento de los conductos. Haz bastante: cubrirás la base con ellos."
+	]
+	quest.6F45C9BADDE87021.quest_subtitle: "Era 4"
+	quest.6F513EFD7E3DEF79.quest_desc: [
+		"Tejado de verdad, con alero, cumbrera y canalón. Cada pieza se ajusta a la vecina."
+	]
+	quest.6F513EFD7E3DEF79.quest_subtitle: "Era 1"
+	quest.6F752270058A76AC.quest_desc: [
+		"La misma idea, en la mochila. Toca un cofre para copiar sus colores."
+	]
+	quest.6F752270058A76AC.quest_subtitle: "Era 4"
+	quest.6F85B84D9593544E.quest_desc: [
+		"Los meteoritos del mundo normal guardan en el centro las prensas del inscriptor. Junta también su piedra oscura: el sello lleva veinte bloques."
+	]
+	quest.6F85B84D9593544E.title: "Piedra del cielo"
+	quest.6F98F6B57D26B905.quest_desc: [
+		"Cruza dos abejas con flores, o dale a una el bloque correcto. JEI muestra los padres de cada una."
+	]
+	quest.6F98F6B57D26B905.quest_subtitle: "Era 3"
+	quest.6F98F6B57D26B905.title: "Panal de recurso"
+	quest.6FA5F5BF72B8E803.quest_desc: [
+		"Une el alma de una criatura con un objeto. Hace los cristales que mandan en los obeliscos."
+	]
+	quest.6FA5F5BF72B8E803.quest_subtitle: "Era 4"
+	quest.6FAB842B72B3A5AE.quest_desc: [
+		"El último paso de la alquimia: sal, azufre y mercurio se vuelven la materia que elijas. Bueno para lo que falte en tu mapa."
+	]
+	quest.6FAB842B72B3A5AE.title: "La incubadora"
+	quest.6FB34D0B8A11A965.quest_desc: [
+		"Busca Catacombs con la brújula de exploración. Dentro hay Forgotten, y los cofres guardan pepitas, armas y a veces un molde de herrería."
+	]
+	quest.6FB34D0B8A11A965.quest_subtitle: "Era 4"
+	quest.6FB34D0B8A11A965.title: "Salones olvidados"
+	quest.6FB54543F6477E23.quest_desc: [
+		"Para trabajar, cada abeja pide su \"flor\" cerca. La de hierro quiere hierro; la de diamante, diamante. Por eso solo multiplica lo que ya alcanzaste."
+	]
+	quest.6FB54543F6477E23.quest_subtitle: "Era 3"
+	quest.6FB54543F6477E23.title: "La flor de cada abeja"
+	quest.6FD34D0123864C0B.quest_desc: [
+		"La piedra lisa dejada en el altar se vuelve tabla, la base de runas y sellos."
+	]
+	quest.6FD34D0123864C0B.quest_subtitle: "Era 3"
+	quest.70701F6A3097D0B3.quest_desc: [
+		"Guarda un familiar: murciélago que da visión, ciervo que da salto, herrero que repara. Ayuda desde el anillo."
+	]
+	quest.70701F6A3097D0B3.quest_subtitle: "Era 3"
+	quest.70712173684CBEEF.quest_desc: [
+		"Cada disco acepta hasta sesenta y tres tipos de objeto. Lo único y encantado va mejor en un cofre."
+	]
+	quest.70712173684CBEEF.quest_subtitle: "Era 5"
+	quest.70BF19FCD2421DB2.quest_desc: [
+		"Hacia arriba, corta troncos en más tablas que a mano. De lado, tala el árbol entero que toca."
+	]
+	quest.70BF19FCD2421DB2.quest_subtitle: "Era 1"
+	quest.70D8222B0C7DF54A.quest_desc: [
+		"Una gema que guarda energía. Sus herramientas usan carga en vez de desgastarse."
+	]
+	quest.70D8222B0C7DF54A.quest_subtitle: "Era 6"
+	quest.7136CF909F975002.quest_desc: [
+		"El centro de todo ritual. Los cuencos menores de alrededor sostienen los ingredientes; aquí va el libro del espíritu."
+	]
+	quest.7136CF909F975002.quest_subtitle: "Era 3"
+	quest.71C99E53860F61E5.quest_desc: [
+		"Encerrado en una prisión helada. Cada golpe que te acierta lo enfurece más: mejor esquivar que cambiar golpes."
+	]
+	quest.71C99E53860F61E5.quest_subtitle: "Era 3"
+	quest.71C99E53860F61E5.title: "Maledictus"
+	quest.71EE04257663C05C.quest_desc: [
+		"Ensilla un Morador adulto, móntalo y sostén este palo para guiarlo. Usar el palo le da un acelerón."
+	]
+	quest.71EE04257663C05C.quest_subtitle: "Era 4"
+	quest.71FA63D3DF993E2E.quest_desc: [
+		"Dos cristales y un palo. Hace más daño a los Rotspawn, igual que el hacha de Utherium."
+	]
+	quest.71FA63D3DF993E2E.quest_subtitle: "Era 4"
+	quest.724E8AF44E022FDE.quest_desc: [
+		"Los sueltan las plantas Aechor, que son venenosas. Da uno a la cría cuando tenga hambre: con tres crece y acepta silla. El moa negro da más saltos en el aire."
+	]
+	quest.724E8AF44E022FDE.quest_subtitle: "Era 5"
+	quest.729B6B0366553485.quest_desc: [
+		"Un mineral claro, común en lo hondo. Con él se hacen las semillas y casi todas las máquinas del mod."
+	]
+	quest.729B6B0366553485.quest_subtitle: "Era 3"
+	quest.729C44FDA4288991.quest_desc: [
+		"Necesita ver el cielo y solo trabaja de día. Buena para una máquina lejos de todo."
+	]
+	quest.729C44FDA4288991.quest_subtitle: "Era 4"
+	quest.72B47B459954952A.quest_desc: [
+		"Quita el límite de distancia del terminal: con el puente cuántico funciona en cualquier dimensión."
+	]
+	quest.72B47B459954952A.quest_subtitle: "Era 5"
+	quest.731C44BC14503977.quest_desc: [
+		"Graba circuitos con las prensas del meteorito. Cuatro lado a lado, con tubos, hacen los procesadores sin ti."
+	]
+	quest.731C44BC14503977.quest_subtitle: "Era 5"
+	quest.7334FBCE42EBE948.quest_desc: [
+		"Diamante y silicio grabados y unidos con redstone. Cada núcleo lleva dos, y toda la red depende de ellos."
+	]
+	quest.7334FBCE42EBE948.title: "Procesador de ingeniería"
+	quest.7352E5A278777BF3.quest_desc: [
+		"Un mineral dorado y raro, en lo profundo. Cada núcleo lleva dos cristales. Junta también doce cúmulos de Utherium: el sello los pedirá."
+	]
+	quest.7352E5A278777BF3.title: "Cristal de regalium"
+	quest.736E40DF8DEB191B.quest_desc: [
+		"La carcasa de la turbina de vapor. Puede empezar baja: más altura y más palas dan más energía después."
+	]
+	quest.736E40DF8DEB191B.quest_subtitle: "Era 4"
+	quest.7379CD215E8882DC.quest_desc: [
+		"Señor de la arena en llamas del Nether. Rompe su escudo y huye del suelo que se enciende. Su metal da la mejor armadura de fuego."
+	]
+	quest.7379CD215E8882DC.quest_subtitle: "Era 3"
+	quest.7379CD215E8882DC.title: "Ignis"
+	quest.737B5706866AFACF.quest_desc: [
+		"Usa el sello para abrir el Bosque Crepuscular. No se gasta: pásalo al resto del grupo."
+	]
+	quest.737B5706866AFACF.title: "El primer sello"
+	quest.73B0CB69DF3C29D4.quest_desc: [
+		"Devuélvele al Espíritu del Sol sus cristales de hielo para congelarlo y solo entonces ataca. El tesoro trae armadura de Fénix y a veces un Fragmento de vida, con vida extra."
+	]
+	quest.73B0CB69DF3C29D4.quest_subtitle: "Era 5"
+	quest.73B0CB69DF3C29D4.title: "Apagar el sol"
+	quest.73DE81D20D649786.quest_desc: [
+		"Dos vinculados hacen un cable invisible con los treinta y dos canales. Cuanto más lejos, más energía."
+	]
+	quest.73DE81D20D649786.quest_subtitle: "Era 5"
+	quest.73E10BC69ABCCDAF.quest_desc: [
+		"Dentro de los meteoritos del mundo normal crecen cristales. Rompe solo el grande: el bloque de abajo hace otro."
+	]
+	quest.73E10BC69ABCCDAF.quest_subtitle: "Era 5"
+	quest.73E90B48B2755776.quest_desc: [
+		"Un saco que guarda objetos y sigue lleno al romperlo. Llevar muchos te hace lento."
+	]
+	quest.73E90B48B2755776.quest_subtitle: "Era 1"
+	quest.73EC6D8243020C65.quest_desc: [
+		"El centro de la cocina moderna. Con el recetario encima, muestra solo lo que permiten tus armarios."
+	]
+	quest.73EC6D8243020C65.quest_subtitle: "Era 1"
+	quest.740EBC6474925366.quest_desc: [
+		"Cada dimensión es una era. Empieza cerrada y solo un sello la abre. El sello une el trofeo de un jefe, una pieza de máquina y una de magia."
+	]
+	quest.740EBC6474925366.title: "Los portales"
+	quest.7432B56B27DC15D4.quest_desc: [
+		"La flor mágica se vuelve fibra, y la fibra ropa de mago: más maná, y se repara con el propio maná."
+	]
+	quest.7432B56B27DC15D4.quest_subtitle: "Era 1"
+	quest.74354B8520BE50D0.quest_desc: [
+		"La armadura de aire comprimido. Las mejoras dan botas a reacción, imán, rastreo de enemigos y más. Abre su menú con la tecla del casco."
+	]
+	quest.74354B8520BE50D0.quest_subtitle: "Era 4"
+	quest.747088E56F56141A.quest_desc: [
+		"Un núcleo, una abertura, ocho bloques de hueso de dragón y diecisiete ladrillos. El dragón, domado o encadenado, debe mirar a la abertura."
+	]
+	quest.747088E56F56141A.quest_subtitle: "Era 1"
+	quest.750EFD396C3F28A0.quest_desc: [
+		"Pluma de cuervo, torchberries y polvo de piedra luminosa hacen el foco. Rodéalo de papel y usa el mapa: muestra estructuras. El Wraith suelta el polvo."
+	]
+	quest.750EFD396C3F28A0.quest_subtitle: "Era 2"
+	quest.750EFD396C3F28A0.title: "El mapa mágico"
+	quest.7566334BA9FF81B3.quest_desc: [
+		"Mete cosas en la red. Su hermano exporta: juntos alimentan un horno y traen el resultado."
+	]
+	quest.7566334BA9FF81B3.quest_subtitle: "Era 5"
+	quest.759AFE8F9C53CA46.quest_desc: [
+		"Cosecha y replanta un área enfrente. Con aceleradores debajo, la mina se jubila."
+	]
+	quest.759AFE8F9C53CA46.quest_subtitle: "Era 3"
+	quest.75A051D915A3A8E2.quest_desc: [
+		"Entra una herramienta gastada y sale nueva. A veces con una maldición: el purificador la quita."
+	]
+	quest.75A051D915A3A8E2.quest_subtitle: "Era 6"
+	quest.75A5DEB65B3DC3E2.quest_desc: [
+		"Sube o baja el valor del nitro. Mucho de lo común da un poco de lo raro. Se abre y cierra con la mano vacía."
+	]
+	quest.75A5DEB65B3DC3E2.quest_subtitle: "Era 4"
+	quest.75A84B929D0F3D10.quest_desc: [
+		"Convierte amatista o lapislázuli en gemas de Fuente. Lenta por sí sola, rápida cerca de una jarra llena."
+	]
+	quest.75A84B929D0F3D10.title: "Cámara de imbuición"
+	quest.760BB432AD821DFB.quest_desc: [
+		"Su corazón abre el portal de la ciudad antigua: úsalo en el arco de pizarra profunda reforzada. Su grito atraviesa paredes y armadura, así que lucha de cerca."
+	]
+	quest.760BB432AD821DFB.title: "El corazón del Warden"
+	quest.761A772209AC00A2.quest_desc: [
+		"Haz clic en una pared o un suelo y lo continúa con bloques de tu mochila. Las de cobre, hierro y diamante alcanzan más."
+	]
+	quest.761A772209AC00A2.quest_subtitle: "Era 1"
+	quest.761A772209AC00A2.title: "Vara de construir"
+	quest.7661AB78BB9C423D.quest_desc: [
+		"La criatura que muere por caída deja sangre en el suelo. Haz clic en la mancha con el extractor. Un pozo hondo sirve bien."
+	]
+	quest.7661AB78BB9C423D.quest_subtitle: "Era 6"
+	quest.767330353DFF252B.quest_desc: [
+		"Pon la comida encima y haz clic con el cuchillo. La carne da rebanadas, el tronco corteza y la flor doble tinte."
+	]
+	quest.767330353DFF252B.quest_subtitle: "Era 1"
+	quest.7687C15331E4AC1F.quest_desc: [
+		"Un solo objeto, en cantidad enorme. Golpea para sacar uno, golpea agachado para sacar un montón y haz doble clic para guardar todo."
+	]
+	quest.7687C15331E4AC1F.quest_subtitle: "Era 1"
+	quest.7687C15331E4AC1F.title: "Cajón"
+	quest.768A1D2DB0AD60EE.quest_desc: [
+		"El corazón del dragón despierta cuatro bloques a la vez. Un corazón basta para todo el sello."
+	]
+	quest.768A1D2DB0AD60EE.title: "Draconio despierto"
+	quest.76C96E4D92E1F254.quest_desc: [
+		"Tela de mago. Hace las ropas de cada escuela, que dan más maná y refuerzan sus hechizos."
+	]
+	quest.76C96E4D92E1F254.quest_subtitle: "Era 5"
+	quest.76D0C41CC56A5188.quest_desc: [
+		"Vías, una estación y pegamento: el tren es una construcción tuya que anda. Con un horario, hace la ruta solo."
+	]
+	quest.76D0C41CC56A5188.quest_subtitle: "Era 2"
+	quest.772B665468C8711F.quest_desc: [
+		"Un tubo simple. Haz clic en la punta con la llave y empieza a sacar del cofre; las otras puntas reciben."
+	]
+	quest.772B665468C8711F.quest_subtitle: "Era 1"
+	quest.77566B9B99927FED.quest_desc: [
+		"Convierte predicciones en objetos reales. Botín raro sin levantarte de la silla."
+	]
+	quest.77566B9B99927FED.quest_subtitle: "Era 7"
+	quest.776F817092E056DE.quest_desc: [
+		"Te lleva a cualquier piedra conocida desde donde estés. Descansa un rato entre usos."
+	]
+	quest.776F817092E056DE.quest_subtitle: "Era 1"
+	quest.777199FF9DAD3B80.quest_desc: [
+		"Metal en la cinta, molde dentro: placas, varillas, cables y engranajes con menos desperdicio. Una prensa por molde."
+	]
+	quest.777199FF9DAD3B80.quest_subtitle: "Era 3"
+	quest.777199FF9DAD3B80.title: "Prensa de metal"
+	quest.77791F41544AE394.quest_desc: [
+		"Llévalo a la mesa con un cepillo. Sale un libro con un encantamiento que no existe en otro lugar, como el que cava dos bloques a la vez."
+	]
+	quest.77791F41544AE394.quest_subtitle: "Era 1"
+	quest.77AFA565B251567A.quest_desc: [
+		"Haz clic en el suelo y dice si hay petróleo debajo. Camina y repite, sobre todo en desiertos."
+	]
+	quest.77AFA565B251567A.quest_subtitle: "Era 4"
+	quest.78070F7FA4C2FAAA.quest_desc: [
+		"La mejor aleación de aquí une a los dos jefes: el acero del gólem y el Soul Dew de la monstruosidad."
+	]
+	quest.78070F7FA4C2FAAA.quest_subtitle: "Era 6"
+	quest.7814DD1F18CDF42B.quest_desc: [
+		"Quita Eterna y Arcana en vez de darlas. Sirve para acertar el número exacto que pide una receta de infusión."
+	]
+	quest.7814DD1F18CDF42B.quest_subtitle: "Era 2"
+	quest.781F4C4B5BF09090.quest_desc: [
+		"La más rápida que se fabrica, con todos los filtros abiertos. Guárdala para el tubo principal."
+	]
+	quest.781F4C4B5BF09090.quest_subtitle: "Era 3"
+	quest.7825B199772B224B.quest_desc: [
+		"El Warden siempre entrega uno. Si no, solo con mucha suerte, al encantar en una mesa."
+	]
+	quest.7825B199772B224B.quest_subtitle: "Era 1"
+	quest.784205C798DF7FC9.quest_desc: [
+		"Cada núcleo lleva dos. Las demás máquinas de Mekanism también los piden."
+	]
+	quest.784205C798DF7FC9.title: "Circuito básico"
+	quest.78460A4DA80D6C26.quest_desc: [
+		"Entrega la energía en cualquier lugar, incluso en otra dimensión. Elige la misma red."
+	]
+	quest.78460A4DA80D6C26.quest_subtitle: "Era 6"
+	quest.785DA6E673C2B22C.quest_desc: [
+		"Más páginas y más maná. Los libros raros, de cofres y jefes, traen hechizos que no se fabrican."
+	]
+	quest.785DA6E673C2B22C.quest_subtitle: "Era 5"
+	quest.788A91E8779A13B1.quest_desc: [
+		"Un Fragmento Utheric en un palo. Hiere a los Rotspawn cercanos, que sueltan los fragmentos. Cuidado: sus golpes contagian la infección."
+	]
+	quest.788A91E8779A13B1.quest_subtitle: "Era 4"
+	quest.788ACA3EEDFFDF80.quest_desc: [
+		"Hay bosques, pantanos de hongos, campos helados y mares, cada uno con vida propia. La Nature's Compass ayuda a encontrar el bioma que falta."
+	]
+	quest.788ACA3EEDFFDF80.quest_subtitle: "Era 4"
+	quest.788ACA3EEDFFDF80.title: "Un jardín sin sol"
+	quest.78CBC2D8501B479B.quest_desc: [
+		"Pon pedestales alrededor, un objeto en cada uno, y el último en el centro. Hace armaduras, anillos, encantamientos y criaturas."
+	]
+	quest.78CBC2D8501B479B.quest_subtitle: "Era 1"
+	quest.78FAAAEA7F665A46.quest_desc: [
+		"La sueltan las cabras. Es el mejor forro para la nieve y las alturas."
+	]
+	quest.78FAAAEA7F665A46.quest_subtitle: "Era 1"
+	quest.792C83B90EFB7DA6.quest_desc: [
+		"Hierro, carbón y obsidiana. Da herramientas y armadura que aceptan energía y mejoras."
+	]
+	quest.792C83B90EFB7DA6.quest_subtitle: "Era 4"
+	quest.795C82AAF0C3FAEF.quest_desc: [
+		"La misma centrifugadora con energía: tres veces más rápida."
+	]
+	quest.795C82AAF0C3FAEF.quest_subtitle: "Era 4"
+	quest.79DE38A84C551CE5.quest_desc: [
+		"La Netherite Monstrosity siempre entrega uno. También está en cofres de las fortalezas del Nether."
+	]
+	quest.79DE38A84C551CE5.quest_subtitle: "Era 3"
+	quest.79E425FD009131B4.quest_desc: [
+		"Una lámina de oro pasa varias veces por los desplegadores. Algunas fallan. El próximo sello lleva cuatro."
+	]
+	quest.79E425FD009131B4.title: "Mecanismo de precisión"
+	quest.79FE2C452AD94CCF.quest_desc: [
+		"Los cofres del mundo guardan un tesoro distinto para cada jugador. Si otro ya lo abrió, ábrelo igual."
+	]
+	quest.79FE2C452AD94CCF.quest_subtitle: "Era 1"
+	quest.79FE2C452AD94CCF.title: "Cada uno tiene el suyo"
+	quest.7A091822DAFBCCE0.quest_desc: [
+		"El metal que nadie ve, escondido en el Nether. Su pico saca cualquier cosa del otro mundo."
+	]
+	quest.7A091822DAFBCCE0.quest_subtitle: "Era 3"
+	quest.7A15FB7FA27649EB.quest_desc: [
+		"El Altar vuelve dorada la aeronube fría. Cuatro hacen otro paracaídas como el que recibiste al llegar: en el inventario, se abre solo al caer."
+	]
+	quest.7A15FB7FA27649EB.quest_subtitle: "Era 5"
+	quest.7A202F930E41A2F6.quest_desc: [
+		"Aquí tus granjas muestran para qué servían: hierro, oro, lapislázuli, redstone y cuarzo, por miles."
+	]
+	quest.7A202F930E41A2F6.quest_subtitle: "Era 8"
+	quest.7A2D753ABB8AC9EB.quest_desc: [
+		"Guarda el plano de cada máquina en tres dimensiones, capa por capa. Tenlo a mano: lo abrirás a menudo."
+	]
+	quest.7A2D753ABB8AC9EB.quest_subtitle: "Era 3"
+	quest.7A352451F25822C9.quest_desc: [
+		"Todo lo que has hecho, en una sola pieza. Pide los ingredientes en la red: la lista no cabe en la memoria."
+	]
+	quest.7A352451F25822C9.quest_subtitle: "Era 8"
+	quest.7A630A21003707CD.quest_desc: [
+		"Puede salir en el cofre del tesoro de bronce. Dispara un proyectil pesado. Derriba un Zephyr con él y devuélvele las bolas de nieve."
+	]
+	quest.7A630A21003707CD.quest_subtitle: "Era 5"
+	quest.7A73886BDA6E18A2.quest_desc: [
+		"Probar comidas distintas aumenta tu vida para siempre. La olla prepara platos que valen más que la carne asada."
+	]
+	quest.7A73886BDA6E18A2.title: "Come de todo"
+	quest.7A95191326A2B384.quest_desc: [
+		"La mesa ahora muestra Eterna, Quanta y Arcana. Eterna sube el nivel, Quanta trae suerte y riesgo, Arcana mejora lo que sale. Cada estantería da un poco de cada una."
+	]
+	quest.7A95191326A2B384.quest_subtitle: "Era 1"
+	quest.7A95191326A2B384.title: "Tres números nuevos"
+	quest.7AC7DA2ED6D1B97F.quest_desc: [
+		"Cada máquina grande pide núcleos alrededor. Haz clic en ella y se marcan los huecos que faltan."
+	]
+	quest.7AC7DA2ED6D1B97F.quest_subtitle: "Era 6"
+	quest.7B301DEB933F0683.quest_desc: [
+		"Oritech hace piezas en serie. Aliméntala desde la red de AE2 y déjala trabajar."
+	]
+	quest.7B301DEB933F0683.title: "El ensamblador"
+	quest.7B9F25A0CE0BCABA.quest_desc: [
+		"La telaraña se corta con tijeras en las minas abandonadas; los ladrillos agrietados salen del horno. Busca en ella la Wrought Chamber, la cámara del primer jefe."
+	]
+	quest.7B9F25A0CE0BCABA.title: "Brújula de exploración"
+	quest.7BE00E8F5A04AB6A.quest_desc: [
+		"Una columna del suelo al techo. Encima, en la tapa, va una barra de control."
+	]
+	quest.7BE00E8F5A04AB6A.quest_subtitle: "Era 6"
+	quest.7BE797CD7AB3DD6F.quest_desc: [
+		"Cuatro por mineral, con cloruro de hidrógeno, hecho de sal y azufre. Da trabajo: resérvala para el metal que más falta."
+	]
+	quest.7BE797CD7AB3DD6F.quest_subtitle: "Era 4"
+	quest.7C443D1E5CD6C6FA.quest_desc: [
+		"Absorbe la sangre cercana hacia los tanques vecinos. Con la placa de púas encima, es una granja completa."
+	]
+	quest.7C443D1E5CD6C6FA.quest_subtitle: "Era 6"
+	quest.7C46B5CBA5716AF5.quest_desc: [
+		"La fusión en el autocrafteo. Pon los inyectores marcados a tres bloques o más, mirando hacia él, con energía y nada en medio."
+	]
+	quest.7C46B5CBA5716AF5.quest_subtitle: "Era 7"
+	quest.7C482CB362683F42.quest_desc: [
+		"Agachado, haz clic en un bloque para elegirlo; de pie, construye de lejos. Pide energía y no acepta bloques de eras posteriores."
+	]
+	quest.7C482CB362683F42.quest_subtitle: "Era 4"
+	quest.7C4CDC3EBB8B2CAA.quest_desc: [
+		"Una bolsa solo para anillos, amuletos y focos. Cambia de conjunto sin buscar en el cofre."
+	]
+	quest.7C4CDC3EBB8B2CAA.quest_subtitle: "Era 2"
+	quest.7C5E402C006C95BE.quest_desc: [
+		"El cajón saca solo del cofre de al lado. La de empujar hace lo contrario, y la recolectora recoge del suelo."
+	]
+	quest.7C5E402C006C95BE.quest_subtitle: "Era 1"
+	quest.7C5EA2B2C9E131BD.quest_desc: [
+		"El agua de río se puede beber, pero puede enfermarte. Hierve antes el cuenco lleno en el horno."
+	]
+	quest.7C5EA2B2C9E131BD.quest_subtitle: "Era 1"
+	quest.7C8A468503C6F5A1.quest_desc: [
+		"El juego guarda una copia de tu mundo cada hora en que alguien juega, en la carpeta simplebackups. Quedan las ocho últimas."
+	]
+	quest.7C8A468503C6F5A1.quest_subtitle: "Era 1"
+	quest.7C8A468503C6F5A1.title: "Copias del mundo"
+	quest.7D3FC0B693060909.quest_desc: [
+		"El regalo de los dioses. Hace mejores herramientas y los aparatos grandes del mod."
+	]
+	quest.7D3FC0B693060909.quest_subtitle: "Era 3"
+	quest.7D430CF331635EF2.quest_desc: [
+		"La Source de Ars Nouveau también cabe en la red, como objetos y líquidos."
+	]
+	quest.7D430CF331635EF2.quest_subtitle: "Era 5"
+	quest.7D767DF39F857C45.quest_desc: [
+		"Haz un marco de portal con ladrillos de piedra, del tamaño del portal del Nether, y usa el catalizador en él. Allí abajo está oscuro y todo pega más fuerte."
+	]
+	quest.7D767DF39F857C45.title: "Hacia abajo"
+	quest.7D8E0D9A56E5578C.quest_desc: [
+		"Guarda galletas, líquidos, un pez o una luciérnaga. Se ve lo que hay dentro."
+	]
+	quest.7D8E0D9A56E5578C.quest_subtitle: "Era 1"
+	quest.7DA106FF43A9E6FA.quest_desc: [
+		"Lleva la energía de otros mods a la red. Ponlo junto al controlador o a un cable."
+	]
+	quest.7DA106FF43A9E6FA.quest_subtitle: "Era 5"
+	quest.7DAC7C51CD8BCE31.quest_desc: [
+		"Guarda energía y carga herramientas. El lado frontal entrega y los demás reciben."
+	]
+	quest.7DAC7C51CD8BCE31.quest_subtitle: "Era 4"
+	quest.7E03185985163277.quest_desc: [
+		"Mezcla un líquido y un objeto con calor y presión. GLP con carbón se vuelve plástico fundido."
+	]
+	quest.7E03185985163277.quest_subtitle: "Era 4"
+	quest.7E0FB8D75B6300FD.quest_desc: [
+		"El ancla en la mano. Agáchate y haz clic para saltar hacia delante sin gastar perlas."
+	]
+	quest.7E0FB8D75B6300FD.quest_subtitle: "Era 4"
+	quest.7E14F6D2C333D329.quest_desc: [
+		"¿Máquina ruidosa? El botón de sonido, en el inventario, baja solo los sonidos que elijas."
+	]
+	quest.7E14F6D2C333D329.quest_subtitle: "Era 1"
+	quest.7E14F6D2C333D329.title: "Silencio, por favor"
+	quest.7E1EEA422E7C5633.quest_desc: [
+		"Guarda treinta y seis patrones en vez de nueve. Una máquina, decenas de recetas."
+	]
+	quest.7E1EEA422E7C5633.quest_subtitle: "Era 5"
+	quest.7E96F0E95B9AA488.quest_desc: [
+		"Ponlo entre el agua y un recipiente debajo: lo que gotea sale limpio, sin gastar carbón."
+	]
+	quest.7E96F0E95B9AA488.quest_subtitle: "Era 1"
+	quest.7ED2ED5E489EF7F9.quest_desc: [
+		"Duerme en una cámara bajo tierra, entre las alturas 20 y 50. Nada atraviesa su armadura: espera a que el hacha se clave en el suelo y golpea su espalda."
+	]
+	quest.7ED2ED5E489EF7F9.title: "El Ferrous Wroughtnaut"
+	quest.7F19E1FC4E676B14.quest_desc: [
+		"La Hydra del Bosque Crepuscular siempre entrega uno. El Evoker y la mansión del bosque, a veces."
+	]
+	quest.7F19E1FC4E676B14.quest_subtitle: "Era 1"
+	quest.7F1EEEB770E5DD12.quest_desc: [
+		"Construye un marco de portal con piedra luminosa y echa un cubo de agua dentro. Allí arriba, quien cae de una isla vuelve al mundo normal en caída libre."
+	]
+	quest.7F1EEEB770E5DD12.title: "Hacia lo alto"
+	quest.7F2919F24D9082D0.quest_desc: [
+		"Un trofeo de cada jefe, un núcleo de cada era y el caos en el centro. Sujétalo, úsalo, y el viaje termina. Gracias por jugar."
+	]
+	quest.7F2919F24D9082D0.title: "Corazón de los Nueve Portales"
+	quest.7F5A29658C055FA1.quest_desc: [
+		"Une dos metales en aleación. De aquí salen acero, electro, adamante y bioacero."
+	]
+	quest.7F5A29658C055FA1.quest_subtitle: "Era 6"
+	quest.7F8B269EE350B7D3.quest_desc: [
+		"Come por ti, de la comida que haya en la mochila. En este pack comer variado da vida: llénala de platos distintos."
+	]
+	quest.7F8B269EE350B7D3.quest_subtitle: "Era 1"
+	quest.7F93B15929F3025F.quest_desc: [
+		"Rompe la piedra base. Agachado, se vuelve martillo y se lleva la montaña."
+	]
+	quest.7F93B15929F3025F.quest_subtitle: "Era 8"
+	quest.7FA560B70D48510F.quest_desc: [
+		"El corazón de la bomba de petróleo, junto con el brazo y la cabeza. Saca crudo mientras gire."
+	]
+	quest.7FA560B70D48510F.quest_subtitle: "Era 3"
+	quest.7FA84F3CF83F4C35.quest_desc: [
+		"No arde en la lava, y sus herramientas tampoco. Acepta mejoras superiores."
+	]
+	quest.7FA84F3CF83F4C35.quest_subtitle: "Era 6"
+	quest.7FF2D890B9A68AB8.quest_desc: [
+		"Agachado, haz clic en un bloque del tipo de nido que buscas. Luego haz clic otra vez y señala el más cercano."
+	]
+	quest.7FF2D890B9A68AB8.quest_subtitle: "Era 3"
+	reward_table.02472FF785ED5EB2.title: "Elige un premio: era 3"
+	reward_table.1C49EADF034F8689.title: "Elige un premio: era 6"
+	reward_table.2557E8602253503A.title: "Elige un premio: era 8"
+	reward_table.3249CB7D177402E6.title: "Elige un premio: era 1"
+	reward_table.390752F28F780BCC.title: "Elige un premio: era 7"
+	reward_table.6567C81C5E85B494.title: "Elige un premio: era 2"
+	reward_table.717D89AD5E4029E3.title: "Elige un premio: era 5"
+	reward_table.7B2825F03463F452.title: "Elige un premio: era 4"
+}

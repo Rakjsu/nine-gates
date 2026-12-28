@@ -1,0 +1,43 @@
+{
+  "era": 3,
+  "mods": [
+    "cataclysm",
+    "immersiveengineering",
+    "occultism",
+    "createaddition",
+    "createdieselgenerators",
+    "mysticalagriculture",
+    "productivebees",
+    "neovitae",
+    "ars_ocultas",
+    "matc"
+  ],
+  "items": [
+    "extendedcrafting:advanced_table",
+    "extendedcrafting:advanced_auto_table",
+    "minecraft:netherite_helmet",
+    "minecraft:netherite_chestplate",
+    "minecraft:netherite_leggings",
+    "minecraft:netherite_boots",
+    "minecraft:netherite_sword",
+    "minecraft:netherite_pickaxe",
+    "minecraft:netherite_axe",
+    "minecraft:netherite_shovel",
+    "minecraft:netherite_hoe",
+    "relics:ghostly_mantle",
+    "relics:piglin_mask",
+    "relics:reflective_necklace",
+    "relics:ring_of_the_seven_deadly_sins",
+    "relics:shield_of_retaliation",
+    "apothic_enchanting:blazing_hellshelf",
+    "apothic_enchanting:crystal_seashelf",
+    "apothic_enchanting:glowing_hellshelf",
+    "apothic_enchanting:heart_seashelf",
+    "apothic_enchanting:hellshelf",
+    "apothic_enchanting:infused_hellshelf",
+    "apothic_enchanting:infused_seashelf",
+    "apothic_enchanting:seashelf",
+    "mysticalagriculture:iesnium_seeds",
+    "mysticalagriculture:iesnium_essence"
+  ]
+}

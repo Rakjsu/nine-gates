@@ -1,0 +1,607 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "starlight"
+	group: "0C3F209E53D9BA76"
+	icon: {
+		count: 1
+		id: "eternal_starlight:orb_of_prophecy"
+	}
+	id: "69DF1ACD3E68F2B2"
+	order_index: 50
+	quest_links: [ ]
+	quests: [
+		{
+			id: "09CD74D4176A21AB"
+			x: 0.0d
+			y: 0.75d
+			icon: {
+				count: 1
+				id: "eternal_starlight:chiseled_voidstone"
+			}
+			tasks: [
+				{
+					id: "2D0793D9DCA141CC"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "689919FEEF97D8BB"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "0B82CCB0655F9C10"
+					type: "choice"
+					table_id: 2038418549916010121L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"1B04BA1C1D3CC56D"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "3ECEBCFC7038CE24"
+			x: 2.0d
+			y: 0.75d
+			icon: {
+				count: 1
+				id: "eternal_starlight:glistering_greatsword"
+			}
+			tasks: [
+				{
+					id: "587DBA4CEAB7073E"
+					type: "advancement"
+					advancement: "eternal_starlight:challenge_gatekeeper"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "7006ED25104374BB"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "6DDF82D3D7E2BC07"
+					type: "choice"
+					table_id: 2038418549916010121L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"09CD74D4176A21AB"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "5F8EC48389EEE56E"
+			x: 4.0d
+			y: 0.75d
+			icon: {
+				count: 1
+				id: "eternal_starlight:orb_of_prophecy"
+			}
+			tasks: [
+				{
+					id: "05331076296634C9"
+					type: "item"
+					item: {
+						count: 1
+						id: "eternal_starlight:orb_of_prophecy"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5F5884D85B01DA6B"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "5AAB3C206328C13D"
+					type: "choice"
+					table_id: 2038418549916010121L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"3ECEBCFC7038CE24"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "21DFBE1052B38284"
+			x: 6.0d
+			y: 0.75d
+			icon: {
+				count: 1
+				id: "eternal_starlight:starlight_flower"
+			}
+			tasks: [
+				{
+					id: "3704720AF1143552"
+					type: "dimension"
+					dimension: "eternal_starlight:starlight"
+				}
+			]
+			rewards: [
+				{
+					id: "08CDEBECFA98E17D"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "2430AAE5371D81E6"
+					type: "choice"
+					table_id: 2038418549916010121L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"5F8EC48389EEE56E"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "2C85E40E1A40384A"
+			x: 8.0d
+			y: 0.75d
+			icon: {
+				count: 1
+				id: "eternal_starlight:seeking_eye"
+			}
+			tasks: [
+				{
+					id: "14A9FA54C59D323F"
+					type: "item"
+					item: {
+						count: 1
+						id: "eternal_starlight:seeking_eye"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "6D3E0AC71C206A9B"
+					type: "xp"
+					xp: 95
+				}
+				{
+					id: "3ECBE16D461BB9FB"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					count: 12
+				}
+			]
+			dependencies: [
+				"21DFBE1052B38284"
+			]
+		}
+		{
+			id: "05DA15EC1BC61B4E"
+			x: 10.0d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "eternal_starlight:deepsilver_ingot"
+			}
+			tasks: [
+				{
+					id: "7A7E82DF135D523F"
+					type: "item"
+					item: {
+						count: 1
+						id: "eternal_starlight:deepsilver_ingot"
+					}
+					count: 8
+				}
+			]
+			rewards: [
+				{
+					id: "12AE717E981E878C"
+					type: "xp"
+					xp: 95
+				}
+				{
+					id: "450ED19CC52A8F02"
+					type: "item"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					count: 12
+				}
+			]
+			dependencies: [
+				"2C85E40E1A40384A"
+			]
+		}
+		{
+			id: "4210C273EBA48B0D"
+			x: 12.0d
+			y: -3.0d
+			icon: {
+				count: 1
+				id: "eternal_starlight:raw_amaramber"
+			}
+			tasks: [
+				{
+					id: "7E2CEC345FC27EA0"
+					type: "item"
+					item: {
+						count: 1
+						id: "eternal_starlight:raw_amaramber"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "7A1F96B0BA02B784"
+					type: "xp"
+					xp: 95
+				}
+				{
+					id: "12D32563D524A2B9"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+				}
+			]
+			dependencies: [
+				"05DA15EC1BC61B4E"
+			]
+		}
+		{
+			id: "60D4088C18668D3C"
+			x: 12.0d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "eternal_starlight:tooth_of_hunger"
+			}
+			tasks: [
+				{
+					id: "34FCFC2FEB39D8C2"
+					type: "item"
+					item: {
+						count: 1
+						id: "eternal_starlight:tooth_of_hunger"
+					}
+					count: 2
+				}
+			]
+			rewards: [
+				{
+					id: "63B142678D165290"
+					type: "xp"
+					xp: 95
+				}
+				{
+					id: "5E7278C177E9BA2B"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:spectral_arrow"
+					}
+					count: 24
+				}
+			]
+			dependencies: [
+				"05DA15EC1BC61B4E"
+			]
+		}
+		{
+			id: "11855FFC487FB785"
+			x: 14.0d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "eternal_starlight:dagger_of_hunger"
+			}
+			tasks: [
+				{
+					id: "336F6C60208EBED2"
+					type: "item"
+					item: {
+						count: 1
+						id: "eternal_starlight:dagger_of_hunger"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4FD2C9130C373651"
+					type: "xp"
+					xp: 95
+				}
+				{
+					id: "5AAFABA5A9DA983B"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					count: 12
+				}
+			]
+			dependencies: [
+				"60D4088C18668D3C"
+			]
+		}
+		{
+			id: "06FBC7AD1C5F4F6D"
+			x: 12.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "eternal_starlight:aethersent_block"
+			}
+			tasks: [
+				{
+					id: "21D4FC31175DA236"
+					type: "advancement"
+					advancement: "eternal_starlight:witness_meteor_shower"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "73A09AEC0F7DBFF7"
+					type: "xp"
+					xp: 95
+				}
+				{
+					id: "32BEF0F7B68D7995"
+					type: "item"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					count: 12
+				}
+			]
+			dependencies: [
+				"05DA15EC1BC61B4E"
+			]
+		}
+		{
+			id: "0E41FC9BDCD9E4F9"
+			x: 14.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "eternal_starlight:aethersent_ingot"
+			}
+			tasks: [
+				{
+					id: "6AA1AFC8DF4467FC"
+					type: "item"
+					item: {
+						count: 1
+						id: "eternal_starlight:aethersent_ingot"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "07A1A2EFDD4E987A"
+					type: "xp"
+					xp: 95
+				}
+				{
+					id: "25CBF0B60F9BE016"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+				}
+			]
+			dependencies: [
+				"06FBC7AD1C5F4F6D"
+			]
+		}
+		{
+			id: "68573540FBCE49DC"
+			x: 10.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "eternal_starlight:energy_block"
+			}
+			tasks: [
+				{
+					id: "4D292AE66DC930E4"
+					type: "advancement"
+					advancement: "eternal_starlight:kill_golem"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0891F2D523C4D024"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "50DECA6B1A1EB49A"
+					type: "choice"
+					table_id: 2038418549916010121L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"2C85E40E1A40384A"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "0F827D9C74DDA26A"
+			x: 12.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "eternal_starlight:golem_steel_ingot"
+			}
+			tasks: [
+				{
+					id: "6E7EA072F97AEAC3"
+					type: "item"
+					item: {
+						count: 1
+						id: "eternal_starlight:golem_steel_ingot"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "6301014729C288F0"
+					type: "xp"
+					xp: 95
+				}
+				{
+					id: "280E886E49D16A38"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:spectral_arrow"
+					}
+					count: 24
+				}
+			]
+			dependencies: [
+				"68573540FBCE49DC"
+			]
+		}
+		{
+			id: "691280408D46C189"
+			x: 10.0d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "eternal_starlight:tenacious_petal"
+			}
+			tasks: [
+				{
+					id: "46F518E3D117D624"
+					type: "advancement"
+					advancement: "eternal_starlight:kill_lunar_monstrosity"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "04524CCB721C1AAD"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "7DDC7617C6F0546F"
+					type: "choice"
+					table_id: 2038418549916010121L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"2C85E40E1A40384A"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "4942CA9EAE05FCF1"
+			x: 12.0d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "eternal_starlight:crescent_spear"
+			}
+			tasks: [
+				{
+					id: "7D83E0D8082D68DE"
+					type: "item"
+					item: {
+						count: 1
+						id: "eternal_starlight:crescent_spear"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5B594E26CD02637A"
+					type: "xp"
+					xp: 95
+				}
+				{
+					id: "6AF121D9385EF8CD"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					count: 12
+				}
+			]
+			dependencies: [
+				"691280408D46C189"
+			]
+		}
+		{
+			id: "78070F7FA4C2FAAA"
+			x: 14.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "eternal_starlight:unrealium_ingot"
+			}
+			tasks: [
+				{
+					id: "1CEABD2980099DA8"
+					type: "item"
+					item: {
+						count: 1
+						id: "eternal_starlight:unrealium_ingot"
+					}
+					count: 2
+				}
+			]
+			rewards: [
+				{
+					id: "33A576B625CAF7DC"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "230A2ADE12F47683"
+					type: "choice"
+					table_id: 2038418549916010121L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"0F827D9C74DDA26A"
+				"691280408D46C189"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+	]
+}

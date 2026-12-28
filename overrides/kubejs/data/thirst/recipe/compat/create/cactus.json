@@ -1,0 +1,8 @@
+{
+  "type": "create:compacting",
+  "ingredients": [{ "item": "minecraft:cactus" }],
+  "results": [
+    { "id": "minecraft:water", "amount": 250, "components": { "thirst:purity": 3 } },
+    { "id": "minecraft:green_dye" }
+  ]
+}

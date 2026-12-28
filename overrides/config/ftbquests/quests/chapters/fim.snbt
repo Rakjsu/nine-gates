@@ -1,0 +1,432 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "fim"
+	group: ""
+	icon: {
+		count: 1
+		id: "ninegates:end_core"
+	}
+	id: "7E6BA1E5BEB48CE3"
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			id: "06A7EFE073147CF2"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "minecraft:ender_eye"
+			}
+			tasks: [
+				{
+					id: "61924355AA8D8D0C"
+					type: "dimension"
+					dimension: "minecraft:the_end"
+				}
+			]
+			rewards: [
+				{
+					id: "648DEB485F7776FB"
+					type: "xp"
+					xp: 110
+				}
+				{
+					id: "68CC8EDEB09ACEF3"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					count: 2
+				}
+			]
+			dependencies: [
+				"0635D2F3981013D8"
+			]
+		}
+		{
+			id: "12BBBC1DFBB00F55"
+			x: 2.5d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "minecraft:dragon_head"
+			}
+			tasks: [
+				{
+					id: "387D26298311D5CB"
+					type: "item"
+					item: {
+						count: 1
+						id: "irons_spellbooks:dragonskin"
+					}
+					count: 2
+				}
+			]
+			rewards: [
+				{
+					id: "2C1B48CAF2E3314F"
+					type: "xp"
+					xp: 460
+				}
+				{
+					id: "1490D654B402D87A"
+					type: "choice"
+					table_id: 4109344386741439436L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"06A7EFE073147CF2"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "21251DEFFEAFDAEB"
+			x: 5.0d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "minecraft:shulker_shell"
+			}
+			tasks: [
+				{
+					id: "2E997371D56C4E66"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:shulker_shell"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "2CB133E3C87E3891"
+					type: "xp"
+					xp: 110
+				}
+				{
+					id: "66E6EABCEEEEC5E5"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					count: 16
+				}
+			]
+			dependencies: [
+				"12BBBC1DFBB00F55"
+			]
+		}
+		{
+			id: "1470A34DF0D43E8A"
+			x: 5.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "draconicevolution:draconium_core"
+			}
+			tasks: [
+				{
+					id: "005CBF5FFD64ED0A"
+					type: "item"
+					item: {
+						count: 1
+						id: "draconicevolution:draconium_core"
+					}
+					count: 2
+				}
+			]
+			rewards: [
+				{
+					id: "6CC2DEA44D468606"
+					type: "xp"
+					xp: 110
+				}
+				{
+					id: "03B8DD6D4560EB3D"
+					type: "item"
+					item: {
+						count: 1
+						id: "draconicevolution:draconium_dust"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"12BBBC1DFBB00F55"
+			]
+		}
+		{
+			id: "0CA1A9A8D77AFAF1"
+			x: 7.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "ninegates:end_core"
+			}
+			tasks: [
+				{
+					id: "6E453586BBA7D57F"
+					type: "item"
+					item: {
+						count: 1
+						id: "ninegates:end_core"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "631853B5880D68D1"
+					type: "xp"
+					xp: 460
+				}
+				{
+					id: "78FCA46BE0C275EA"
+					type: "choice"
+					table_id: 4109344386741439436L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"21251DEFFEAFDAEB"
+				"1470A34DF0D43E8A"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "1EF34C3B2A809234"
+			x: 9.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "draconicevolution:crafting_core"
+			}
+			tasks: [
+				{
+					id: "01D19A2DE77B9820"
+					type: "item"
+					item: {
+						count: 1
+						id: "draconicevolution:crafting_core"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "44B216898C11FCFE"
+					type: "xp"
+					xp: 110
+				}
+				{
+					id: "362DA91CD52CBED0"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:netherite_scrap"
+					}
+				}
+			]
+			dependencies: [
+				"0CA1A9A8D77AFAF1"
+			]
+		}
+		{
+			id: "768A1D2DB0AD60EE"
+			x: 11.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "draconicevolution:awakened_draconium_ingot"
+			}
+			tasks: [
+				{
+					id: "551D36CCD547CF99"
+					type: "item"
+					item: {
+						count: 1
+						id: "draconicevolution:awakened_draconium_ingot"
+					}
+					count: 8
+				}
+			]
+			rewards: [
+				{
+					id: "30CE41EF62915729"
+					type: "xp"
+					xp: 110
+				}
+				{
+					id: "7E3D046644591DD9"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					count: 2
+				}
+			]
+			dependencies: [
+				"1EF34C3B2A809234"
+			]
+		}
+		{
+			id: "4385FC1B0A308ACA"
+			x: 9.0d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "ars_nouveau:wilden_tribute"
+			}
+			tasks: [
+				{
+					id: "7DB3043FAF65D5DA"
+					type: "item"
+					item: {
+						count: 1
+						id: "ars_nouveau:wilden_tribute"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4773AF6FB27DF994"
+					type: "xp"
+					xp: 110
+				}
+				{
+					id: "5DD7908915217C66"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					count: 16
+				}
+			]
+			dependencies: [
+				"0CA1A9A8D77AFAF1"
+			]
+		}
+		{
+			id: "2A30F569306CD4E3"
+			x: 11.0d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "ars_nouveau:archmage_spell_book"
+			}
+			tasks: [
+				{
+					id: "7B5729C7F247FB67"
+					type: "item"
+					item: {
+						count: 1
+						id: "ars_nouveau:archmage_spell_book"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "68001B5742D43CB9"
+					type: "xp"
+					xp: 110
+				}
+				{
+					id: "3DEC3962BC7960FC"
+					type: "item"
+					item: {
+						count: 1
+						id: "draconicevolution:draconium_dust"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"4385FC1B0A308ACA"
+			]
+		}
+		{
+			id: "6D4F59653963B3F3"
+			x: 7.0d
+			y: -3.5d
+			icon: {
+				count: 1
+				id: "cataclysm:gauntlet_of_guard"
+			}
+			tasks: [
+				{
+					id: "791828D0C4EFFBEA"
+					type: "item"
+					item: {
+						count: 1
+						id: "cataclysm:gauntlet_of_guard"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "447400FDDAFA3399"
+					type: "xp"
+					xp: 460
+				}
+				{
+					id: "1F26EBA2563E1962"
+					type: "choice"
+					table_id: 4109344386741439436L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"12BBBC1DFBB00F55"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "23B7D84970379CA9"
+			x: 14.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "ninegates:final_seal"
+			}
+			tasks: [
+				{
+					id: "3633BE8A831091AD"
+					type: "item"
+					item: {
+						count: 1
+						id: "ninegates:final_seal"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4965C88AD332779D"
+					type: "xp"
+					xp: 460
+				}
+				{
+					id: "4BF48BBC50D2FACF"
+					type: "choice"
+					table_id: 4109344386741439436L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"6D4F59653963B3F3"
+				"768A1D2DB0AD60EE"
+				"2A30F569306CD4E3"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+	]
+}

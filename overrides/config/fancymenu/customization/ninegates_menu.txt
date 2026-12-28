@@ -1,0 +1,193 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = title_screen
+  render_custom_elements_behind_vanilla = false
+  last_edited_time = 1798243200000
+  is_enabled = true
+  randommode = false
+  layout_index = 0
+}
+
+menu_background {
+  instance_identifier = ninegates-portoes
+  background_type = image
+  show_background = true
+  image_path = [source:local]/config/fancymenu/assets/ninegates/portoes.afma
+  slide = false
+  repeat_texture = false
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+element {
+  element_type = image
+  source = [source:local]/config/fancymenu/assets/ninegates/nome.png
+  instance_identifier = ninegates-nome
+  anchor_point = mid-left
+  x = 14
+  y = -96
+  width = 146
+  height = 40
+  stay_on_screen = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_singleplayer_button
+  anchor_point = mid-left
+  x = 21
+  y = -48
+  width = 132
+  height = 20
+  stay_on_screen = true
+  is_hidden = false
+  backgroundnormal = [source:local]/config/fancymenu/assets/ninegates/botao.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/ninegates/botao_aceso.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 3
+  nine_slice_border_y = 3
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_multiplayer_button
+  anchor_point = mid-left
+  x = 21
+  y = -24
+  width = 132
+  height = 20
+  stay_on_screen = true
+  is_hidden = false
+  backgroundnormal = [source:local]/config/fancymenu/assets/ninegates/botao.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/ninegates/botao_aceso.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 3
+  nine_slice_border_y = 3
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = forge_titlescreen_mods_button
+  anchor_point = mid-left
+  x = 21
+  y = 0
+  width = 132
+  height = 20
+  stay_on_screen = true
+  is_hidden = false
+  backgroundnormal = [source:local]/config/fancymenu/assets/ninegates/botao.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/ninegates/botao_aceso.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 3
+  nine_slice_border_y = 3
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_options_button
+  anchor_point = mid-left
+  x = 21
+  y = 24
+  width = 132
+  height = 20
+  stay_on_screen = true
+  is_hidden = false
+  backgroundnormal = [source:local]/config/fancymenu/assets/ninegates/botao.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/ninegates/botao_aceso.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 3
+  nine_slice_border_y = 3
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_quit_button
+  anchor_point = mid-left
+  x = 21
+  y = 48
+  width = 132
+  height = 20
+  stay_on_screen = true
+  is_hidden = false
+  backgroundnormal = [source:local]/config/fancymenu/assets/ninegates/botao.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/ninegates/botao_aceso.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 3
+  nine_slice_border_y = 3
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_language_button
+  anchor_point = mid-left
+  x = 21
+  y = 72
+  width = 20
+  height = 20
+  stay_on_screen = true
+  is_hidden = false
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_accessibility_button
+  anchor_point = mid-left
+  x = 45
+  y = 72
+  width = 20
+  height = 20
+  stay_on_screen = true
+  is_hidden = false
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_logo_widget
+  anchor_point = vanilla
+  x = 0
+  y = 0
+  width = 10
+  height = 10
+  stay_on_screen = true
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_splash_widget
+  anchor_point = vanilla
+  x = 0
+  y = 0
+  width = 10
+  height = 10
+  stay_on_screen = true
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_realms_button
+  anchor_point = vanilla
+  x = 0
+  y = 0
+  width = 10
+  height = 10
+  stay_on_screen = true
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_realms_notification_icons_widget
+  anchor_point = vanilla
+  x = 0
+  y = 0
+  width = 10
+  height = 10
+  stay_on_screen = true
+  is_hidden = true
+}

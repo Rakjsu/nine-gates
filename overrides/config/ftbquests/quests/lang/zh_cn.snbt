@@ -1,0 +1,3573 @@
+{
+	chapter.0378700474224EC7.title: "Oritech"
+	chapter.050AF7FB0D19C1C9.title: "猛兽与首领"
+	chapter.052914785140AA16.title: "传送门之眼"
+	chapter.05878A3B7B41FB1E.title: "Mekanism Generators"
+	chapter.05C1196EDD49942E.title: "时代5：天境"
+	chapter.072AD76F6E36092D.title: "Draconic Evolution"
+	chapter.0AB5F3A03ECC1085.title: "建筑"
+	chapter.0D186B731CBF2283.title: "时代4：深暗之园"
+	chapter.0DCF4AFAD5186EC9.title: "从这里开始"
+	chapter.0DEDD3D51CD1E40B.title: "Theurgy"
+	chapter.0EE43D7262AC2DBA.title: "PneumaticCraft"
+	chapter.18250A75E70383F9.title: "时代1：主世界"
+	chapter.189371585C7BD132.title: "Mystical Agriculture"
+	chapter.1A4314B4B281DC4E.title: "Occultism"
+	chapter.1B5BC7E772773556.title: "EvilCraft"
+	chapter.1BCB7278C5CD2D7E.title: "Mekanism"
+	chapter.1C436D0358F27533.title: "机械动力：附属"
+	chapter.1CE2C9B0FEBD93C2.title: "Nature's Aura"
+	chapter.1EBC73D906F17063.title: "探索"
+	chapter.22E4EEF5EFF876D5.title: "钓鱼"
+	chapter.264C814F2C31824C.title: "Dyson Cube Project"
+	chapter.2D84889B9414629B.title: "Create"
+	chapter.2DFB60AA18DFFD8E.title: "Ender IO"
+	chapter.2EC399AAC6CB1CD8.title: "新生魔艺：附属"
+	chapter.30468B3047ABA0B6.title: "Ice and Fire"
+	chapter.344CBC5F95255846.title: "Better Archeology"
+	chapter.3476FED6994DF165.title: "Iron's Spells"
+	chapter.34E26B00DE95579F.title: "神化与门户"
+	chapter.36E1118FEB0BD216.title: "Undergarden"
+	chapter.370D03A61E33123E.title: "Applied Energistics 2"
+	chapter.38658BBD98CD29C1.title: "管道与线缆"
+	chapter.3DB014500D7C4B78.title: "时代3：下界"
+	chapter.3F113C456FA570B0.title: "Industrial Foregoing"
+	chapter.469C3955FE8BD300.title: "Powah"
+	chapter.47AE0E91BF5E1B17.title: "Advanced AE"
+	chapter.48ACB4EF1C7076CC.title: "生存与便利"
+	chapter.49928DF6811452F1.title: "Productive Bees"
+	chapter.4ABD170ADB579D24.title: "Just Dire Things"
+	chapter.4B1D9FF5B6FA8C9A.title: "Forbidden and Arcanus"
+	chapter.4B2AE0CBD3016204.title: "时代6：Otherside"
+	chapter.4C781FB8D2B5D944.title: "Neo Vitae"
+	chapter.52610E7F03A13610.title: "Twilight Forest"
+	chapter.556491080E67683B.title: "箱子、抽屉与背包"
+	chapter.5C73554DFD0D15B1.title: "AE2：附属"
+	chapter.5DF89757B7EDB29D.title: "Aether"
+	chapter.5F1754338AEA2431.title: "Immersive Engineering"
+	chapter.630DC802CE153963.title: "时代8：第九之门"
+	chapter.669C24881522EE86.title: "Apothic Enchanting"
+	chapter.684C1F97A5F0CDE3.title: "厨房"
+	chapter.698FA02FF79ACCA1.title: "Deep Aether"
+	chapter.69DF1ACD3E68F2B2.title: "Eternal Starlight"
+	chapter.6B71AFA27C389D7D.title: "时代2：暮色森林"
+	chapter.6CC6A72BBF1CCD81.title: "Relics"
+	chapter.6EBAFB8D8BB64A4C.title: "Extreme Reactors"
+	chapter.702D299CD49ABF5B.title: "扩展合成与无尽贪婪"
+	chapter.797FC2F8DD024834.title: "Ars Nouveau"
+	chapter.7E6BA1E5BEB48CE3.title: "时代7：末地"
+	chapter_group.0C3F209E53D9BA76.title: "冒险"
+	chapter_group.3170999D2AD2D7FA.title: "魔法"
+	chapter_group.39FAB863C9772799.title: "科技"
+	chapter_group.3C06CA7592CF94C9.title: "生存与家园"
+	chapter_group.44FB3F8ADE6F9CD4.title: "存储与物流"
+	quest.0016C122B3A55891.quest_desc: [
+		"两颗相同的宝石加粉尘，合成更纯净的一颗。一颗完美宝石胜过许多碎裂的。"
+	]
+	quest.0016C122B3A55891.quest_subtitle: "时代1"
+	quest.0024CE79E3D79CDD.quest_desc: [
+		"反应堆之前最好的选择。燃烧反应室产出的乙烯：氢气的效率低得多。"
+	]
+	quest.0024CE79E3D79CDD.quest_subtitle: "时代4"
+	quest.00442818BD0C9CC8.quest_desc: [
+		"装在注满水的储罐侧面，下方要有热源。储罐越大、水越多、温度越高，动力越强，是机械动力中最强的能源。"
+	]
+	quest.00442818BD0C9CC8.quest_subtitle: "时代1"
+	quest.0044D73E1AD76693.quest_desc: [
+		"在工作台上与建筑棒合成：之后就能凭空放置方块。"
+	]
+	quest.0044D73E1AD76693.quest_subtitle: "时代1"
+	quest.00675C7D6654E2D7.quest_desc: [
+		"用无人机送货的商店。设定好箱子和储罐，用绿宝石或它要求的东西付款。"
+	]
+	quest.00675C7D6654E2D7.quest_subtitle: "时代4"
+	quest.00B8C1E11FE29287.quest_desc: [
+		"三十六个方块，一次放好。不会爆炸：放入铀矿、水和冷却物，效率更高。"
+	]
+	quest.00B8C1E11FE29287.quest_subtitle: "时代4"
+	quest.00BECEABB9B10FA9.quest_desc: [
+		"右键机器的各个面来设定输入和输出。管道不工作时，多半靠它解决。"
+	]
+	quest.00BECEABB9B10FA9.quest_subtitle: "时代4"
+	quest.0116DA10BD8C7230.quest_desc: [
+		"组合合成：中间是核心，周围是基座，再加能量。中央的物品会吸收其他所有物品。"
+	]
+	quest.0116DA10BD8C7230.quest_subtitle: "时代1"
+	quest.011789A7B1421220.quest_desc: [
+		"四颗用于封印，其余的做成方块，下一时代的核心会用到。"
+	]
+	quest.011789A7B1421220.title: "魔源宝石"
+	quest.012910D9406414F9.quest_desc: [
+		"完整的戴森球。没人要求，但总得有人去做。"
+	]
+	quest.012910D9406414F9.quest_subtitle: "时代8"
+	quest.012910D9406414F9.title: "太阳归你了"
+	quest.0146E10801F294A8.quest_desc: [
+		"第一种黏液产出的金属。它的工具可以装升级，并随时开关。"
+	]
+	quest.0146E10801F294A8.quest_subtitle: "时代6"
+	quest.01D20EF1D732B402.quest_desc: [
+		"神器会出现在宝箱和地下营地中。这一件能让你在空中二段跳。"
+	]
+	quest.01D20EF1D732B402.quest_subtitle: "时代1"
+	quest.01EFBB240EC91C83.quest_desc: [
+		"装在移动或旋转的平台上，会自动收割并补种。旋臂上装三个就能养活整个基地。"
+	]
+	quest.01EFBB240EC91C83.quest_subtitle: "时代1"
+	quest.01EFE9C2B4382FAB.quest_desc: [
+		"宝石由生物掉落，也会出现在石头中。镶在剑、护甲或工具上效果各不相同。"
+	]
+	quest.01EFE9C2B4382FAB.quest_subtitle: "时代1"
+	quest.01F187C00B38AAEC.quest_desc: [
+		"安山岩加上铁粒或锌粒，是一切旋转机器的基础。"
+	]
+	quest.01F187C00B38AAEC.title: "安山合金"
+	quest.0208EAE44B7B12B0.quest_desc: [
+		"水车靠着流水就会不停转动。用传动杆把动力传给机器。"
+	]
+	quest.0208EAE44B7B12B0.title: "水力"
+	quest.0212C9595A2607D2.quest_desc: [
+		"玻璃专用，无色和彩色都行。"
+	]
+	quest.0212C9595A2607D2.quest_subtitle: "时代1"
+	quest.02367394286DDE26.quest_desc: [
+		"贴在箱子或抽屉墙上，网络就能看到全部内容。设置优先级可以先填满它。"
+	]
+	quest.02367394286DDE26.quest_subtitle: "时代5"
+	quest.023835C938F8D2AD.quest_desc: [
+		"物品、液体和能量共用一根管道。每台机器一根，墙面整洁。"
+	]
+	quest.023835C938F8D2AD.quest_subtitle: "时代1"
+	quest.0260E10FF328EEAE.quest_desc: [
+		"火焰黏液。能转化金块，以下界物品为食。"
+	]
+	quest.0260E10FF328EEAE.quest_subtitle: "时代6"
+	quest.02729C35C03F74B4.quest_desc: [
+		"有灵护甲会从你的行为中学习：挨打、奔跑、挖矿。早点穿上，它会和你一起成长。"
+	]
+	quest.02729C35C03F74B4.quest_subtitle: "时代6"
+	quest.027E2A37C59F9714.quest_desc: [
+		"出自用它的钥匙打开的宝箱。也可以锻造：在锻造台上放入风暴模板、天玉装备和Squall Plate。"
+	]
+	quest.027E2A37C59F9714.quest_subtitle: "时代5"
+	quest.028611A9388184E9.quest_desc: [
+		"每个核心中间都要放一个暮色核心。三个用来开启5×5工作台、工程师工作台和紫色粉笔，两个用于封印。"
+	]
+	quest.028611A9388184E9.title: "下界核心"
+	quest.0297B2E5BB165B2D.quest_desc: [
+		"能同时处理多个订单的计算机，存储在订单之间共享。核心单独也能运作：从上方或下方供电。"
+	]
+	quest.0297B2E5BB165B2D.quest_subtitle: "时代7"
+	quest.02A3137A93B7D3D1.quest_desc: [
+		"佩戴时增加生命。小心会咬人的箱子：宝箱怪身上有最好的东西。"
+	]
+	quest.02A3137A93B7D3D1.quest_subtitle: "时代1"
+	quest.02E6ECBA0DF610D3.quest_desc: [
+		"时代5：单方块的灌注祭坛，自动运作。接上能源和管道，就不用再摆基座了。"
+	]
+	quest.02E6ECBA0DF610D3.quest_subtitle: "时代5"
+	quest.02F134F437576748.quest_desc: [
+		"无尽的金属。先做九门之心，剩下的就都是玩具了。"
+	]
+	quest.02F134F437576748.quest_subtitle: "时代8"
+	quest.02F9F82FD2048165.quest_desc: [
+		"戴上后看向机器，就能看到转速和应力消耗。如果全部停转，说明网络过载了。"
+	]
+	quest.02F9F82FD2048165.quest_subtitle: "时代1"
+	quest.0353683FCE4E8DCF.quest_desc: [
+		"把鼠标移到任务书左边缘，章节列表就会展开。时代下方的章节逐一介绍各个模组，都不是必做的。点图钉可以让列表保持展开。"
+	]
+	quest.0353683FCE4E8DCF.title: "每个模组一章"
+	quest.03A9FDA2099336DC.quest_desc: [
+		"像图腾一样挡下致命一击。耗尽后在灌注室充能。还有防火、防坠落和防溺水的护符。"
+	]
+	quest.03A9FDA2099336DC.quest_subtitle: "时代3"
+	quest.03BE80610BD316A0.quest_desc: [
+		"一套优秀装备，再击杀一名入侵者。护甲绰绰有余时再提升吧。"
+	]
+	quest.03BE80610BD316A0.quest_subtitle: "时代1"
+	quest.03BE80610BD316A0.title: "攀升"
+	quest.03CF24FFAF24F54A.quest_desc: [
+		"把金属轧成棒和线。这是把机械动力和电力连接起来的第一步。"
+	]
+	quest.03CF24FFAF24F54A.quest_subtitle: "时代3"
+	quest.04474D80731E4D97.quest_desc: [
+		"鞣剂加皮革，再放上晾干架，就得到制作旅行者装备的鞣制皮革。靴子不用跳就能走上一格高的方块，还能添加更多能力。"
+	]
+	quest.04474D80731E4D97.quest_subtitle: "时代2"
+	quest.04C2DB442221BB30.quest_desc: [
+		"最后的部件再次需要每位首领的战利品：铁匠、九头蛇、下界合金巨兽、遗忆守卫、烈阳巨灵、远古遗魂和末影守卫。看看现在有多轻松。"
+	]
+	quest.04C2DB442221BB30.title: "荣誉巡礼"
+	quest.04E1A35102AD4DA7.quest_desc: [
+		"手中的仓库。与控制器绑定后，可放在饰品栏。"
+	]
+	quest.04E1A35102AD4DA7.quest_subtitle: "时代3"
+	quest.056B85AA8C101528.quest_desc: [
+		"只有它能完整采下异界之物。借助果实或护目镜看清该挖什么。"
+	]
+	quest.056B85AA8C101528.quest_subtitle: "时代3"
+	quest.059EA0EF2F1DD7AA.quest_desc: [
+		"靠近它会获得净化效果，让感染慢慢降低。可从营地宝箱获得，或把Ancient Root放进Infuser制作。"
+	]
+	quest.059EA0EF2F1DD7AA.quest_subtitle: "时代4"
+	quest.05B38C3634E4DB63.quest_desc: [
+		"用神炼重力晶矿做齐五件装备。连护手一起穿上，跳得高得多，摔落也不会受伤。"
+	]
+	quest.05B38C3634E4DB63.quest_subtitle: "时代5"
+	quest.05B38C3634E4DB63.title: "对抗重力"
+	quest.05DA15EC1BC61B4E.quest_desc: [
+		"这里的金属。用于工具、护甲和几乎所有本地合金。"
+	]
+	quest.05DA15EC1BC61B4E.quest_subtitle: "时代6"
+	quest.05DDFDF141DB7F0A.quest_desc: [
+		"靠鲜血飞行。杆、刷和配件会影响速度和操控：组装你自己的吧。"
+	]
+	quest.05DDFDF141DB7F0A.quest_subtitle: "时代6"
+	quest.05E865619283F9A5.quest_desc: [
+		"它住在积雪森林的洞穴里，先打败巫妖再来。第一击不能用弓箭。狂暴后它会疲惫，趁机攻击。打败它后，冰川的寒冷就会消失。"
+	]
+	quest.05E865619283F9A5.quest_subtitle: "时代2"
+	quest.0613FB0393FBADCC.quest_desc: [
+		"用它击杀，灵魂会进入身上的罐子。装满后就能制成该生物的种子。"
+	]
+	quest.0613FB0393FBADCC.quest_subtitle: "时代3"
+	quest.0635D2F3981013D8.quest_desc: [
+		"整座工厂的中心，是来自沙漠的头骨。使用它，末地便会开启。就快到终点了。"
+	]
+	quest.0635D2F3981013D8.title: "末地封印"
+	quest.063709069A898BB2.quest_desc: [
+		"击败神殿里的十名女武神，把奖章交给她，她才会接受你的挑战。"
+	]
+	quest.063709069A898BB2.title: "女武神女王"
+	quest.064BF5F330CBC579.quest_desc: [
+		"有时一次钓上两条鱼。其他鱼钩各有作用，比如金鱼钩增加幸运。"
+	]
+	quest.064BF5F330CBC579.quest_subtitle: "时代1"
+	quest.06724064C10CF413.quest_desc: [
+		"它哭泣时几乎感觉不到攻击，陷阱能让它停止哭泣。掉落砷铅铁矿石和炽热之泪。"
+	]
+	quest.06724064C10CF413.quest_subtitle: "时代2"
+	quest.06A7EFE073147CF2.quest_desc: [
+		"末影之眼会指明要塞的方向，但传送门需要十二只不同的眼睛。首领给了七只，其余的去处写在“传送门之眼”一章里。"
+	]
+	quest.06A7EFE073147CF2.title: "第七道门"
+	quest.06C2A35FE9E937FC.quest_desc: [
+		"配合工作盆可以批量制作安山合金。没有热源时还不能制作黄铜。"
+	]
+	quest.06C2A35FE9E937FC.title: "搅拌器"
+	quest.06C6355C60E9D900.quest_desc: [
+		"会发光的绿色矿石。既是反应堆燃料，也是高级机器的零件。"
+	]
+	quest.06C6355C60E9D900.quest_subtitle: "时代4"
+	quest.06FBC7AD1C5F4F6D.quest_desc: [
+		"美丽而危险。躲开大块陨石，再到坠落处寻找矿石。"
+	]
+	quest.06FBC7AD1C5F4F6D.quest_subtitle: "时代6"
+	quest.06FBC7AD1C5F4F6D.title: "流星雨"
+	quest.06FFA0C66798BAF1.quest_desc: [
+		"电源接口。接上线缆，在面板上启动反应堆，电力就来了。"
+	]
+	quest.06FFA0C66798BAF1.quest_subtitle: "时代6"
+	quest.07434F225DAD2954.quest_desc: [
+		"先右键控制器，再右键抽屉。潜行右键可在单个和区域模式间切换。"
+	]
+	quest.07434F225DAD2954.quest_subtitle: "时代1"
+	quest.074E5C9E50569011.quest_desc: [
+		"穿上一整套带能力的装备就能解锁下一个世界等级。用Ctrl+T自行切换：一切都会变强，战利品也是。"
+	]
+	quest.074E5C9E50569011.quest_subtitle: "时代1"
+	quest.074E5C9E50569011.title: "边境"
+	quest.07735359C38213C3.quest_desc: [
+		"Theurgy的蒸馏器在下方加热时，能从作物、肉类或矿石中提取汞。四块碎片合成一颗水晶。"
+	]
+	quest.07735359C38213C3.title: "汞"
+	quest.077EC6A9A86765B9.quest_desc: [
+		"九头蛇的血或暮初恶魂的泪加上铁可做炽铁锭。这种护甲可能让攻击者着火。"
+	]
+	quest.077EC6A9A86765B9.quest_subtitle: "时代2"
+	quest.078503554E3AFA4D.quest_desc: [
+		"反应堆的蓝色废料。别扔：再处理器能把它变成下一种燃料。"
+	]
+	quest.078503554E3AFA4D.quest_subtitle: "时代6"
+	quest.0798DAC0CFACC826.quest_desc: [
+		"气流的效果取决于前方的方块：水用来洗涤，火用来烟熏，熔岩用来冶炼。粉碎矿石洗涤后产出更多。"
+	]
+	quest.0798DAC0CFACC826.quest_subtitle: "时代1"
+	quest.07FB2FCF3570D517.quest_desc: [
+		"爆炸会治疗它。最后它会膨胀爆开：快跑。可能留下一颗蛋，孵出的小家伙站在你这边。"
+	]
+	quest.07FB2FCF3570D517.quest_subtitle: "时代1"
+	quest.07FB2FCF3570D517.title: "突变苦力怕"
+	quest.083EDFBB0951B54E.quest_desc: [
+		"水族箱里的海妖。她的礁石周围鱼和珊瑚越多样，带来的海产越丰富。"
+	]
+	quest.083EDFBB0951B54E.quest_subtitle: "时代2"
+	quest.084FE414A8AAA0A6.quest_desc: [
+		"雷暴中出现的骷髅马有时会留下灵魂。把它与恶魂之泪、幻翼膜、骨头和腐肉合成。"
+	]
+	quest.084FE414A8AAA0A6.quest_subtitle: "时代3"
+	quest.085458493787DC6B.quest_desc: [
+		"金、木炭和两种粉末制成。这里几乎所有配方都要用的金色金属。"
+	]
+	quest.085458493787DC6B.quest_subtitle: "时代6"
+	quest.08810D89A608120D.quest_desc: [
+		"粉末层层压实而成的锭。世上最重的金属。"
+	]
+	quest.08810D89A608120D.quest_subtitle: "时代8"
+	quest.089F56594B740A7A.quest_desc: [
+		"一共需要四个：原子锻造器、血液灌注器各一个，封印两个。每个都要用掉一个天境核心。"
+	]
+	quest.089F56594B740A7A.title: "Otherside核心"
+	quest.089F5AE308FD4BD8.quest_desc: [
+		"可以无限次捕捉和释放生物。在锻炉中用量子核心制作。"
+	]
+	quest.089F5AE308FD4BD8.quest_subtitle: "时代6"
+	quest.08E0607E45F5F23C.quest_desc: [
+		"反过来，把电力变成旋转，转速可以自己设定。越快耗电越多。"
+	]
+	quest.08E0607E45F5F23C.quest_subtitle: "时代3"
+	quest.08EC4A77C651349A.quest_desc: [
+		"掌握魔法之人的证明。需要各种精华和荒野奇美拉的材料。"
+	]
+	quest.08EC4A77C651349A.quest_subtitle: "时代4"
+	quest.094C22593BDBD08E.quest_desc: [
+		"巨大的轮子，不用挖坑就能开采矿脉。放在岩心样本指示的位置，再接上粉碎机。"
+	]
+	quest.094C22593BDBD08E.quest_subtitle: "时代3"
+	quest.094C22593BDBD08E.title: "斗轮挖掘机"
+	quest.0961189C2335B3E6.quest_desc: [
+		"改造你自己的身体：更多生命、更快速度、更远触及。先在旁边的研究站完成研究。"
+	]
+	quest.0961189C2335B3E6.quest_subtitle: "时代6"
+	quest.099E10F45057E7EE.quest_desc: [
+		"同样的功能，但找的是建筑：村庄、地牢、高塔和本整合包的首领大厅。"
+	]
+	quest.099E10F45057E7EE.quest_subtitle: "时代1"
+	quest.09CD74D4176A21AB.quest_desc: [
+		"主线之外的维度。主世界里有传送门遗迹，守门人就等在旁边。用Explorer's Compass可以找到。"
+	]
+	quest.09CD74D4176A21AB.quest_subtitle: "时代6"
+	quest.09CD74D4176A21AB.title: "传送门遗迹"
+	quest.09CF24F205843FEA.quest_desc: [
+		"为已编码的处理样板指定每种原料的输入面。"
+	]
+	quest.09CF24F205843FEA.quest_subtitle: "时代7"
+	quest.09E86D22DC990461.quest_desc: [
+		"三乘三熔炉的核心。使用灵魂火时烧得更快，矿石产出更多。"
+	]
+	quest.09E86D22DC990461.quest_subtitle: "时代6"
+	quest.09F12289F49115B1.quest_desc: [
+		"用小食和能量让幼蜂长大。小食里带有某个物种的基因时，普通鸡蛋会变成那种蜜蜂的蛋。"
+	]
+	quest.09F12289F49115B1.quest_subtitle: "时代3"
+	quest.0A2B9BF0D6550FE8.quest_desc: [
+		"热带草原部落的首领。献上黄金会得到祝福，攻击他则要面对整个部落。他的面具能召唤追随者。"
+	]
+	quest.0A2B9BF0D6550FE8.quest_subtitle: "时代1"
+	quest.0A2B9BF0D6550FE8.title: "太阳鸟-乌姆武提"
+	quest.0A33DB69CE96D64B.quest_desc: [
+		"岛屿上的紫色水晶。用它做的工具越旧越快。每个核心需要两颗，封印需要四块。"
+	]
+	quest.0A33DB69CE96D64B.title: "Zanite"
+	quest.0A3AF44A797AE844.quest_desc: [
+		"转动有富余时储存，不足时释放。适合动力偶尔不够的风车。"
+	]
+	quest.0A3AF44A797AE844.quest_subtitle: "时代1"
+	quest.0A485574B2241AB8.quest_desc: [
+		"依次右键两根传动杆即可拉起传送带。它能运物品、动物和你，也能从辊压机下方经过。"
+	]
+	quest.0A485574B2241AB8.quest_subtitle: "时代1"
+	quest.0A5F8E45F1CFEB05.quest_desc: [
+		"只强化其中一项能力，不影响其他。不再靠运气：由你来选择。"
+	]
+	quest.0A5F8E45F1CFEB05.quest_subtitle: "时代6"
+	quest.0A6B81E0D59DF27F.quest_desc: [
+		"下界堡垒遗迹的藏宝室。猪灵们不会高兴的。"
+	]
+	quest.0A6B81E0D59DF27F.quest_subtitle: "时代3"
+	quest.0A75309BFDB9E7C2.quest_desc: [
+		"村庄里满级的牧师会用它交换绿宝石和一只兔子脚。"
+	]
+	quest.0A75309BFDB9E7C2.quest_subtitle: "时代1"
+	quest.0A7FA630909968F2.quest_desc: [
+		"埋藏的宝藏。藏宝图来自沉船和海底废墟。大约三个箱子里有一个。"
+	]
+	quest.0A7FA630909968F2.quest_subtitle: "时代1"
+	quest.0AAE6FA85CE906A9.quest_desc: [
+		"把金和炼金盐放进消化桶，加水。一批能得二十个，封印需要四个。"
+	]
+	quest.0AAE6FA85CE906A9.title: "纯化金"
+	quest.0ACEADE0ACFBA197.quest_desc: [
+		"雕刻家通臂大师在山顶平静地生活。接受他的挑战，不作弊地爬上去，就能赢得法杖。"
+	]
+	quest.0ACEADE0ACFBA197.quest_subtitle: "时代1"
+	quest.0AD442FB234D7724.quest_desc: [
+		"用煤炭、黏土和熔岩制成的绝缘膏。所有零件都要用，多做一些。"
+	]
+	quest.0AD442FB234D7724.quest_subtitle: "时代4"
+	quest.0AF3D36884920AB7.quest_desc: [
+		"炼金之火。几乎所有装置都放在它上面：加点煤就行。"
+	]
+	quest.0AF3D36884920AB7.quest_subtitle: "时代4"
+	quest.0B296099B626A51D.quest_desc: [
+		"龙骨比钻石更锋利。浸过龙血后会获得火、冰或雷电。"
+	]
+	quest.0B296099B626A51D.quest_subtitle: "时代1"
+	quest.0B35AC6D273B4A73.quest_desc: [
+		"将盐、硫、汞结合，每侧一个容器，物品便重生了。矿石增产就靠它。"
+	]
+	quest.0B35AC6D273B4A73.quest_subtitle: "时代4"
+	quest.0B451594A800372C.quest_desc: [
+		"二十五格，用来制作深暗之园的封印。点JEI的加号即可自动填充。"
+	]
+	quest.0B451594A800372C.quest_subtitle: "时代3"
+	quest.0B59AFA3B4FCD9BF.quest_desc: [
+		"由末地龙鳞制成的护甲。以你的下界合金甲为基础转化而成。"
+	]
+	quest.0B59AFA3B4FCD9BF.quest_subtitle: "时代7"
+	quest.0B9E7A4B78E2BBA9.quest_desc: [
+		"在黑暗高塔的陷阱附近击杀三只砷铅铁恶灵，再踩下与它相连的压力板。它会把上方的暮初恶魂拉下来。"
+	]
+	quest.0B9E7A4B78E2BBA9.quest_subtitle: "时代2"
+	quest.0B9E7A4B78E2BBA9.title: "恶魂陷阱"
+	quest.0BC31387D9FBE0FE.quest_desc: [
+		"通过铜汞线从一处取物送往另一处，让炼金自动运转。"
+	]
+	quest.0BC31387D9FBE0FE.quest_subtitle: "时代4"
+	quest.0BEB9BCCE1BDAED7.quest_desc: [
+		"四个元素精华容器加一座祭坛，唤醒田地里最好的金属。"
+	]
+	quest.0BEB9BCCE1BDAED7.quest_subtitle: "时代3"
+	quest.0C15FC7159E771BC.quest_desc: [
+		"任何武器都伤不了它。把它射出的冰晶打回去，趁它被冻住时攻击。火晶只能躲开。"
+	]
+	quest.0C15FC7159E771BC.title: "烈阳巨灵"
+	quest.0C2745307933C086.quest_desc: [
+		"她在冰川上的极光宫殿里。她用光束攻击时，不停地打她就能打断。她会留下一把特殊的弓。"
+	]
+	quest.0C2745307933C086.quest_subtitle: "时代2"
+	quest.0C44B2B555418E01.quest_desc: [
+		"用剪刀雕刻黯瓜，放在遗忆块上面。造出的遗忆仆从会射击怪物，用遗忆粒可以修理它。"
+	]
+	quest.0C44B2B555418E01.quest_subtitle: "时代4"
+	quest.0C44B2B555418E01.title: "金属哨兵"
+	quest.0C68C9B9BFFC2C2C.quest_desc: [
+		"九个拼在一起就是会自己工作的合成台。所有箭头必须指向同一个出口。"
+	]
+	quest.0C68C9B9BFFC2C2C.quest_subtitle: "时代2"
+	quest.0C711CD2ED5A749C.quest_desc: [
+		"打败九头蛇、暮初恶魂和冰雪女王后，高地的酸雨就会停。巨魔洞穴的宝箱里有魔豆，种在肥沃泥土上。"
+	]
+	quest.0C711CD2ED5A749C.quest_subtitle: "时代2"
+	quest.0C711CD2ED5A749C.title: "魔豆藤"
+	quest.0CA1A9A8D77AFAF1.quest_desc: [
+		"到整合包结束一共需要六个：聚合合成、大法师之书、封印两个、9×9工作台和最后的部件。"
+	]
+	quest.0CA1A9A8D77AFAF1.title: "末地核心"
+	quest.0CF72E0E8583BCE0.quest_desc: [
+		"最早的能源，轴上接发电机。前方要空旷，再给叶片铺上大麻布。下雨时转得更快。"
+	]
+	quest.0CF72E0E8583BCE0.quest_subtitle: "时代3"
+	quest.0D1363901EFE51CF.quest_desc: [
+		"把管道伸到油湖，将石油全部抽上来。需要钻井管和气压。"
+	]
+	quest.0D1363901EFE51CF.quest_subtitle: "时代4"
+	quest.0D901EF7F6E24B81.quest_desc: [
+		"第五级精华。用它制作的工具和护甲可以装强化：飞行、生命、视觉，同时生效。"
+	]
+	quest.0D901EF7F6E24B81.quest_subtitle: "时代3"
+	quest.0DAE189C579E7565.quest_desc: [
+		"本模组的动力护甲。头盔、护腿和靴子各有各的作用。"
+	]
+	quest.0DAE189C579E7565.quest_subtitle: "时代6"
+	quest.0DC108F04F6AB8FF.quest_desc: [
+		"木材专用：木板、门和活板门。"
+	]
+	quest.0DC108F04F6AB8FF.quest_subtitle: "时代1"
+	quest.0DF53169A089CC48.quest_desc: [
+		"热菜给予滋养效果：几分钟内饱食度不会下降。长时间战斗前先吃一份。"
+	]
+	quest.0DF53169A089CC48.quest_subtitle: "时代1"
+	quest.0E3F6A0B5655E440.quest_desc: [
+		"本模组的机器必须装入电容才能运转。电容等级决定速度。"
+	]
+	quest.0E3F6A0B5655E440.quest_subtitle: "时代4"
+	quest.0E41FC9BDCD9E4F9.quest_desc: [
+		"从天而降的金属。可做法师长袍，也能做击落流星的傀儡。"
+	]
+	quest.0E41FC9BDCD9E4F9.quest_subtitle: "时代6"
+	quest.0ED26E8826754A06.quest_desc: [
+		"把所有无线终端合为一体。按键切换界面，不用换物品。"
+	]
+	quest.0ED26E8826754A06.quest_subtitle: "时代5"
+	quest.0EFB56B82FECEADE.quest_desc: [
+		"同一频率的两台可以跨维度共享能量、物品、液体和气体。长管道可以退休了。"
+	]
+	quest.0EFB56B82FECEADE.quest_subtitle: "时代4"
+	quest.0F01557E19E911EC.quest_desc: [
+		"神秘水晶、暗黑宝石、硫酸铅矿和星光界的金属：九种种子在时代6开放。最后一座矿井可以关了。"
+	]
+	quest.0F01557E19E911EC.quest_subtitle: "时代6"
+	quest.0F24FEB64EE8E66C.quest_desc: [
+		"在锻造台上为装备开孔。宝石也用同样的方法镶嵌。"
+	]
+	quest.0F24FEB64EE8E66C.quest_subtitle: "时代1"
+	quest.0F63CFD4FDAB5B40.quest_desc: [
+		"巨型元件用的处理器。它的模板靠制作，不是捡来的。"
+	]
+	quest.0F63CFD4FDAB5B40.quest_subtitle: "时代6"
+	quest.0F827D9C74DDA26A.quest_desc: [
+		"傀儡掉落的是氧化的钢：先熔炼。想要更多，可用它留下的炉子把深银和两粒钢粒合成。"
+	]
+	quest.0F827D9C74DDA26A.quest_subtitle: "时代6"
+	quest.0F83367496740139.quest_desc: [
+		"四十九格：Otherside和末地的封印都在这里制作。"
+	]
+	quest.0F83367496740139.quest_subtitle: "时代5"
+	quest.0F885FDB34EB57BE.quest_desc: [
+		"挤奶、剪毛、收集墨汁。配合喂食机和幼崽分离机，畜群会自己壮大。"
+	]
+	quest.0F885FDB34EB57BE.quest_subtitle: "时代4"
+	quest.0F9EB61140BB7AD1.quest_desc: [
+		"从列表中选择生物群系，跟着指针走。可以按气候或名称搜索。"
+	]
+	quest.0F9EB61140BB7AD1.quest_subtitle: "时代1"
+	quest.0FA553A7E80D582D.quest_desc: [
+		"可以原地升级、不用清空的箱子。每一级都有更多空间和升级槽。"
+	]
+	quest.0FA553A7E80D582D.quest_subtitle: "时代1"
+	quest.0FA553A7E80D582D.title: "铁箱子"
+	quest.0FE9755AC6CABE35.quest_desc: [
+		"死亡地点会出现墓碑，保存你的全部物品。破坏墓碑即可取回。讣告会告诉你位置。"
+	]
+	quest.0FE9755AC6CABE35.quest_subtitle: "时代1"
+	quest.0FE9755AC6CABE35.title: "如果你死了"
+	quest.1026D69CDA58FF70.quest_desc: [
+		"让粒子对撞的磁环。环越大速度越快，产物越稀有。"
+	]
+	quest.1026D69CDA58FF70.quest_subtitle: "时代6"
+	quest.10C59FF1FB0F462A.quest_desc: [
+		"搭建黑曜石传送门。那里酷热难当，口渴速度是平时的三倍：带上净水和有内衬的盔甲。"
+	]
+	quest.10C59FF1FB0F462A.title: "真正的酷热"
+	quest.10DF216E56E49763.quest_desc: [
+		"一次射出多支箭。贴近它别离开。收集部件可以拼成护甲。"
+	]
+	quest.10DF216E56E49763.quest_subtitle: "时代1"
+	quest.10DF216E56E49763.title: "突变骷髅"
+	quest.10FC541AE031FA26.quest_desc: [
+		"把蜜脾分离成矿物、蜂蜡和蜂蜜。蜂蜜可以用管道抽走。"
+	]
+	quest.10FC541AE031FA26.quest_subtitle: "时代3"
+	quest.11094EE1D239E1A2.quest_desc: [
+		"空的没有用。加入某学派的符文后可强化护甲：每件最多三个。"
+	]
+	quest.11094EE1D239E1A2.quest_subtitle: "时代5"
+	quest.11197828BF07509D.quest_desc: [
+		"不要的卷轴可以在炼金釜里变成墨水。墨水越好，法术越强。"
+	]
+	quest.11197828BF07509D.quest_subtitle: "时代5"
+	quest.111B518FF40FA4B0.quest_desc: [
+		"沉睡在古代工厂里的机器。下界之星会将它唤醒：导弹、激光，毫不留情。"
+	]
+	quest.111B518FF40FA4B0.quest_subtitle: "时代3"
+	quest.111B518FF40FA4B0.title: "先驱者"
+	quest.114C6A56579560CA.quest_desc: [
+		"铁与血在龙息下炼成。主世界最坚硬的钢：需要耐心、成年的龙，还要等到对应的时代才能使用。"
+	]
+	quest.114C6A56579560CA.quest_subtitle: "时代1"
+	quest.11855FFC487FB785.quest_desc: [
+		"吃得越多越锋利。太饿时会反噬主人。"
+	]
+	quest.11855FFC487FB785.quest_subtitle: "时代6"
+	quest.1185791183EE9779.quest_desc: [
+		"蒸汽推动叶片，轴周围的金属线圈产生电力。线圈金属越好，功率越高。"
+	]
+	quest.1185791183EE9779.quest_subtitle: "时代6"
+	quest.11F826F4AC48C190.quest_desc: [
+		"放进机器的升级栏，最多八个。速度快很多，耗电也高：最好搭配能量升级。"
+	]
+	quest.11F826F4AC48C190.quest_subtitle: "时代4"
+	quest.11FD57F64978B875.quest_desc: [
+		"移走上方的方块后，重力晶矿会往上飘。在天境的神能炉里用神能晶片附魔后才能使用。"
+	]
+	quest.11FD57F64978B875.title: "向上坠落的石头"
+	quest.1213EBC5EA1DC48E.quest_desc: [
+		"古城中的禁忌知识残片。集齐后开启无名学派。"
+	]
+	quest.1213EBC5EA1DC48E.quest_subtitle: "时代5"
+	quest.125690E4A51A8B90.quest_desc: [
+		"给下方传送带上的物品充电。通上红石信号后，会电击靠近的生物。"
+	]
+	quest.125690E4A51A8B90.quest_subtitle: "时代3"
+	quest.129D364C9EB5EA47.quest_desc: [
+		"可装十个存储元件。里面的内容都会显示在终端上。"
+	]
+	quest.129D364C9EB5EA47.quest_subtitle: "时代5"
+	quest.12BBBC1DFBB00F55.quest_desc: [
+		"打碎水晶，留好龙鳞：每个核心需要两片，封印需要六片。龙息用空玻璃瓶收集。末地水晶能让巨龙重生。"
+	]
+	quest.12BBBC1DFBB00F55.title: "巨龙"
+	quest.12EB7BE301D60EB7.quest_desc: [
+		"放入方块，从几十种样式中挑选。许多样式会与相邻方块连成一体。"
+	]
+	quest.12EB7BE301D60EB7.quest_subtitle: "时代1"
+	quest.12F55A4661F82D60.quest_desc: [
+		"在模拟中自动战斗。消耗能量，产出该生物掉落物的预测。"
+	]
+	quest.12F55A4661F82D60.quest_subtitle: "时代7"
+	quest.132797A767DCA33C.quest_desc: [
+		"由法师掉落。本模组所有配方都要用它，所以别放过任何法师。"
+	]
+	quest.132797A767DCA33C.quest_subtitle: "时代5"
+	quest.134E14A4719D6130.quest_desc: [
+		"工程师工作台按蓝图制作普通工作台做不了的东西：元件、电子管和弹药。"
+	]
+	quest.134E14A4719D6130.quest_subtitle: "时代3"
+	quest.137441BFF77B3149.quest_desc: [
+		"用链接工具把抽屉连到它上面。双击右键，身上的物品就会进入对应抽屉。"
+	]
+	quest.137441BFF77B3149.quest_subtitle: "时代1"
+	quest.13865424019C9A5E.quest_desc: [
+		"番茄、卷心菜、洋葱和水稻都有野生的。带走种子；水稻要种在浅水里。"
+	]
+	quest.13865424019C9A5E.quest_subtitle: "时代1"
+	quest.139E3D857509E8B0.quest_desc: [
+		"十几种武器，攻击距离和节奏各不相同。先用铁的试试，再花钻石。"
+	]
+	quest.139E3D857509E8B0.quest_subtitle: "时代1"
+	quest.13D70CB915B0C732.quest_desc: [
+		"提取硫，也就是物品的灵魂：铁的硫只能变成铁。矿石能提取不止一份。"
+	]
+	quest.13D70CB915B0C732.quest_subtitle: "时代4"
+	quest.13EF7688F9C99B5F.quest_desc: [
+		"一张卡抽取，一张卡放入。频道相同，物品就会传送。"
+	]
+	quest.13EF7688F9C99B5F.quest_subtitle: "时代5"
+	quest.13F254D259171065.quest_desc: [
+		"在冰冷的河里或火边装水，水会保持温度。喝下或浇在身上都能调节体温。"
+	]
+	quest.13F254D259171065.quest_subtitle: "时代1"
+	quest.142BF8BFC7E79482.quest_desc: [
+		"时代4：在1级祭坛中放入红石块。熔岩、虚空和疾风印记同时开放。"
+	]
+	quest.142BF8BFC7E79482.quest_subtitle: "时代4"
+	quest.143602D957278946.quest_desc: [
+		"成年恐鸟会下蛋。把蛋放进用圣石和神能火把做成的孵化器，再用火把当燃料，就能孵出属于你的恐鸟。"
+	]
+	quest.143602D957278946.quest_subtitle: "时代5"
+	quest.143602D957278946.title: "孵化恐鸟"
+	quest.1470A34DF0D43E8A.quest_desc: [
+		"产自末地和漂浮的彗星中的紫色矿石。封印需要二十块锭，其余用来做Draconic的核心。"
+	]
+	quest.1470A34DF0D43E8A.title: "龙锭"
+	quest.1489C59D3AFF189C.quest_desc: [
+		"来自挖掘和古代花瓶。全都留好：一件神器需要九块。"
+	]
+	quest.1489C59D3AFF189C.quest_subtitle: "时代1"
+	quest.149F37027937E57A.quest_desc: [
+		"一个碗、两个深暗豆和两份青豕苔藓，苔藓由青豕掉落。比生吃豆子更顶饿，但会让你头晕一会儿。"
+	]
+	quest.149F37027937E57A.quest_subtitle: "时代4"
+	quest.14B6C573B678D32E.quest_desc: [
+		"每次外出带回更多蜜脾。同一个蜂箱可以装多个。"
+	]
+	quest.14B6C573B678D32E.quest_subtitle: "时代4"
+	quest.15096C0FD08E995A.quest_desc: [
+		"贴着原木放置，会不断抽取乳胶直到原木耗尽。金合欢木产量更高。"
+	]
+	quest.15096C0FD08E995A.quest_subtitle: "时代4"
+	quest.150ED92E4427E61A.quest_desc: [
+		"掠夺者前哨站顶层的箱子。"
+	]
+	quest.150ED92E4427E61A.quest_subtitle: "时代1"
+	quest.1514450693705080.quest_desc: [
+		"边长三到五格的封闭箱体。棱边必须是外壳，其余可以用玻璃。"
+	]
+	quest.1514450693705080.quest_subtitle: "时代6"
+	quest.152182252CCFF775.quest_desc: [
+		"用木棍和扭缠细枝制作，细枝来自摇蜿树叶。卵石飞得越远打得越痛。用切石机可以把渊邃石切成更多弹药。"
+	]
+	quest.152182252CCFF775.quest_subtitle: "时代4"
+	quest.15233D2C010BFD45.quest_desc: [
+		"它住在石砌庭院里。冲锋时躲开，等它眩晕后再攻击。每个核心需要四片鳞片，而你需要两个核心。"
+	]
+	quest.15233D2C010BFD45.title: "娜迦"
+	quest.15358FFEC36B249D.quest_desc: [
+		"把四份精华合成更高一级，会逐渐磨损。大师水晶昂贵得多，但永不损坏。"
+	]
+	quest.15358FFEC36B249D.quest_subtitle: "时代3"
+	quest.15C16C43BE24F511.quest_desc: [
+		"贴着机器放置。每个面都有独立界面，放入卡片来决定功能。"
+	]
+	quest.15C16C43BE24F511.quest_subtitle: "时代5"
+	quest.15C2CA1A06CFFC37.quest_desc: [
+		"本模组的铀。黄色矿石在深处发光，反应堆就从它开始。"
+	]
+	quest.15C2CA1A06CFFC37.quest_subtitle: "时代6"
+	quest.15ED4F037502C2DD.quest_desc: [
+		"铀棒的布局由你设计。散热不好就会爆炸：从小规模开始，并装上散热口。"
+	]
+	quest.15ED4F037502C2DD.quest_subtitle: "时代6"
+	quest.15F5F67F0D293F19.quest_desc: [
+		"用来组装大型机器：按手册摆好方块，再用锤子敲一下。"
+	]
+	quest.15F5F67F0D293F19.quest_subtitle: "时代3"
+	quest.1614F9275B16C4D9.quest_desc: [
+		"燃烧燃料，提供强劲的旋转，不需要水和锅炉，只占工厂的一角。"
+	]
+	quest.1614F9275B16C4D9.quest_subtitle: "时代3"
+	quest.16157C0C1375BBBC.quest_desc: [
+		"射出两扇门，就能互相穿行。高级版可以保存地点并跨越维度。"
+	]
+	quest.16157C0C1375BBBC.quest_subtitle: "时代6"
+	quest.1631C3C6E9EB5FFA.quest_desc: [
+		"在它前面装上风帆或羊毛，然后右键轴承。风帆越多动力越强，还不需要河流。"
+	]
+	quest.1631C3C6E9EB5FFA.quest_subtitle: "时代1"
+	quest.16345915512925B5.quest_desc: [
+		"第二级：更大的网格、更强的护盾。没有它就别离主岛太远。"
+	]
+	quest.16345915512925B5.quest_subtitle: "时代7"
+	quest.163AA28FAC53B7ED.quest_desc: [
+		"从地底直上云霄。使用它，天境便会开启，AE2的存储网络和战斗魔法也随之解锁。"
+	]
+	quest.163AA28FAC53B7ED.title: "天境封印"
+	quest.164069148918A3AE.quest_desc: [
+		"森林的战利品、机器与魔法合而为一。使用它，下界便会开启，电力时代也随之到来。"
+	]
+	quest.164069148918A3AE.title: "下界封印"
+	quest.16666D36ECF93787.quest_desc: [
+		"深处的魔法水晶。磨碎后是本模组所有粉末的基础。"
+	]
+	quest.16666D36ECF93787.quest_subtitle: "时代6"
+	quest.166A2CC05A3168F5.quest_desc: [
+		"潜行使用可以连同内容打包一个方块，连刷怪笼都行。每个箱子只能用一次。"
+	]
+	quest.166A2CC05A3168F5.quest_subtitle: "时代4"
+	quest.16B7085B7CA4105D.quest_desc: [
+		"中间放一块中型混沌碎片。最后的部件需要两块锭，剩下的可以做成游戏中最强的武器。"
+	]
+	quest.16B7085B7CA4105D.title: "无尽"
+	quest.16B7C3ED9C074E8F.quest_desc: [
+		"同样属于时代3，用海晶石制作。海洋书架偏向Arcana。"
+	]
+	quest.16B7C3ED9C074E8F.quest_subtitle: "时代3"
+	quest.16B8E1637DF7D904.quest_desc: [
+		"倒下后还会站起来。趁它倒地时点火，才能彻底解决。"
+	]
+	quest.16B8E1637DF7D904.quest_subtitle: "时代1"
+	quest.16B8E1637DF7D904.title: "突变僵尸"
+	quest.1734D407AA7058B8.quest_desc: [
+		"抽屉满了之后，多余的会消失。适合圆石，放钻石就危险了。"
+	]
+	quest.1734D407AA7058B8.quest_subtitle: "时代1"
+	quest.17358BBDE6018AFF.quest_desc: [
+		"把水的效果装进一个方块，不会漏水。鼓风机的每种效果都有对应的催化剂。"
+	]
+	quest.17358BBDE6018AFF.quest_subtitle: "时代2"
+	quest.174491B511AB2334.quest_desc: [
+		"带窗框的窗户，还有能开合的百叶窗和窗帘。"
+	]
+	quest.174491B511AB2334.quest_subtitle: "时代1"
+	quest.178309A8B7E380FE.quest_desc: [
+		"Amadron的订单也能加入自动合成：网络会自行付款和收货。"
+	]
+	quest.178309A8B7E380FE.quest_subtitle: "时代5"
+	quest.179B9C0B3E2F2826.quest_desc: [
+		"由钻头、激光和机械臂组成的流水线，自动制作电路板和涡轮。所有部件必须相邻。"
+	]
+	quest.179B9C0B3E2F2826.quest_subtitle: "时代4"
+	quest.17BEE07D0673253C.quest_desc: [
+		"燃烧熔岩。在下界放一台泵，能源就取之不尽。"
+	]
+	quest.17BEE07D0673253C.quest_subtitle: "时代4"
+	quest.17C16FFA11FB5113.quest_desc: [
+		"银对亡灵伤害更高。它是探索墓穴时最实惠的剑。"
+	]
+	quest.17C16FFA11FB5113.quest_subtitle: "时代3"
+	quest.17E46884623C9DE8.quest_desc: [
+		"遗物无法制作，只能在建筑的箱子里找到。溜冰鞋出现在主世界遗迹中，持续奔跑会越来越快。"
+	]
+	quest.17E46884623C9DE8.quest_subtitle: "时代1"
+	quest.185BB459AD2173B1.quest_desc: [
+		"把铁或金的戒指、吊坠放进冷冻器。戴上寒冰首饰，走到哪里水和熔岩就冻到哪里，首饰会逐渐磨损。"
+	]
+	quest.185BB459AD2173B1.quest_subtitle: "时代5"
+	quest.185BB459AD2173B1.title: "寒冰首饰"
+	quest.18690F1EFFE26DAD.quest_desc: [
+		"在祭坛放入钻石并消耗2000点Vitae。宝珠储存你的能量，法术由它供能。每个时代开放更大的宝珠。"
+	]
+	quest.18690F1EFFE26DAD.quest_subtitle: "时代3"
+	quest.19498D824C0989E8.quest_desc: [
+		"让每块矿石的产量翻倍，并解锁Mekanism的后续机器。"
+	]
+	quest.19498D824C0989E8.title: "富集仓"
+	quest.1974A1B06185D35F.quest_desc: [
+		"手持时能看穿伪装板后的导管。也能旋转和回收机器。"
+	]
+	quest.1974A1B06185D35F.quest_subtitle: "时代4"
+	quest.1990FBF9939507B7.quest_desc: [
+		"把两块叠在奥术磨制暗石上，再使用洁净粉末。放在锻炉旁，方尖碑会自动为它补充耀金。"
+	]
+	quest.1990FBF9939507B7.quest_subtitle: "时代6"
+	quest.1990FBF9939507B7.title: "方尖碑"
+	quest.1A0990B3D8449340.quest_desc: [
+		"把附加组件装在机器标记的位置上。扩展器能提供更多位置。"
+	]
+	quest.1A0990B3D8449340.quest_subtitle: "时代6"
+	quest.1A0A4EDC8065DFB0.quest_desc: [
+		"先从地表独自游荡的小龙开始。老龙睡在堆满黄金的巢穴里：没有抵御龙息的护甲就别靠近。"
+	]
+	quest.1A0A4EDC8065DFB0.quest_subtitle: "时代1"
+	quest.1A0A4EDC8065DFB0.title: "屠龙者"
+	quest.1A0CC76D2EEC9698.quest_desc: [
+		"木板加一桶杂酚油。不会腐烂，模组里一半的零件都要用到它。"
+	]
+	quest.1A0CC76D2EEC9698.quest_subtitle: "时代3"
+	quest.1A169B48F0A13F26.quest_desc: [
+		"铜、奇点和破碎奇点，再加灌注液。"
+	]
+	quest.1A169B48F0A13F26.quest_subtitle: "时代7"
+	quest.1A2F9F80E15182FA.quest_desc: [
+		"九格的基础工作台。单独用处不大，却是其他所有工作台的内核。"
+	]
+	quest.1A2F9F80E15182FA.quest_subtitle: "时代2"
+	quest.1A4503D03DDA4A8A.quest_desc: [
+		"怪物和游荡首领会掉落带有随机能力的武器和护甲。颜色代表稀有度。"
+	]
+	quest.1A4503D03DDA4A8A.quest_subtitle: "时代1"
+	quest.1A4503D03DDA4A8A.title: "有名字的装备"
+	quest.1AB86F6857047F41.quest_desc: [
+		"时代6，需要监守者的掉落物。出发前先备好护甲。"
+	]
+	quest.1AB86F6857047F41.quest_subtitle: "时代6"
+	quest.1ADB631A76A35597.quest_desc: [
+		"时代7的宝珠。来自恶魔国度的狱铸金属随之开放。"
+	]
+	quest.1ADB631A76A35597.quest_subtitle: "时代7"
+	quest.1AE2F4C94759ED5D.quest_desc: [
+		"距末地中心一万格处，混沌守卫看守着一颗水晶。先打碎为它治疗的水晶。"
+	]
+	quest.1AE2F4C94759ED5D.quest_subtitle: "时代7"
+	quest.1AFC48591ED3566D.quest_desc: [
+		"放在锻炉周围，盛放仪式材料。锻炉还需要鲜血、灵魂、经验和耀金。"
+	]
+	quest.1AFC48591ED3566D.quest_subtitle: "时代6"
+	quest.1B04BA1C1D3CC56D.quest_desc: [
+		"太阳、网络与魔法合为一体。使用它，Otherside便会开启——那是远古城市的彼端。"
+	]
+	quest.1B04BA1C1D3CC56D.title: "Otherside封印"
+	quest.1B66379B32788FAC.quest_desc: [
+		"边长三到五格的空心立方体，装上一个阀门和两个接口，用来放入和取出物品。"
+	]
+	quest.1B66379B32788FAC.quest_subtitle: "时代4"
+	quest.1B66379B32788FAC.title: "压力室"
+	quest.1B754A47DFE0A319.quest_desc: [
+		"打开物品的网格，像拼图一样放入模块。护盾、能量和恢复要搭配使用。"
+	]
+	quest.1B754A47DFE0A319.quest_subtitle: "时代7"
+	quest.1BED8D5FDEA99797.quest_desc: [
+		"世上的独特武器起初都在沉睡。在这里唤醒它们。"
+	]
+	quest.1BED8D5FDEA99797.quest_subtitle: "时代1"
+	quest.1BEEAE4EE9BA500B.quest_desc: [
+		"放在正中央的一列。每节转子装两片叶片，最上面放旋转复合体。"
+	]
+	quest.1BEEAE4EE9BA500B.quest_subtitle: "时代4"
+	quest.1BF7872EAC53DCFB.quest_desc: [
+		"有些山丘是空心的，里面有怪物和宝箱。在小型山丘里击败红帽矮人。中型和大型山丘的宝箱里可能有空白魔法地图。"
+	]
+	quest.1BF7872EAC53DCFB.quest_subtitle: "时代2"
+	quest.1BF7872EAC53DCFB.title: "空心山丘"
+	quest.1BFA5D25C2753691.quest_desc: [
+		"最后的宝珠，也是祭坛的最高等级。走到这里，你再也不必节省了。"
+	]
+	quest.1BFA5D25C2753691.quest_subtitle: "时代8"
+	quest.1C7D69A85CB44412.quest_desc: [
+		"生死系法术持续更久，治疗更强，亡灵也会被你魅惑。连召唤的坐骑都变成骷髅马。"
+	]
+	quest.1C7D69A85CB44412.quest_subtitle: "时代4"
+	quest.1C8DD6E8F9A11BE3.quest_desc: [
+		"由迷失灵魂长成的树所产的油。用瓶子收集。"
+	]
+	quest.1C8DD6E8F9A11BE3.quest_subtitle: "时代6"
+	quest.1C97717F837AF49E.quest_desc: [
+		"玻璃罩里种一株植物，配上泥土、水和电灯。不用农田也能收大麻和小麦。"
+	]
+	quest.1C97717F837AF49E.quest_subtitle: "时代3"
+	quest.1C9D40587D76A253.quest_desc: [
+		"两种总线合一：在同一台机器上既输入又输出。"
+	]
+	quest.1C9D40587D76A253.quest_subtitle: "时代7"
+	quest.1CF23207299BCACF.quest_desc: [
+		"真正第一级的零件。需要下界之星：凋灵又有用了。"
+	]
+	quest.1CF23207299BCACF.quest_subtitle: "时代7"
+	quest.1D6A8C24F7AF12FE.quest_desc: [
+		"量子计算机的其他部件都由它制成。"
+	]
+	quest.1D6A8C24F7AF12FE.quest_subtitle: "时代7"
+	quest.1D745BE5CCE633DC.quest_desc: [
+		"一个箱体就是整座合成工厂。内部放样板核心、合成核心和加速核心。"
+	]
+	quest.1D745BE5CCE633DC.quest_subtitle: "时代5"
+	quest.1D79C0D5CCEF99D0.quest_desc: [
+		"让占卜杖与矿石共鸣，跟着光走。更好的杖能找到更稀有的矿石。"
+	]
+	quest.1D79C0D5CCEF99D0.quest_subtitle: "时代4"
+	quest.1E325BA38FAFBFFE.quest_desc: [
+		"在沼泽的山丘下。每个玩家都必须吃下米诺菇掉落的牛头人沙拉酱肉。否则火焰沼泽会灼烧你，九头蛇也不会受到伤害。"
+	]
+	quest.1E325BA38FAFBFFE.title: "迷宫"
+	quest.1E79F193A2C52C91.quest_desc: [
+		"普通工作台已经放不下封印了。这一道和下一道都在这里制作。"
+	]
+	quest.1E79F193A2C52C91.title: "5×5工作台"
+	quest.1E7A2E69ABB63F4F.quest_desc: [
+		"黄铜地牢的首领是一阵狂风。攻击散开的云朵，而不是中心：打中云朵会伤到它的本体。"
+	]
+	quest.1E7A2E69ABB63F4F.quest_subtitle: "时代5"
+	quest.1E7A2E69ABB63F4F.title: "风暴之眼"
+	quest.1E87D844A530BFEA.quest_desc: [
+		"能让传动杆转弯而不反转方向的齿轮箱。这个模组的其他齿轮箱能解决剩下的麻烦。"
+	]
+	quest.1E87D844A530BFEA.quest_subtitle: "时代1"
+	quest.1E9B96C04E1439E2.quest_desc: [
+		"自带箱子的工作台，按键即可打开。出远门的好伙伴。"
+	]
+	quest.1E9B96C04E1439E2.quest_subtitle: "时代6"
+	quest.1EB639863C5FCB4E.quest_desc: [
+		"标记两个角即可复制整座建筑。粘贴时背包里要有相应的方块。"
+	]
+	quest.1EB639863C5FCB4E.quest_subtitle: "时代4"
+	quest.1ECC386FAB80D09B.quest_desc: [
+		"遗失的书页，藏在地牢宝箱和龙穴里。每一页都讲述一种怪物的弱点。"
+	]
+	quest.1ECC386FAB80D09B.quest_subtitle: "时代1"
+	quest.1ED4BEA9C316F032.quest_desc: [
+		"祭坛吸取你或生物的生命，把Vitae存在盆中。拿一本Scriptura Vitae指南，里面有每一级祭坛的搭法。"
+	]
+	quest.1ED4BEA9C316F032.quest_subtitle: "时代3"
+	quest.1ED9D18EB78571C5.quest_desc: [
+		"Mekanism的第一台机器。红石和锇在里面变成电路。接上你已有的发电机即可。"
+	]
+	quest.1ED9D18EB78571C5.title: "灌注机"
+	quest.1EE21B996F0D180D.quest_desc: [
+		"巫妖会掉落四种权杖之一：法弹、吸血、召唤僵尸帮手或护盾。它们不会损坏，可在工作台充能。试过后打勾。"
+	]
+	quest.1EE21B996F0D180D.quest_subtitle: "时代2"
+	quest.1EE21B996F0D180D.title: "巫妖的权杖"
+	quest.1EF34C3B2A809234.quest_desc: [
+		"核心放在中间，注入器围绕四周并朝向它。能量越多，速度越快。"
+	]
+	quest.1EF34C3B2A809234.title: "聚合"
+	quest.1F6DDC288A2FE707.quest_desc: [
+		"基础电路再次放入灌注机，这次需要更多红石。封印需要四个。"
+	]
+	quest.1F6DDC288A2FE707.title: "高级电路"
+	quest.1F9757DE1B6A3C5C.quest_desc: [
+		"物品提示会显示它所属的时代。红色表示你还不能使用：不能放置、使用或穿戴，但可以存放和用于合成。"
+	]
+	quest.1F9757DE1B6A3C5C.title: "其他时代的物品"
+	quest.1F996789F8553CEB.quest_desc: [
+		"只存在于冰封区域。可以做出不错的盔甲，每个核心需要两块锭。"
+	]
+	quest.1F996789F8553CEB.title: "霜钢"
+	quest.1FAF7B67A9C12693.quest_desc: [
+		"开启后，死去生物的怨魂会来找你。只有这样才能猎捕它们。"
+	]
+	quest.1FAF7B67A9C12693.quest_subtitle: "时代6"
+	quest.1FDC997E51922D97.quest_desc: [
+		"右键机器或树苗，那里的时间就会加速。每点一次速度翻倍，代价也翻倍。"
+	]
+	quest.1FDC997E51922D97.quest_subtitle: "时代6"
+	quest.202F303CA646FD8A.quest_desc: [
+		"桅杆上的多块面板会追踪太阳。沙漠比森林产出更多。"
+	]
+	quest.202F303CA646FD8A.quest_subtitle: "时代4"
+	quest.20A3D47779FC423C.quest_desc: [
+		"破坏高草直到掉落种子。它能做绳子、布料和风帆，会长到两格高。"
+	]
+	quest.20A3D47779FC423C.quest_subtitle: "时代3"
+	quest.20A3D47779FC423C.title: "工业大麻"
+	quest.20F5C759229B631F.quest_desc: [
+		"时代5：设定压力，AE2网络就会让机器保持在该压力，不会超过上限。"
+	]
+	quest.20F5C759229B631F.quest_subtitle: "时代5"
+	quest.21251DEFFEAFDAEB.quest_desc: [
+		"穿过巨龙留下的小传送门。每个核心需要两个潜影壳。"
+	]
+	quest.21251DEFFEAFDAEB.title: "末地城"
+	quest.2138F0C2452537DB.quest_desc: [
+		"三乘三乘三的方块。煤炭变成焦煤，还会留下杂酚油用来处理木材。"
+	]
+	quest.2138F0C2452537DB.quest_subtitle: "时代3"
+	quest.2138F0C2452537DB.title: "焦炉"
+	quest.2142A9DEEA1BA635.quest_desc: [
+		"用你放入的工具破坏前方方块，附魔同样有效。"
+	]
+	quest.2142A9DEEA1BA635.quest_subtitle: "时代6"
+	quest.2170EECE8660B055.quest_desc: [
+		"森林和遗忆之地里的石生体会用贵豪水晶收购钻石、铁和黄金，每个只提供部分交易。离开深暗之园后它们会爆炸。"
+	]
+	quest.2170EECE8660B055.quest_subtitle: "时代4"
+	quest.2170EECE8660B055.title: "石头买卖"
+	quest.21B00AE5B1F44F00.quest_desc: [
+		"把每种原料送进机器的正确一面。适合各面输入不同的机器。"
+	]
+	quest.21B00AE5B1F44F00.quest_subtitle: "时代7"
+	quest.21DFBE1052B38284.quest_desc: [
+		"这里的暮色永不结束。怪物的攻击和Otherside一样强：请穿上时代6的护甲再来。"
+	]
+	quest.21DFBE1052B38284.quest_subtitle: "时代6"
+	quest.21DFBE1052B38284.title: "万千星辰之空"
+	quest.21E92E34F0838BEE.quest_desc: [
+		"输送任何模组的能量，途中没有损耗。"
+	]
+	quest.21E92E34F0838BEE.quest_subtitle: "时代1"
+	quest.21F9C5E137EC6A8F.quest_desc: [
+		"恶地的废墟里藏着一个：它会伤害目标并为你恢复生命。"
+	]
+	quest.21F9C5E137EC6A8F.quest_subtitle: "时代1"
+	quest.2223FF6B18BD07D8.quest_desc: [
+		"九个遗忆粒合成一块遗忆锭。亲手击杀遗忆守卫会掉落好几个，地下墓穴的宝箱里偶尔也有一个。"
+	]
+	quest.2223FF6B18BD07D8.quest_subtitle: "时代4"
+	quest.2223FF6B18BD07D8.title: "遗忆金属"
+	quest.225E8CEE3D382742.quest_desc: [
+		"让橡树在周围生长：它会把大枝杈换成灵气。"
+	]
+	quest.225E8CEE3D382742.quest_subtitle: "时代3"
+	quest.23360431B8CA7E78.quest_desc: [
+		"装入模型随身携带，然后击杀该生物。杀得越多，模型学得越多。"
+	]
+	quest.23360431B8CA7E78.quest_subtitle: "时代7"
+	quest.234FB3AE55A696EA.quest_desc: [
+		"第六级精华，属于末地之后。它能种出下界之星和龙蛋作物。"
+	]
+	quest.234FB3AE55A696EA.quest_subtitle: "时代7"
+	quest.23AE9F1A50D4EF1B.quest_desc: [
+		"矿石变成双倍的粉末。掉进去的生物也会被碾碎：在周围围上栅栏吧。"
+	]
+	quest.23AE9F1A50D4EF1B.quest_subtitle: "时代3"
+	quest.23AE9F1A50D4EF1B.title: "粉碎机"
+	quest.23B7D84970379CA9.quest_desc: [
+		"它开启的不是维度，而是9×9工作台，以及Avaritia一直封存的一切。"
+	]
+	quest.23B7D84970379CA9.title: "最后的封印"
+	quest.23C49DF7DC975627.quest_desc: [
+		"御腐矿石只掉落Utheric Cluster。放进Infuser，用Rogdorium作燃料，每个都会变成一颗水晶。封印需要十二颗。"
+	]
+	quest.23C49DF7DC975627.title: "御腐水晶"
+	quest.24025DD2DE647FF3.quest_desc: [
+		"接上旋转的传动杆即可充气。配合潜水头盔可在水下呼吸，工具也会消耗空气而不是耐久。"
+	]
+	quest.24025DD2DE647FF3.quest_subtitle: "时代1"
+	quest.241315CFF4E7E955.quest_desc: [
+		"把干橡胶放进熔炉。整个模组都靠塑料：先攒满一箱再继续。"
+	]
+	quest.241315CFF4E7E955.quest_subtitle: "时代4"
+	quest.241A113F04012119.quest_desc: [
+		"用仪式石在四周摆出图案，再用激活水晶唤醒它。指南里有每种仪式的搭法。"
+	]
+	quest.241A113F04012119.quest_subtitle: "时代5"
+	quest.2483E5723592D8D7.quest_desc: [
+		"对灵魂沙使用可抽出灵魂。沙子变成无魂沙，锻炉则得到燃料。"
+	]
+	quest.2483E5723592D8D7.quest_subtitle: "时代6"
+	quest.2492AF07EE9AD3D2.quest_desc: [
+		"可以安装模块的护甲：能量护盾、飞行、防辐射。在改装台上安装。"
+	]
+	quest.2492AF07EE9AD3D2.quest_subtitle: "时代4"
+	quest.24A404CAA81668EA.quest_desc: [
+		"把数千个同种物品压成奇点。这只是练习：真正的是中子压缩机。"
+	]
+	quest.24A404CAA81668EA.quest_subtitle: "时代2"
+	quest.24A84FF92C9C5AFA.quest_desc: [
+		"深层的矿石，必须用遗忆镐开采。吃下一个Rogdorium可以消除御腐感染，吃一个Rogdorium Nugget只能缓解一点。"
+	]
+	quest.24A84FF92C9C5AFA.quest_subtitle: "时代4"
+	quest.24B616A39E449C37.quest_desc: [
+		"会用你放入的种子在周围播种并收割。"
+	]
+	quest.24B616A39E449C37.quest_subtitle: "时代5"
+	quest.24BF39CBBF9E0722.quest_desc: [
+		"把森林与机器、魔法连接起来的部件。做两个：一个点燃机械动力的火，另一个升级新生魔艺的法术书。"
+	]
+	quest.24BF39CBBF9E0722.title: "暮色核心"
+	quest.2516FEF6E113D961.quest_desc: [
+		"来自矿石和怪物。五级精华中的第一级，四个低级合成一个高级。"
+	]
+	quest.2516FEF6E113D961.quest_subtitle: "时代3"
+	quest.251902DE84B4B30D.quest_desc: [
+		"第一台发电机：燃烧煤炭和木头。足够为最初的锭充能。"
+	]
+	quest.251902DE84B4B30D.quest_subtitle: "时代4"
+	quest.2545594FCB1E61E3.quest_desc: [
+		"先曝光、再用酸蚀刻、最后装上元件。曝光时间越长，废板越少。"
+	]
+	quest.2545594FCB1E61E3.quest_subtitle: "时代4"
+	quest.25C1C4D33EA799EA.quest_desc: [
+		"直接从网络库存中持续合成，直到你设定的上限。"
+	]
+	quest.25C1C4D33EA799EA.quest_subtitle: "时代7"
+	quest.25F57186BA196B09.quest_desc: [
+		"常见于各种石头中的黑暗矿石。这个模组的一切阴暗都从它开始。"
+	]
+	quest.25F57186BA196B09.quest_subtitle: "时代6"
+	quest.263A118DFBD2D4A9.quest_desc: [
+		"驱动高级内容的蓝色水晶：加速器、原子锻炉和武器。"
+	]
+	quest.263A118DFBD2D4A9.quest_subtitle: "时代6"
+	quest.264121F87E2DDE2D.quest_desc: [
+		"普通粉笔经过灵火后就能束缚灵体。每画一笔都会磨损一点。"
+	]
+	quest.264121F87E2DDE2D.quest_subtitle: "时代3"
+	quest.26557631E9989DAA.quest_desc: [
+		"用生物的掉落物、一个灵魂和一些灵气来创造它。"
+	]
+	quest.26557631E9989DAA.quest_subtitle: "时代3"
+	quest.268077FED1548356.quest_desc: [
+		"木板加蜂蜜瓶。点击蜜蜂即可捕捉，点击地面即可放出。"
+	]
+	quest.268077FED1548356.quest_subtitle: "时代3"
+	quest.268CB942D3A2866D.quest_desc: [
+		"时代7，出自末地城。法杖能在眨眼间带你前进。"
+	]
+	quest.268CB942D3A2866D.quest_subtitle: "时代7"
+	quest.26A938CB1F66ABCC.quest_desc: [
+		"每种蜂巢里住着一只独居蜂。连蜂带巢一起打掉带回家：其他蜜蜂都靠它们杂交而来。"
+	]
+	quest.26A938CB1F66ABCC.quest_subtitle: "时代3"
+	quest.26A938CB1F66ABCC.title: "野生蜂巢"
+	quest.26DC4D57FDF32984.quest_desc: [
+		"怪物之书。把手稿带到讲台，选择要解锁的页面。"
+	]
+	quest.26DC4D57FDF32984.quest_subtitle: "时代1"
+	quest.26EAD189384EF709.quest_desc: [
+		"二乘二的方块。不用电就能熔合两种金属，比如铜和镍，或金和银。"
+	]
+	quest.26EAD189384EF709.quest_subtitle: "时代3"
+	quest.26EAD189384EF709.title: "合金窑"
+	quest.276CBD23F47C420E.quest_desc: [
+		"每格一株，无需泥土，生长快得多。相邻的水培床会共享水。"
+	]
+	quest.276CBD23F47C420E.quest_subtitle: "时代4"
+	quest.27CBD722E52CD7B8.quest_desc: [
+		"范围攻击，伤害随模块提升。保持充能：没电就只是普通的剑。"
+	]
+	quest.27CBD722E52CD7B8.quest_subtitle: "时代7"
+	quest.27F199C5D466B805.quest_desc: [
+		"在地上画出法阵，放入红石和石板。这枚印记会显示祭坛和宝珠中的Vitae。"
+	]
+	quest.27F199C5D466B805.quest_subtitle: "时代4"
+	quest.27F324C5A3B9A63E.quest_desc: [
+		"再做能量、流体和红石卡片，一套光网就能传输一切。"
+	]
+	quest.27F324C5A3B9A63E.quest_subtitle: "时代5"
+	quest.2837B31468073EBC.quest_desc: [
+		"砖砌炉灶：上面能同时烤六样东西，也能给锅加热。像营火一样点燃。"
+	]
+	quest.2837B31468073EBC.quest_subtitle: "时代1"
+	quest.2841A8F2DCCB757A.quest_desc: [
+		"通入氧气后，每份矿石产出三份。产物再依次经过粉碎机和富集仓。"
+	]
+	quest.2841A8F2DCCB757A.quest_subtitle: "时代4"
+	quest.2880CBFA9FE522B2.quest_desc: [
+		"一击。无论什么。"
+	]
+	quest.2880CBFA9FE522B2.quest_subtitle: "时代8"
+	quest.289B28D53443429B.quest_desc: [
+		"寻找下界要塞。每个核心需要四根，而这个时代你要做五个核心。"
+	]
+	quest.289B28D53443429B.title: "烈焰棒"
+	quest.28BB5E89B0391A51.quest_desc: [
+		"它靠激光运转，耗电极大。该建大型反应堆了。"
+	]
+	quest.28BB5E89B0391A51.title: "原子锻造器"
+	quest.28CA554BC167E2A1.quest_desc: [
+		"石油变成树脂，树脂再变成塑料。电子零件需要它。"
+	]
+	quest.28CA554BC167E2A1.quest_subtitle: "时代6"
+	quest.28D6EAE97051D1BE.quest_desc: [
+		"把头颅和电子零件切割缝合。里面需要放一把斧头和一把剪刀。"
+	]
+	quest.28D6EAE97051D1BE.quest_subtitle: "时代4"
+	quest.290FB17B83CC8505.quest_desc: [
+		"传送石碑。找到或制作两个，分别右键激活，就能互相传送。"
+	]
+	quest.290FB17B83CC8505.quest_subtitle: "时代1"
+	quest.2932C4770CBB41BD.quest_desc: [
+		"手指上的额外魔力。也找找冷却戒指和快速施法戒指。"
+	]
+	quest.2932C4770CBB41BD.quest_subtitle: "时代5"
+	quest.29D9D062CDD439F8.quest_desc: [
+		"基地中央的能量球，周围四个稳定器。共八种尺寸：最大的能存下你永远用不完的能量。"
+	]
+	quest.29D9D062CDD439F8.quest_subtitle: "时代7"
+	quest.2A24CD5E6E477291.quest_desc: [
+		"位于主世界的枢纽塔中。可存九张卷轴，还能跨维度旅行。离开塔后使用会消耗魔源。"
+	]
+	quest.2A24CD5E6E477291.quest_subtitle: "时代2"
+	quest.2A30F569306CD4E3.quest_desc: [
+		"Ars的所有法术，不再受等级限制。现在就准备好对付最终首领的法术吧。"
+	]
+	quest.2A30F569306CD4E3.title: "大法师之书"
+	quest.2AB13937F60C9478.quest_desc: [
+		"本模组的核心。放入物品后，周围的充能棒会不断注入能量，直到它们转变。"
+	]
+	quest.2AB13937F60C9478.quest_subtitle: "时代4"
+	quest.2ACF55EB956AA9E1.quest_desc: [
+		"燃烧煤炭，为网络充气。指针到达黄色区域时就该停了。"
+	]
+	quest.2ACF55EB956AA9E1.quest_subtitle: "时代4"
+	quest.2AD47C21740DECF1.quest_desc: [
+		"凭空产出无尽矿石。让四台激光钻机对准它，再用彩色透镜决定产物。"
+	]
+	quest.2AD47C21740DECF1.quest_subtitle: "时代4"
+	quest.2ADB423D713D797F.quest_desc: [
+		"本模组所有机器的空外壳。"
+	]
+	quest.2ADB423D713D797F.quest_subtitle: "时代4"
+	quest.2B00B614F72940A3.quest_desc: [
+		"装在抽取端。提高速度并开启分配方式：平均、最近优先或随机。"
+	]
+	quest.2B00B614F72940A3.quest_subtitle: "时代1"
+	quest.2B21DE8CB143ED63.quest_desc: [
+		"把汞晶体转化为汞通量，这种能量可以在装置之间隔空传递。"
+	]
+	quest.2B21DE8CB143ED63.quest_subtitle: "时代4"
+	quest.2B533E48D93EDCDA.quest_desc: [
+		"击败女武神收集胜利奖牌，再向武神女王发起挑战。青铜藏宝箱里可能开出的武神长枪攻击距离很远，很有帮助。"
+	]
+	quest.2B533E48D93EDCDA.quest_subtitle: "时代5"
+	quest.2B533E48D93EDCDA.title: "白银地牢"
+	quest.2B7963BC159718C1.quest_desc: [
+		"看起来像丛林植物，直到你靠近。把种子带回家，种一株当守卫。"
+	]
+	quest.2B7963BC159718C1.quest_subtitle: "时代1"
+	quest.2B7963BC159718C1.title: "巨噬叶"
+	quest.2B7A71BA308B3CF5.quest_desc: [
+		"挖穿底部很难破坏的Dreadrock进入深层。那里的部分群系会让你慢慢感染，感染满了就会持续受伤。"
+	]
+	quest.2B7A71BA308B3CF5.quest_subtitle: "时代4"
+	quest.2B7A71BA308B3CF5.title: "Dreadrock之下"
+	quest.2B8D37AE9DCF7B6D.quest_desc: [
+		"戴森球的横梁。每根能在太阳周围支撑六面帆。"
+	]
+	quest.2B8D37AE9DCF7B6D.quest_subtitle: "时代8"
+	quest.2B9614A5DD667EDA.quest_desc: [
+		"给普通武器赋予新能力，或重新随机。消耗经验和对应稀有度的材料。"
+	]
+	quest.2B9614A5DD667EDA.quest_subtitle: "时代1"
+	quest.2BC893330CFD74ED.quest_desc: [
+		"塑料、碳纤维、琥珀金和红石。核心和之后的所有芯片都要用到。"
+	]
+	quest.2BC893330CFD74ED.title: "处理器"
+	quest.2BD278C03141FBDD.quest_desc: [
+		"在树苗周围放八个，地上撒金粉，每个放一件物品。树长大时，就会变成你想要的东西。"
+	]
+	quest.2BD278C03141FBDD.quest_subtitle: "时代2"
+	quest.2BD85E75282E8387.quest_desc: [
+		"空白升级。由它可以做出锤击、熔炼、矿物透视、飞行等几十种升级。"
+	]
+	quest.2BD85E75282E8387.quest_subtitle: "时代6"
+	quest.2C01598B364F9821.quest_desc: [
+		"标记目标后可远程切割。对准紫水晶会长出通量晶，对准机器则为其供能。"
+	]
+	quest.2C01598B364F9821.quest_subtitle: "时代6"
+	quest.2C0A401691D3A0CF.quest_desc: [
+		"乳胶、水和能量一点点变成干橡胶。"
+	]
+	quest.2C0A401691D3A0CF.quest_subtitle: "时代4"
+	quest.2C62858022990B8F.quest_desc: [
+		"不用放出蜜蜂就能繁殖。需要双亲、它们的食物、能量和一个给幼蜂的空笼。"
+	]
+	quest.2C62858022990B8F.quest_subtitle: "时代3"
+	quest.2C69BF3259D48234.quest_desc: [
+		"把下界石英、红石和充能水晶一起扔进水里。"
+	]
+	quest.2C69BF3259D48234.quest_subtitle: "时代5"
+	quest.2C6A6CAF20B7FDA3.quest_desc: [
+		"龙心通过聚变唤醒金属。用末地水晶可以再次召唤末影龙。"
+	]
+	quest.2C6A6CAF20B7FDA3.quest_subtitle: "时代7"
+	quest.2C85E40E1A40384A.quest_desc: [
+		"它会打开星图。选择一个结构或群系，眼睛就会指路。两个首领都要靠它来找。"
+	]
+	quest.2C85E40E1A40384A.quest_subtitle: "时代6"
+	quest.2C8BFADFECC71219.quest_desc: [
+		"选择一种元素。次级聚焦让该系法术更强、更省魔力，但会削弱其他系。"
+	]
+	quest.2C8BFADFECC71219.quest_subtitle: "时代2"
+	quest.2C9ADD46DD54D6FF.quest_desc: [
+		"吸取周围掉落的物品。放在刷怪场旁边很合适。"
+	]
+	quest.2C9ADD46DD54D6FF.quest_subtitle: "时代4"
+	quest.2CD9D90F6207187B.quest_desc: [
+		"搭好框架、通上电，两端各放一台传送机。频率一致，门就会打开。"
+	]
+	quest.2CD9D90F6207187B.quest_subtitle: "时代4"
+	quest.2D0FAF102E676B7A.quest_desc: [
+		"把黑暗宝石丢进静止的血液里等待。之后用灌注机会省得多。"
+	]
+	quest.2D0FAF102E676B7A.quest_subtitle: "时代6"
+	quest.2D27439505B4B7EB.quest_desc: [
+		"天境新增了树林、沼泽和风暴云。飞离第一座岛去看看：这些都属于时代5。"
+	]
+	quest.2D27439505B4B7EB.quest_subtitle: "时代5"
+	quest.2D27439505B4B7EB.title: "天空的另一面"
+	quest.2D550EC58F25873A.quest_desc: [
+		"收服一只生物，想放哪就放哪。首领不行。"
+	]
+	quest.2D550EC58F25873A.quest_subtitle: "时代3"
+	quest.2D7A2EEAED525991.quest_desc: [
+		"第一套法师装。防护不高：别让敌人靠近才是你的防御。"
+	]
+	quest.2D7A2EEAED525991.quest_subtitle: "时代5"
+	quest.2D7E747EA3C20D4A.quest_desc: [
+		"背包和箱子界面上有按钮：一个整理全部，另一些只把箱子里已有的物品存进去。按键可在控制设置里修改。"
+	]
+	quest.2D7E747EA3C20D4A.quest_subtitle: "时代1"
+	quest.2D7E747EA3C20D4A.title: "整理背包"
+	quest.2DA44035C4829149.quest_desc: [
+		"放置之前，先用它右键取货点和放货点。它还能自动给烈焰人燃烧室添燃料。"
+	]
+	quest.2DA44035C4829149.quest_subtitle: "时代2"
+	quest.2DB81A1FE5744D09.quest_desc: [
+		"住在海边的洞穴里，守着羊群和宝藏。一箭射中眼睛能让他暂时失明。"
+	]
+	quest.2DB81A1FE5744D09.quest_subtitle: "时代1"
+	quest.2DB81A1FE5744D09.title: "独眼巨人"
+	quest.2DD0BDA6F7C1E7BF.quest_desc: [
+		"不用清空就能搬走的巨大箱子，内置熔炉和工作台。"
+	]
+	quest.2DD0BDA6F7C1E7BF.quest_subtitle: "时代7"
+	quest.2E6A53926214D0B0.quest_desc: [
+		"本模组的核心金属。矿石偏蓝，任何高度都常见：多挖一些，这里什么都要用到它。"
+	]
+	quest.2E6A53926214D0B0.quest_subtitle: "时代4"
+	quest.2E866774222A76FE.quest_desc: [
+		"用任意物品替你点击前方的方块或生物。"
+	]
+	quest.2E866774222A76FE.quest_subtitle: "时代6"
+	quest.2F6E0718D7C2BDBF.quest_desc: [
+		"炖菜、面食和饮料都靠它。放在炉灶上，加入食材，旁边放碗。"
+	]
+	quest.2F6E0718D7C2BDBF.quest_subtitle: "时代1"
+	quest.2F96B934EFE675C1.quest_desc: [
+		"书中会逐块展示每个法阵。点击页面上的眼睛图标就能投影到世界中。"
+	]
+	quest.2F96B934EFE675C1.quest_subtitle: "时代3"
+	quest.2F96E479189827DC.quest_desc: [
+		"可在宝箱中找到。死亡时消耗掉，保住护甲和副手物品。四个可合成更高一级，还能保住快捷栏。"
+	]
+	quest.2F96E479189827DC.quest_subtitle: "时代2"
+	quest.2FA19793D2EDEA9B.quest_desc: [
+		"给新工厂的第一份订单。它们全都要用在封印上。"
+	]
+	quest.2FA19793D2EDEA9B.title: "八个4k组件"
+	quest.2FB7C55C4F8CBE8E.quest_desc: [
+		"出现在宝箱里。在锻造台上为下界合金武器刻上符文，获得随机能力。"
+	]
+	quest.2FB7C55C4F8CBE8E.quest_subtitle: "时代1"
+	quest.2FBD2033A212F592.quest_desc: [
+		"一个控制器、电力、驱动器和终端：你的全部物品尽在一块屏幕上。"
+	]
+	quest.2FBD2033A212F592.title: "网络"
+	quest.2FD3B714F1A87FA6.quest_desc: [
+		"每个面提供三十二个频道，每台设备占用一个。提示缺少频道时，就该检查这里。"
+	]
+	quest.2FD3B714F1A87FA6.quest_subtitle: "时代5"
+	quest.2FF52B27BD38F6C8.quest_desc: [
+		"房间里的太阳。不会爆炸也没有污染，但需要强力激光才能点火。这是本模组能源的终点。"
+	]
+	quest.2FF52B27BD38F6C8.quest_subtitle: "时代4"
+	quest.2FF99CDFD3EF73EE.quest_desc: [
+		"放入仪式石板并点燃。有天气、飞行、收获和召唤等仪式。"
+	]
+	quest.2FF99CDFD3EF73EE.quest_subtitle: "时代1"
+	quest.2FFC305DB8FF25CF.quest_desc: [
+		"紫晶石、重力晶和神能晶都能在田里种出来。种子的时代与材料相同：穿过那道门之前，它不起作用。"
+	]
+	quest.2FFC305DB8FF25CF.quest_subtitle: "时代5"
+	quest.300A55F754A70ECE.quest_desc: [
+		"从远处吸取掉落物。挖矿时都不用弯腰。"
+	]
+	quest.300A55F754A70ECE.quest_subtitle: "时代1"
+	quest.3046D1F0CA66F927.quest_desc: [
+		"黑暗森林的要塞入口有一座奖杯基座。先打败巫妖，再放上一个首领奖杯，地面的屏障就会打开。"
+	]
+	quest.3046D1F0CA66F927.quest_subtitle: "时代2"
+	quest.3046D1F0CA66F927.title: "奖杯猎人"
+	quest.308AA63BB8833D85.quest_desc: [
+		"凋灵几乎每次都会留下一只。"
+	]
+	quest.308AA63BB8833D85.quest_subtitle: "时代3"
+	quest.30C955AAA05B1EDD.quest_desc: [
+		"右键生物把它装进瓶中。之后可放入灵魂绑定机。"
+	]
+	quest.30C955AAA05B1EDD.quest_subtitle: "时代4"
+	quest.3166F68977680C2B.quest_desc: [
+		"深层岩中的常见矿石。开始之前先备好镍、铁和煤。"
+	]
+	quest.3166F68977680C2B.quest_subtitle: "时代6"
+	quest.319090EADB0B0DF8.quest_desc: [
+		"放在口袋里的发电机：给身上所有物品充电。"
+	]
+	quest.319090EADB0B0DF8.quest_subtitle: "时代6"
+	quest.31961A44197244F6.quest_desc: [
+		"云上的巨人矿工会掉落巨人镐。用它打开洞穴里的巨型黑曜石宝库。余烬之灯能烧掉荆棘。"
+	]
+	quest.31961A44197244F6.quest_subtitle: "时代2"
+	quest.31A562F8523A85BC.quest_desc: [
+		"活的黏液。喂它食物，再把铁块贴在旁边：它会慢慢把铁块变成别的东西。"
+	]
+	quest.31A562F8523A85BC.quest_subtitle: "时代6"
+	quest.31B18B72B3EAC74D.quest_desc: [
+		"只存一种，数量不限。适合圆石、铁和红石。"
+	]
+	quest.31B18B72B3EAC74D.quest_subtitle: "时代6"
+	quest.31BA51CB4C3DEB47.quest_desc: [
+		"挖一个2×2的水池，四周种上花，再把钻石丢进水里。那里的怪物更耐打，伤害也更高。"
+	]
+	quest.31BA51CB4C3DEB47.title: "花丛中的水池"
+	quest.321BD9344DF10AEB.quest_desc: [
+		"放在地上，在附近定住怨魂，盒子就会把它吞下。放进灵魂熔炉可以一直产出。"
+	]
+	quest.321BD9344DF10AEB.quest_subtitle: "时代6"
+	quest.323DA0FC62491AFE.quest_desc: [
+		"为网络成员的护甲和工具充能，无论他们在哪里。"
+	]
+	quest.323DA0FC62491AFE.quest_subtitle: "时代6"
+	quest.3289C5B6EB5FE670.quest_desc: [
+		"一共需要五个：7×7工作台、样板终端、奥术铁砧各一个，封印两个。每个都要用掉一个深暗之园核心。"
+	]
+	quest.3289C5B6EB5FE670.title: "天境核心"
+	quest.328A2FBF8687C3B6.quest_desc: [
+		"把金粒丢给野生的星宝石兽，它会留下信物。护符能召唤一只在箱子之间搬运物品的帮手。"
+	]
+	quest.328A2FBF8687C3B6.quest_subtitle: "时代1"
+	quest.328D1539DA7CF70C.quest_desc: [
+		"海上卫城中的风暴女主人。你停在哪里，闪电就劈在哪里：别停下。"
+	]
+	quest.328D1539DA7CF70C.quest_subtitle: "时代3"
+	quest.328D1539DA7CF70C.title: "斯库拉"
+	quest.32A50093F3E82D35.quest_desc: [
+		"照看生物而不杀死它们：掉落物和经验照样出现。对苔石使用。"
+	]
+	quest.32A50093F3E82D35.quest_subtitle: "时代1"
+	quest.32A559FFB193AE9C.quest_desc: [
+		"高炉同样是3×3的立方体。铁和焦煤会慢慢炼成钢。深暗之园封印需要很多钢：多造几座。"
+	]
+	quest.32A559FFB193AE9C.title: "钢"
+	quest.33153AF0D8E4B1ED.quest_desc: [
+		"木板桥、绳索桥和石桥，护栏会自动出现。"
+	]
+	quest.33153AF0D8E4B1ED.quest_subtitle: "时代1"
+	quest.3328E20F2509A2CF.quest_desc: [
+		"一侧放熔岩，另一侧放冷水，整个房子都会舒适。管道能把空气送到其他房间。"
+	]
+	quest.3328E20F2509A2CF.quest_subtitle: "时代1"
+	quest.338AEC6811FA9A46.quest_desc: [
+		"按住后光束会把怨魂定在空中。要戴上戒指才看得见。"
+	]
+	quest.338AEC6811FA9A46.quest_subtitle: "时代6"
+	quest.33D646E4577640FA.quest_desc: [
+		"告诉你这个区块下面有什么矿脉。它是斗轮挖掘机的搭档。"
+	]
+	quest.33D646E4577640FA.quest_subtitle: "时代3"
+	quest.34012A92A13DF320.quest_desc: [
+		"墨水、纸和所需学派的焦点：烈焰棒对应火，末影珍珠对应末影，以此类推。"
+	]
+	quest.34012A92A13DF320.quest_subtitle: "时代5"
+	quest.3404AD2FED2AC381.quest_desc: [
+		"雪地、沙漠和夜晚都会改变你的体温。火能取暖，水能降温，缝纫台可以给盔甲加内衬。最初的五分钟不受影响。"
+	]
+	quest.3404AD2FED2AC381.title: "寒冷与炎热"
+	quest.34052BAD0B244265.quest_desc: [
+		"它守护着地下墓穴。用结构罗盘搜索Catacombs。箭矢会被它弹开，所以要近身作战，见它抬起双臂就后退。"
+	]
+	quest.34052BAD0B244265.title: "遗忆守卫"
+	quest.3454D0C6CB216CE7.quest_desc: [
+		"燃烧煤炭和木头。足够供最初的几台机器使用。"
+	]
+	quest.3454D0C6CB216CE7.quest_subtitle: "时代6"
+	quest.345E14C1426F4544.quest_desc: [
+		"本模组的电池。在工作台升级时，储存的能量会保留。"
+	]
+	quest.345E14C1426F4544.quest_subtitle: "时代4"
+	quest.347620F8FF9C13E1.quest_desc: [
+		"装满蜂笼后，它会捕捉从上方飞过的蜜蜂。"
+	]
+	quest.347620F8FF9C13E1.quest_subtitle: "时代3"
+	quest.34AA55FD1C896605.quest_desc: [
+		"阅读后学会无人传授的法术，永远属于你。"
+	]
+	quest.34AA55FD1C896605.quest_subtitle: "时代5"
+	quest.34D3CF60E82255B0.quest_desc: [
+		"盖子上的三种颜色就是地址：颜色相同的箱子共享同一空间，跨维度也行。"
+	]
+	quest.34D3CF60E82255B0.quest_subtitle: "时代4"
+	quest.35ACA6D2AD19312B.quest_desc: [
+		"穿上一整套扼塞盔甲，这是本地洞穴里的金属。穿着靴子时，地上的蚙蜒黏浆不会再拖慢你。"
+	]
+	quest.35ACA6D2AD19312B.quest_subtitle: "时代4"
+	quest.35C2006E07EAA2A7.quest_desc: [
+		"雪地冰屋的地下室。找找地毯下面的活板门。"
+	]
+	quest.35C2006E07EAA2A7.quest_subtitle: "时代1"
+	quest.35EA33B94611492E.quest_desc: [
+		"燃烧由粉碎机处理植物得到的生物燃料。自动农场就变成了发电厂。"
+	]
+	quest.35EA33B94611492E.quest_subtitle: "时代4"
+	quest.36734F96D15D46D7.quest_desc: [
+		"用管道送入方块，然后等待。每种材料都会变成不同的奇点。"
+	]
+	quest.36734F96D15D46D7.quest_subtitle: "时代8"
+	quest.369F945A3F4C4664.quest_desc: [
+		"摆上餐桌的大餐：大家用碗自取。还有火腿、派和酿南瓜。"
+	]
+	quest.369F945A3F4C4664.quest_subtitle: "时代1"
+	quest.36C95DAA30555120.quest_desc: [
+		"一头牛、一个牛奶罐和一块落下的铁砧。别问为什么。牛奶再也喝不完了。"
+	]
+	quest.36C95DAA30555120.quest_subtitle: "时代1"
+	quest.37596573D50062BC.quest_desc: [
+		"潜行右键可断开两根管道的连接。在抽取端可以设置顺序和过滤。"
+	]
+	quest.37596573D50062BC.quest_subtitle: "时代1"
+	quest.37917EA4AACFC238.quest_desc: [
+		"身穿远古护甲的稀有Forgotten拿着这把战斧，被你亲手击杀时一定会掉落。它的攻击能把敌人打飞很远。"
+	]
+	quest.37917EA4AACFC238.quest_subtitle: "时代4"
+	quest.37917EA4AACFC238.title: "战斧"
+	quest.37CB4FD3D2037633.quest_desc: [
+		"法术由形态和效果组成：弹射加伤害，触碰加破坏。打开书把它们拼起来。"
+	]
+	quest.37CB4FD3D2037633.quest_subtitle: "时代1"
+	quest.37D178E50E9C3E80.quest_desc: [
+		"本模组的手册。共有七个等级，每种机器都有全部等级，名称里会标明。"
+	]
+	quest.37D178E50E9C3E80.quest_subtitle: "时代1"
+	quest.37DD385A303B5609.quest_desc: [
+		"会制造分身并投掷方块。它留下的手可以搬运方块，或让你瞬移。"
+	]
+	quest.37DD385A303B5609.quest_subtitle: "时代1"
+	quest.37DD385A303B5609.title: "突变末影人"
+	quest.37F904BDE9904E84.quest_desc: [
+		"把传送带上的物品送进机器，或反过来取出。箭头表示方向。"
+	]
+	quest.37F904BDE9904E84.quest_subtitle: "时代1"
+	quest.37FE7384E11DD6E4.quest_desc: [
+		"工具腰带。按住按键，就能和手上的工具交换。"
+	]
+	quest.37FE7384E11DD6E4.quest_subtitle: "时代1"
+	quest.3825AD67BF4A701F.quest_desc: [
+		"编写AE2装不下的大型配方，比如四十九格和八十一格工作台的配方。"
+	]
+	quest.3825AD67BF4A701F.quest_subtitle: "时代5"
+	quest.385F1FCBB87D7167.quest_desc: [
+		"在海底废墟中。即使在陆地上也能猛冲一段。"
+	]
+	quest.385F1FCBB87D7167.quest_subtitle: "时代1"
+	quest.3874B28BD52273F5.quest_desc: [
+		"会滑行碾压的石块。只有镐能伤到它。别站在它的直线上。"
+	]
+	quest.3874B28BD52273F5.title: "滑行魔石"
+	quest.389DF7F551B3750F.quest_desc: [
+		"这个模组的工作台：批量制作水晶、处理器和更大的设备。"
+	]
+	quest.389DF7F551B3750F.quest_subtitle: "时代5"
+	quest.38D9113D40C923C2.quest_desc: [
+		"拿斧头的魔精：划定区域和箱子，它就会砍树补种。还有负责清扫、种田和搬运的。"
+	]
+	quest.38D9113D40C923C2.quest_subtitle: "时代3"
+	quest.38E1DA770FA3C6BE.quest_desc: [
+		"贴着母岩放置并供电：水晶会长得快得多。"
+	]
+	quest.38E1DA770FA3C6BE.quest_subtitle: "时代5"
+	quest.38FE327185A00B8E.quest_desc: [
+		"边走边做饭：站在热源旁，一手拿煎锅，一手拿食物。打人也很疼。"
+	]
+	quest.38FE327185A00B8E.quest_subtitle: "时代1"
+	quest.3904840E6069B68E.quest_desc: [
+		"任何燃料都能烧。装上更好的电容，每块煤能发更多电。"
+	]
+	quest.3904840E6069B68E.quest_subtitle: "时代4"
+	quest.391A01D7322C6B05.quest_desc: [
+		"巨大的火把，能在远超光照的范围内阻止怪物生成。一支就够守护整个村庄。"
+	]
+	quest.391A01D7322C6B05.quest_subtitle: "时代1"
+	quest.393B6822DCE5A9CA.quest_desc: [
+		"锻炉底座：四十五块这种石头、十三块錾制的，中央放锻造台，再撒上粉末。在JEI里找到锻炉，按住思索键可以看搭建过程。"
+	]
+	quest.393B6822DCE5A9CA.quest_subtitle: "时代6"
+	quest.393B6822DCE5A9CA.title: "赫菲斯托斯锻炉"
+	quest.395F44DD9764F0BC.quest_desc: [
+		"在山间飞翔。在它附近丢几只兔子脚：吃够之后，它会趴下并接受你。"
+	]
+	quest.395F44DD9764F0BC.quest_subtitle: "时代1"
+	quest.395F44DD9764F0BC.title: "骏鹰"
+	quest.397C3CDD28319C4E.quest_desc: [
+		"羽毛、铁和木棍。考古营地、石阵和古墓里藏着可疑的泥土和沙子：慢慢刷。"
+	]
+	quest.397C3CDD28319C4E.quest_subtitle: "时代1"
+	quest.3985386476291FF4.quest_desc: [
+		"点燃地上的果实，火焰会变成紫色。把钻石丢进去。"
+	]
+	quest.3985386476291FF4.quest_subtitle: "时代3"
+	quest.39A2BC14134479E8.quest_desc: [
+		"把水轮或风车的转动变成电能。接下来就该拉线了。"
+	]
+	quest.39A2BC14134479E8.quest_subtitle: "时代3"
+	quest.39C1F92550843103.quest_desc: [
+		"树丛里的谜题羊等着十六种颜色的羊毛。作为回报，它给你瓦解之号角和一袋贵重方块。"
+	]
+	quest.39C1F92550843103.quest_subtitle: "时代2"
+	quest.39C1F92550843103.title: "羊毛谜题"
+	quest.39C65577DDDCB63B.quest_desc: [
+		"为周围机器无线供电。只需给它接一根线。"
+	]
+	quest.39C65577DDDCB63B.quest_subtitle: "时代6"
+	quest.39DA574A6147E51E.quest_desc: [
+		"显示某种物品每秒进出网络的数量。"
+	]
+	quest.39DA574A6147E51E.quest_subtitle: "时代7"
+	quest.39FD892F3B7A2961.quest_desc: [
+		"用切片刀处理鱼：大鱼的产量远超普通的鱼。"
+	]
+	quest.39FD892F3B7A2961.quest_subtitle: "时代1"
+	quest.3A1D78BA650E13A0.quest_desc: [
+		"用铀烧水来驱动涡轮。缺水会熔毁，废料罐满了则会泄漏辐射。"
+	]
+	quest.3A1D78BA650E13A0.quest_subtitle: "时代4"
+	quest.3A299E6129530491.quest_desc: [
+		"铁铸魔像必定交出一只。废弃矿井的箱子里也会出现。"
+	]
+	quest.3A299E6129530491.quest_subtitle: "时代1"
+	quest.3A3C483A904EF8D6.quest_desc: [
+		"控制面板。每个反应堆只有一个，显示温度和燃料。"
+	]
+	quest.3A3C483A904EF8D6.quest_subtitle: "时代6"
+	quest.3A72E01437A71B6F.quest_desc: [
+		"深暗之园的遗忆守卫必定交出一只。海底的远古守卫者有时也会掉落。"
+	]
+	quest.3A72E01437A71B6F.quest_subtitle: "时代1"
+	quest.3A827484A1DDEF26.quest_desc: [
+		"把碎块离心成金属宝石，也能分离液体。有了它，矿石产量才能最大化。"
+	]
+	quest.3A827484A1DDEF26.quest_subtitle: "时代6"
+	quest.3A9F85DFEE2A6111.quest_desc: [
+		"用于农业、畜牧和能源机器的机壳。"
+	]
+	quest.3A9F85DFEE2A6111.quest_subtitle: "时代4"
+	quest.3AD3B37B44405EF7.quest_desc: [
+		"黄铜开启了会思考的部分：过滤器、机械手，以及只在你需要时工作的机器。"
+	]
+	quest.3AD3B37B44405EF7.quest_subtitle: "时代2"
+	quest.3AD54717D866A7F9.quest_desc: [
+		"巨灵更强：能改变天气、粉碎效率更高，还会看管机器。它的仪式需要更多粉笔。"
+	]
+	quest.3AD54717D866A7F9.quest_subtitle: "时代3"
+	quest.3AD72C2B51DFFA21.quest_desc: [
+		"法术书放在专用栏位，而不是手上。按住施法键并滚动滚轮选择。"
+	]
+	quest.3AD72C2B51DFFA21.quest_subtitle: "时代5"
+	quest.3BD872331F5C8E4E.quest_desc: [
+		"自动合并相同的基因，直到纯净。需要红石信号。把基因加进蜜蜂小食，再喂给蜜蜂。"
+	]
+	quest.3BD872331F5C8E4E.quest_subtitle: "时代3"
+	quest.3BEB9838842DFA66.quest_desc: [
+		"放在地上，靠近水、阳光和蘑菇，会变成沃土，植物长得更快。"
+	]
+	quest.3BEB9838842DFA66.quest_subtitle: "时代1"
+	quest.3BF72D6364980B50.quest_desc: [
+		"手持法术书右键它来学习新符文：每个都要材料和经验。也能把法术写到羊皮纸上。"
+	]
+	quest.3BF72D6364980B50.quest_subtitle: "时代1"
+	quest.3C2B80D3FD978A4F.quest_desc: [
+		"记录你吃过的食物。每尝过几种新食物就多一颗心，最多二十颗：这是本整合包最好的护甲。"
+	]
+	quest.3C2B80D3FD978A4F.quest_subtitle: "时代1"
+	quest.3CB4005AA7A7A559.quest_desc: [
+		"收割作物、砍倒整棵树。留下的污泥经精炼机处理，能得到沙子、黏土和泥土。"
+	]
+	quest.3CB4005AA7A7A559.quest_subtitle: "时代4"
+	quest.3CD359E54D403133.quest_desc: [
+		"在基岩层寻找资源节点，把钻机放在上面。节点永不枯竭。"
+	]
+	quest.3CD359E54D403133.quest_subtitle: "时代6"
+	quest.3D0D72AFB6B3EC85.quest_desc: [
+		"盒中有怨魂、罐中有血，就能一直产出该生物的掉落物。需要用黑血砖搭建房间。"
+	]
+	quest.3D0D72AFB6B3EC85.quest_subtitle: "时代6"
+	quest.3D2B6C5EE1A4E73A.quest_desc: [
+		"刷开露出地面的骸骨旁的化石泥土。每种生物有两部分：头和身体。"
+	]
+	quest.3D2B6C5EE1A4E73A.quest_subtitle: "时代1"
+	quest.3D2B6C5EE1A4E73A.title: "化石"
+	quest.3D53553F1507E93B.quest_desc: [
+		"装在管道上，会在爆炸前放气。最便宜、却能拯救整个基地的零件。"
+	]
+	quest.3D53553F1507E93B.quest_subtitle: "时代4"
+	quest.3D54DC15976C6637.quest_desc: [
+		"时代3：下界砖、烈焰棒和一瓶再生药水。下界书架偏向Quanta。"
+	]
+	quest.3D54DC15976C6637.quest_subtitle: "时代3"
+	quest.3D54DDB50189D145.quest_desc: [
+		"与方块调谐后，离得越近就越亮。可以寻找异界石。"
+	]
+	quest.3D54DDB50189D145.quest_subtitle: "时代3"
+	quest.3D7EC1578F980305.quest_desc: [
+		"把通用机械的气体和浆液像物品一样存进网络。"
+	]
+	quest.3D7EC1578F980305.quest_subtitle: "时代5"
+	quest.3DA718BCE1D2DEB1.quest_desc: [
+		"第一种机壳，可以手工制作。只用于开启模组的两三台机器。"
+	]
+	quest.3DA718BCE1D2DEB1.quest_subtitle: "时代4"
+	quest.3DAC1EBE717E5450.quest_desc: [
+		"一万面帆：每刻两百万FE。"
+	]
+	quest.3DAC1EBE717E5450.quest_subtitle: "时代8"
+	quest.3DAC1EBE717E5450.title: "半个戴森球"
+	quest.3DCA7A99656FBBAE.quest_desc: [
+		"蒸馏任何东西并收集汞，也就是万物的能量。圆石也行，但产量低。"
+	]
+	quest.3DCA7A99656FBBAE.quest_subtitle: "时代4"
+	quest.3DD90504D785EDB9.quest_desc: [
+		"把铁锭扔在地上，用TNT炸一下。会损失一些；之后用压力室就没有损耗了。"
+	]
+	quest.3DD90504D785EDB9.quest_subtitle: "时代4"
+	quest.3E1B8C57523ED642.quest_desc: [
+		"日历显示当前季节和天数。冷热会随之变化，每种植物都有自己的时节：把鼠标移到种子上查看。"
+	]
+	quest.3E1B8C57523ED642.quest_subtitle: "时代1"
+	quest.3E1B8C57523ED642.title: "四季"
+	quest.3E292A22260B2A8A.quest_desc: [
+		"种子油和乙醇制成生物柴油，剩下的交给发电机。这是本模组最强的电力。"
+	]
+	quest.3E292A22260B2A8A.quest_subtitle: "时代3"
+	quest.3E292A22260B2A8A.title: "柴油发电机"
+	quest.3E494050BF7D0308.quest_desc: [
+		"一千面帆进入轨道。八面一包，运输更方便。"
+	]
+	quest.3E494050BF7D0308.quest_subtitle: "时代8"
+	quest.3E494050BF7D0308.title: "已通知太阳"
+	quest.3E77F7392592B357.quest_desc: [
+		"下界合金、合金，还有背在身上的整个网络。靠能量运作，时代8才能穿戴。"
+	]
+	quest.3E77F7392592B357.quest_subtitle: "时代8"
+	quest.3E77F7392592B357.title: "量子护甲"
+	quest.3EADE3895C5AF576.quest_desc: [
+		"给工具充气并安装升级。机器也能装升级：看看各自的升级栏。"
+	]
+	quest.3EADE3895C5AF576.quest_subtitle: "时代4"
+	quest.3ECEBCFC7038CE24.quest_desc: [
+		"和他对话并接受挑战。他会中途更换武器，受伤时会停下来吃东西：趁机攻击，让他少回血。"
+	]
+	quest.3ECEBCFC7038CE24.quest_subtitle: "时代6"
+	quest.3ECEBCFC7038CE24.title: "守门人的试炼"
+	quest.3ED2C11481C3CF48.quest_desc: [
+		"时代4，来自地底深处。提供的Eterna比之前的更多。"
+	]
+	quest.3ED2C11481C3CF48.quest_subtitle: "时代4"
+	quest.3ED9C83A9F5B1CE1.quest_desc: [
+		"EvilCraft的核心机器。不用血池也能制作暗黑充能宝石。"
+	]
+	quest.3ED9C83A9F5B1CE1.title: "血液灌注器"
+	quest.3EF106C002366EA2.quest_desc: [
+		"紧贴蜂箱放置：容量从三只变成五只，并且可以安装升级。"
+	]
+	quest.3EF106C002366EA2.quest_subtitle: "时代3"
+	quest.3F011578CE9A091D.quest_desc: [
+		"矿石变成双倍粉末。之后的碎块锻炉产出更多。"
+	]
+	quest.3F011578CE9A091D.quest_subtitle: "时代6"
+	quest.3FC6BB1403EE6162.quest_desc: [
+		"同一个订单多几双手：可以并行处理步骤。"
+	]
+	quest.3FC6BB1403EE6162.quest_subtitle: "时代5"
+	quest.3FCDC35AB49A8733.quest_desc: [
+		"投入四个零件，产出一个成品，比工作台更省料。本时代的核心从这里开始。"
+	]
+	quest.3FCDC35AB49A8733.quest_subtitle: "时代6"
+	quest.40459388DB005822.quest_desc: [
+		"女巫约有十分之一的几率掉落巫瞳。把它和末影之眼合成。"
+	]
+	quest.40459388DB005822.quest_subtitle: "时代3"
+	quest.40AB5349E147E25E.quest_desc: [
+		"砍下来的头依然有效，但只有一次：留给值得的对手。"
+	]
+	quest.40AB5349E147E25E.quest_subtitle: "时代1"
+	quest.40B2D533DFACC288.quest_desc: [
+		"每道门后开采的材料也能变成作物。带四份材料和对应的精华到祭坛。"
+	]
+	quest.40B2D533DFACC288.quest_subtitle: "时代4"
+	quest.40B2D533DFACC288.title: "异界的种子"
+	quest.40C6E4FC590CE7DD.quest_desc: [
+		"鲜血熔炉。转化物品、灌满储罐；放入承诺可以更快更强。"
+	]
+	quest.40C6E4FC590CE7DD.quest_subtitle: "时代6"
+	quest.40C700A55A876EE6.quest_desc: [
+		"奇点、末影珍珠粉和陨石粉，再加熔岩。"
+	]
+	quest.40C700A55A876EE6.quest_subtitle: "时代7"
+	quest.40D2EDEA674712AA.quest_desc: [
+		"用来下达命令：停留、跟随、守卫。潜行右键可标记它的家。"
+	]
+	quest.40D2EDEA674712AA.quest_subtitle: "时代1"
+	quest.40D7F0CC3E2D3EF2.quest_desc: [
+		"在深层营地的宝箱里找到，或极少数情况下由Denizen掉落。戴上后他们不会盯上你。别破坏他们的营火。"
+	]
+	quest.40D7F0CC3E2D3EF2.quest_subtitle: "时代4"
+	quest.40E42F976441EBB2.quest_desc: [
+		"砍倒前方的树并全部收集。旁边放个放置机，木材就用不完了。"
+	]
+	quest.40E42F976441EBB2.quest_subtitle: "时代6"
+	quest.40F88F6F86703EF7.quest_desc: [
+		"同样的工作台，带记忆和电力：保存配方后，就能用管道送来的材料自动制作。"
+	]
+	quest.40F88F6F86703EF7.quest_subtitle: "时代6"
+	quest.41343FF1BD6BEDDE.quest_desc: [
+		"点燃聚变的胶囊。先充满氘氚燃料，再放进控制器。"
+	]
+	quest.41343FF1BD6BEDDE.quest_subtitle: "时代4"
+	quest.4172A49E840D8567.quest_desc: [
+		"背包装满时也能在工作台升级，什么都不会掉。下界合金背包不怕火。"
+	]
+	quest.4172A49E840D8567.quest_subtitle: "时代1"
+	quest.41B668AF3BE42D0E.quest_desc: [
+		"右键生物收进去，右键地面放出来。对村民也有效。"
+	]
+	quest.41B668AF3BE42D0E.quest_subtitle: "时代4"
+	quest.4210C273EBA48B0D.quest_desc: [
+		"榧树的树脂。用斧头给原木去皮，有时会掉下一块。"
+	]
+	quest.4210C273EBA48B0D.quest_subtitle: "时代6"
+	quest.4216B08B15F16344.quest_desc: [
+		"最终首领。它栖息在距末地中心一万格的岛屿上。先摧毁水晶，击破护盾，打败巨龙，最后才能打碎混沌水晶。请穿着充满能量的龙甲前往。"
+	]
+	quest.4216B08B15F16344.title: "混沌守卫"
+	quest.42C221A8D97D5215.quest_desc: [
+		"不用电、能存数千物品的界面。对准它的稳定器会增加容量。"
+	]
+	quest.42C221A8D97D5215.quest_subtitle: "时代3"
+	quest.42CA8D30A88A2A5C.quest_desc: [
+		"破坏刷怪笼，绑定想要的灵魂并供电。不需要有人站在旁边。"
+	]
+	quest.42CA8D30A88A2A5C.quest_subtitle: "时代4"
+	quest.42CBBB2FCFD10415.quest_desc: [
+		"比普通钓竿更结实，可以装鱼钩、鱼饵和鱼线。每个生物群系都有自己的鱼。"
+	]
+	quest.42CBBB2FCFD10415.quest_subtitle: "时代1"
+	quest.42E3EDB99E5B593D.quest_desc: [
+		"把水分解成氢气和氧气。氧气供净化仓使用，氢气则给喷气背包。"
+	]
+	quest.42E3EDB99E5B593D.quest_subtitle: "时代4"
+	quest.42F46CA560954D80.quest_desc: [
+		"让幼龙成长。它听从孵化者的命令，成年后能载你飞行。"
+	]
+	quest.42F46CA560954D80.quest_subtitle: "时代1"
+	quest.430776D48CA7E3C1.quest_desc: [
+		"只有它能采下Dreadrock和Rogdorium。守卫掉落的遗忆粒可合成锭，墓穴宝箱里有锻造模板：在锻造台上把两者与扼塞镐合在一起。废弃矿井的宝箱里偶尔有现成的。"
+	]
+	quest.430776D48CA7E3C1.title: "遗忆镐"
+	quest.43169F6D43C4F582.quest_desc: [
+		"丛林神庙。小心地上的绊线。"
+	]
+	quest.43169F6D43C4F582.quest_subtitle: "时代1"
+	quest.433A1C2A54FBE35E.quest_desc: [
+		"穿着保暖的护甲，却显示另一套。按钮在背包界面的人物旁边。外层只是外观。"
+	]
+	quest.433A1C2A54FBE35E.quest_subtitle: "时代1"
+	quest.433A1C2A54FBE35E.title: "外观护甲"
+	quest.4366118965480F84.quest_desc: [
+		"由黑暗构成的最后一种黏液。能转化下界合金块。"
+	]
+	quest.4366118965480F84.quest_subtitle: "时代6"
+	quest.4385FC1B0A308ACA.quest_desc: [
+		"献上Wilden的尖刺、角和翅膀，Ars的仪式就会召来奇美拉。需要三份贡品：一份用于法术书，两份用于封印。"
+	]
+	quest.4385FC1B0A308ACA.title: "奇美拉"
+	quest.43972B0B047F5BCE.quest_desc: [
+		"来自山地。潜行时跳跃：你会在地面上反复弹起而不受伤，每弹一次攻击就更强。"
+	]
+	quest.43972B0B047F5BCE.quest_subtitle: "时代1"
+	quest.43AA985E09A404E8.quest_desc: [
+		"在过滤器里选好方块，它会在最大32格半径内取来，不留坑洞。这是本模组最棒的机器。"
+	]
+	quest.43AA985E09A404E8.quest_subtitle: "时代4"
+	quest.43E5C45F12AFF5E9.quest_desc: [
+		"石磨可以从闪长岩中磨出少量石英，用来做电子管；其余的等到下界再说。"
+	]
+	quest.43E5C45F12AFF5E9.title: "从闪长岩中取石英"
+	quest.43F89C3B7151D857.quest_desc: [
+		"只有击中张开的嘴才能真正伤到它。弓箭和法术都很有用。盾牌挡不住它的撕咬。巫妖塔的箱子里能找到抗火药水。"
+	]
+	quest.43F89C3B7151D857.title: "九头蛇"
+	quest.44392F9BCE37855C.quest_desc: [
+		"最便宜的发电机。侧面贴上熔岩就能自己工作，放入燃料则产出更多。"
+	]
+	quest.44392F9BCE37855C.quest_subtitle: "时代4"
+	quest.4454E1AD4C47ADEF.quest_desc: [
+		"用光连接的节点。用扳手依次右键两个，线路就通了，中间不需要管道。"
+	]
+	quest.4454E1AD4C47ADEF.quest_subtitle: "时代5"
+	quest.445D4D5688E469F8.quest_desc: [
+		"原本放十个元件的空间，现在能放二十个。"
+	]
+	quest.445D4D5688E469F8.quest_subtitle: "时代5"
+	quest.446C646B7EF8E5D6.quest_desc: [
+		"燃烧煤炭，为工具充能。高级黏液产出的煤效果更好。"
+	]
+	quest.446C646B7EF8E5D6.quest_subtitle: "时代6"
+	quest.4479512B0A282E4D.quest_desc: [
+		"画出巨灵法阵，把材料放进祭碗，再使用已与灵体绑定的书。封印需要四个矩阵。"
+	]
+	quest.4479512B0A282E4D.title: "巨灵"
+	quest.44C07CE115DDA08B.quest_desc: [
+		"把天境的材料合成新物品。每座黄铜地牢里都有一台，也可以自己制作。"
+	]
+	quest.44C07CE115DDA08B.quest_subtitle: "时代5"
+	quest.44E83F633493B31E.quest_desc: [
+		"在灌注室中制作，周围放三个基座：石按钮、红石和时钟。封印需要四个。"
+	]
+	quest.44E83F633493B31E.title: "操纵精华"
+	quest.44F0518A3B6584DE.quest_desc: [
+		"替你抵挡火焰的头骨。用本模组之星制作的永恒版永不耗尽。"
+	]
+	quest.44F0518A3B6584DE.quest_subtitle: "时代6"
+	quest.4505FA4B8997C0C8.quest_desc: [
+		"能量球的门：一个输入，一个输出。在上方或下方放玻璃，右键连接。"
+	]
+	quest.4505FA4B8997C0C8.quest_subtitle: "时代7"
+	quest.45189153AD80D217.quest_desc: [
+		"汲取周围的灵气，注入放在上面的物品。石与金的结构见书中说明。"
+	]
+	quest.45189153AD80D217.quest_subtitle: "时代2"
+	quest.4554078203E28330.quest_desc: [
+		"周围生长的作物就能产生魔源。其他种类则利用火、药水、食物或动物。"
+	]
+	quest.4554078203E28330.quest_subtitle: "时代1"
+	quest.45676F0F3A9A8A63.quest_desc: [
+		"注入水，久而久之会变成分离硫所需的溶剂。放入一颗晶体能快很多。"
+	]
+	quest.45676F0F3A9A8A63.quest_subtitle: "时代4"
+	quest.4580D8A4D279EF34.quest_desc: [
+		"储存的能量越多，一次挖开的范围越大。小心你家的地板。"
+	]
+	quest.4580D8A4D279EF34.quest_subtitle: "时代4"
+	quest.45A3B32A9358189E.quest_desc: [
+		"它凭空收集中子素尘埃，不耗能，也不着急。趁早多造几台：算上无尽锭，最后的部件大约需要一百块锭。"
+	]
+	quest.45A3B32A9358189E.title: "中子态素收集器"
+	quest.45C5CE8652C3870D.quest_desc: [
+		"去除诅咒，灌满鲜血后还能把物品的附魔转移到书上。"
+	]
+	quest.45C5CE8652C3870D.quest_subtitle: "时代6"
+	quest.461F68EAC84F47B5.quest_desc: [
+		"把羊毛、皮革或山羊毛缝进护甲可以御寒。疣猪兽皮和变色龙鳞片则能隔热。"
+	]
+	quest.461F68EAC84F47B5.quest_subtitle: "时代1"
+	quest.466325C353312336.quest_desc: [
+		"深处的稀有金属，用于本模组最高级的装备。"
+	]
+	quest.466325C353312336.quest_subtitle: "时代5"
+	quest.46729FE2E238370F.quest_desc: [
+		"储存魔源，也就是魔法装置的动力。放在产生魔源的装置附近。"
+	]
+	quest.46729FE2E238370F.quest_subtitle: "时代1"
+	quest.467D574AC3B3DF1C.quest_desc: [
+		"取下你选中的附魔放进书里，物品完好无损。"
+	]
+	quest.467D574AC3B3DF1C.quest_subtitle: "时代7"
+	quest.467FF3B6D641F3EF.quest_desc: [
+		"周围八个基座，中间放空种子。加入精华和材料，它就变成作物：铁、红石，甚至钻石。"
+	]
+	quest.467FF3B6D641F3EF.quest_subtitle: "时代3"
+	quest.46B8B038586BA09D.quest_desc: [
+		"能安抚愤怒的蜜蜂，让幼蜂长大。放进空巢里会吸引新的蜜蜂。"
+	]
+	quest.46B8B038586BA09D.quest_subtitle: "时代3"
+	quest.46BDFAC9732AE9A6.quest_desc: [
+		"需要塑料：杂酚油制成树脂，树脂再压成板。是时候接上第一批发电机和电线了。封印需要四个。"
+	]
+	quest.46BDFAC9732AE9A6.title: "高级电子元件"
+	quest.46E65E5C37D58DB4.quest_desc: [
+		"装进样板供应器后，还能给机器供电。又省一根线。"
+	]
+	quest.46E65E5C37D58DB4.quest_subtitle: "时代5"
+	quest.470B722031E6BCBC.quest_desc: [
+		"消耗能量击杀前方区域内的一切。在界面中开启收集：物品进入相邻箱子，经验则储存在内部。"
+	]
+	quest.470B722031E6BCBC.quest_subtitle: "时代7"
+	quest.470BDE88CC40808C.quest_desc: [
+		"最早的研磨机。能做面粉、染料和骨粉，在下界开放之前还能产出石英。"
+	]
+	quest.470BDE88CC40808C.quest_subtitle: "时代1"
+	quest.471867428538FC2C.quest_desc: [
+		"两张相同卷轴合成更高等级。还能给剑附上法术，给护甲镶上宝珠。"
+	]
+	quest.471867428538FC2C.quest_subtitle: "时代5"
+	quest.472920604D6D0703.quest_desc: [
+		"记住一个地点并带你过去。高级版能存一整张列表，供全队使用。"
+	]
+	quest.472920604D6D0703.quest_subtitle: "时代7"
+	quest.474AD3B9AC2D2233.quest_desc: [
+		"把生物磨成液态肉和粉红史莱姆，不掉落物品。粉红史莱姆正是下一级机壳的关键。"
+	]
+	quest.474AD3B9AC2D2233.quest_subtitle: "时代4"
+	quest.4752CD1C73474E77.quest_desc: [
+		"星宝石兽在轮子里奔跑，带动机械动力的机器。在前面放一块金块，它跑得更快。"
+	]
+	quest.4752CD1C73474E77.quest_subtitle: "时代2"
+	quest.4772290BABAACD70.quest_desc: [
+		"直接选择附魔和等级，不靠运气。消耗奥术触媒中储存的灵魂。"
+	]
+	quest.4772290BABAACD70.quest_subtitle: "时代6"
+	quest.47835D27D8094418.quest_desc: [
+		"情绪化为实物。喜悦、恐惧、愤怒、悲伤：自然的装置都会用到。"
+	]
+	quest.47835D27D8094418.quest_subtitle: "时代2"
+	quest.478F3026E085BFA1.quest_desc: [
+		"年老的母龙守护着龙蛋。火龙蛋在火焰中孵化，冰龙蛋在冷水中，雷龙蛋在雨中。"
+	]
+	quest.478F3026E085BFA1.quest_subtitle: "时代1"
+	quest.478F3026E085BFA1.title: "龙蛋"
+	quest.47A56ED4E8236D8A.quest_desc: [
+		"大型计算机的外壳。里面可以放存储、加速器等部件。"
+	]
+	quest.47A56ED4E8236D8A.quest_subtitle: "时代7"
+	quest.47BC4DD53630B9C4.quest_desc: [
+		"远古遗魂必定交出一只。沙漠神殿和地牢里还藏着别的。"
+	]
+	quest.47BC4DD53630B9C4.quest_subtitle: "时代1"
+	quest.47C63A5C5CC07E74.quest_desc: [
+		"使用遗物会让它获得经验。打开它的界面，把点数花在你最常用的能力上。"
+	]
+	quest.47C63A5C5CC07E74.quest_subtitle: "时代1"
+	quest.47C63A5C5CC07E74.title: "每件遗物都会成长"
+	quest.47F869ABFA157B45.quest_desc: [
+		"住在山下的洞穴里，见到阳光就会石化。皮可以做护甲，武器也归你。"
+	]
+	quest.47F869ABFA157B45.quest_subtitle: "时代1"
+	quest.47F869ABFA157B45.title: "食人妖"
+	quest.47F8CE6ABF69E6AF.quest_desc: [
+		"所有制作仪式都要用到它。先做出不纯的粉笔，再扔进灵火。"
+	]
+	quest.47F8CE6ABF69E6AF.title: "紫色粉笔"
+	quest.47F9A74529190566.quest_desc: [
+		"注入灵气的铁。用它做的工具会用你携带的灵气自我修复。"
+	]
+	quest.47F9A74529190566.quest_subtitle: "时代2"
+	quest.48009818B2611922.quest_desc: [
+		"存放样板，并把材料送进相邻的机器。机器送回的产物会进入网络。"
+	]
+	quest.48009818B2611922.quest_subtitle: "时代5"
+	quest.482033C4BCE50755.quest_desc: [
+		"献给神明的桌子，四周环绕金与花。放上祭品，投入灵魂，等待闪电。"
+	]
+	quest.482033C4BCE50755.quest_subtitle: "时代3"
+	quest.48374507D116E4F0.quest_desc: [
+		"对机器使用就能把它变成工厂：同时加工多个物品，无需拆除。"
+	]
+	quest.48374507D116E4F0.quest_subtitle: "时代4"
+	quest.4838861248383A00.quest_desc: [
+		"中型山丘的宝箱里可能有。也可以用工作台围住迷宫地图核心来合成，牛头人偶尔会掉落核心。它能拆解、修理和转移附魔，消耗经验。"
+	]
+	quest.4838861248383A00.quest_subtitle: "时代2"
+	quest.48417CD2633175F6.quest_desc: [
+		"叠上四个输出口并加热，就能把石油分成柴油、煤油、汽油和液化气。"
+	]
+	quest.48417CD2633175F6.quest_subtitle: "时代4"
+	quest.4883E18B84CAB2A2.quest_desc: [
+		"远洋鱼类。金枪鱼、比目鱼和鳕鱼只在海洋；食人鱼和大盖巨脂鲤在丛林。"
+	]
+	quest.4883E18B84CAB2A2.quest_subtitle: "时代1"
+	quest.48893E90B4498EC7.quest_desc: [
+		"机械手能像你一样使用物品，分步装配零件全靠它。"
+	]
+	quest.48893E90B4498EC7.title: "工厂之手"
+	quest.48A1373CB42FE5BD.quest_desc: [
+		"加热里面的水袋，冰柜则相反。旅行时冷热各带一个。"
+	]
+	quest.48A1373CB42FE5BD.quest_subtitle: "时代1"
+	quest.48B8EAC36D6EB3D1.quest_desc: [
+		"大型反应堆。可以烧水而不是直接发电，这样涡轮的产出高得多。"
+	]
+	quest.48B8EAC36D6EB3D1.quest_subtitle: "时代6"
+	quest.48E6F07FB2C8463F.quest_desc: [
+		"活根、铁和金合成后放入熔炉。用于核心，也能做不错的工具。"
+	]
+	quest.48E6F07FB2C8463F.title: "铁木"
+	quest.48F83736C44C622F.quest_desc: [
+		"设定哪些是垃圾：捡到时罐子会将其销毁，并给一点经验。潜行右键开关。"
+	]
+	quest.48F83736C44C622F.quest_subtitle: "时代2"
+	quest.49093105E966285C.quest_desc: [
+		"取出网络中储存的能量，供给周围的机器。"
+	]
+	quest.49093105E966285C.quest_subtitle: "时代5"
+	quest.494085CD8DA68C7E.quest_desc: [
+		"它的叶子枯萎时会把灵气还给大地。消耗掉的就是这样补回来的。"
+	]
+	quest.494085CD8DA68C7E.quest_subtitle: "时代2"
+	quest.4942CA9EAE05FCF1.quest_desc: [
+		"用它的花瓣和藤蔓制成的长枪。"
+	]
+	quest.4942CA9EAE05FCF1.quest_subtitle: "时代6"
+	quest.497EB347E05C5D82.quest_desc: [
+		"框架专用锯：选择形状，用框架方块支付。"
+	]
+	quest.497EB347E05C5D82.quest_subtitle: "时代1"
+	quest.49B469D377D33F3A.quest_desc: [
+		"最后时代的第一种零件。多做一些：工作台和中子机器都要用。"
+	]
+	quest.49B469D377D33F3A.quest_subtitle: "时代8"
+	quest.49DAD3ED468295E5.quest_desc: [
+		"手握水晶睡在雪地里。可以正面交战，也可以潜行取走水晶而不吵醒它。"
+	]
+	quest.49DAD3ED468295E5.quest_subtitle: "时代1"
+	quest.49DAD3ED468295E5.title: "霜冻巨兽"
+	quest.49E73DB708FE40D5.quest_desc: [
+		"接收能量并送入你的无线网络。在界面中创建网络并命名。"
+	]
+	quest.49E73DB708FE40D5.quest_subtitle: "时代6"
+	quest.49ECC96DAEB183DA.quest_desc: [
+		"把熔融塑料倒在地上等它凝固。无人机、电路板和更好的管道都需要它。"
+	]
+	quest.49ECC96DAEB183DA.quest_subtitle: "时代4"
+	quest.49F3E188DDFD9335.quest_desc: [
+		"对你来说太小的门，对灵体却刚好。放入矿工灵体，记得经常清空。"
+	]
+	quest.49F3E188DDFD9335.quest_subtitle: "时代3"
+	quest.4A6F19395E68275E.quest_desc: [
+		"岛屿上的稀有宝石。它的工具起初比钻石更快，但会随磨损变慢。"
+	]
+	quest.4A6F19395E68275E.quest_subtitle: "时代5"
+	quest.4A86E34943CC4562.quest_desc: [
+		"会变大的箱子：几个叠在一起就合为一体。传送带和机械手都能访问全部内容。"
+	]
+	quest.4A86E34943CC4562.quest_subtitle: "时代1"
+	quest.4AB586AD7B112B78.quest_desc: [
+		"装在口袋里的仓库。在无线访问点绑定，并充好电。"
+	]
+	quest.4AB586AD7B112B78.quest_subtitle: "时代5"
+	quest.4B31F43E80BA0F0C.quest_desc: [
+		"你放置的所有末影罐共享同一份魔源，不受地点限制。再也不用排一串中继器。"
+	]
+	quest.4B31F43E80BA0F0C.quest_subtitle: "时代2"
+	quest.4B34EDAE853FF04C.quest_desc: [
+		"潜行者会从远古神殿的花瓶里钻出来，身上带着一颗。神殿的喷泉里也藏着几颗。"
+	]
+	quest.4B34EDAE853FF04C.title: "灵魂水晶"
+	quest.4B53813407E7D5A7.quest_desc: [
+		"为配方和水桶提供无尽的水。"
+	]
+	quest.4B53813407E7D5A7.quest_subtitle: "时代1"
+	quest.4B5A6DD468986EC1.quest_desc: [
+		"后期零件用的塑料板：防辐射服、强化鞘翅和MekaSuit护甲。"
+	]
+	quest.4B5A6DD468986EC1.quest_subtitle: "时代4"
+	quest.4B5B5660486B9055.quest_desc: [
+		"镐、斧、锹、剑合为一体的电动工具。用模式键切换速度。"
+	]
+	quest.4B5B5660486B9055.quest_subtitle: "时代4"
+	quest.4B8FCB945B06E200.quest_desc: [
+		"机械动力为你做饭：烈焰人燃烧室加热厨锅，动力臂搬运食材，拿着刀的机械手在砧板上切菜。"
+	]
+	quest.4B8FCB945B06E200.quest_subtitle: "时代2"
+	quest.4B8FCB945B06E200.title: "自动化厨房"
+	quest.4B91FD7A8CF469C5.quest_desc: [
+		"八十一格。之后的一切只有这里放得下。"
+	]
+	quest.4B91FD7A8CF469C5.quest_subtitle: "时代8"
+	quest.4C5B550138585C72.quest_desc: [
+		"在基岩上方两格处放黑曜石，把红石丢进空隙，再敲黑曜石：它会落下把红石压碎。"
+	]
+	quest.4C5B550138585C72.quest_subtitle: "时代6"
+	quest.4C9E2B0B74848D14.quest_desc: [
+		"把项链交给沉睡在金字塔底部的骸骨。每挨一击它都会更加狂暴。绕着柱子战斗吧。"
+	]
+	quest.4C9E2B0B74848D14.title: "远古遗魂"
+	quest.4D06CD5357D9BC0F.quest_desc: [
+		"牛头人迷宫的一间密室里有迷宫破坏者，挖迷宫石快得多。小心：宝箱旁的压力板会引爆TNT。"
+	]
+	quest.4D06CD5357D9BC0F.quest_subtitle: "时代2"
+	quest.4D11779DA16246DD.quest_desc: [
+		"扔向生物即可捕捉，再扔一次就会放出来。"
+	]
+	quest.4D11779DA16246DD.quest_subtitle: "时代6"
+	quest.4D37738D3B264D43.quest_desc: [
+		"在工作台上把两部分合起来。豹猫化石能吓跑苦力怕，狼化石能吓跑骷髅。"
+	]
+	quest.4D37738D3B264D43.quest_subtitle: "时代1"
+	quest.4DA05D1AEE850547.quest_desc: [
+		"手工制作要花好几天。把锻造器接入网络，一次性下单八块。"
+	]
+	quest.4DA05D1AEE850547.title: "八块会思考的芯片"
+	quest.4DB4F2A0BC0BE19B.quest_desc: [
+		"在这张桌子上鉴定神器。"
+	]
+	quest.4DB4F2A0BC0BE19B.quest_subtitle: "时代1"
+	quest.4DC3F65F4F3A9435.quest_desc: [
+		"黑暗、寂静，到处都是会倾听的东西。靠近幽匿方块时请潜行。"
+	]
+	quest.4DC3F65F4F3A9435.title: "彼端"
+	quest.4E06F5FA9B768138.quest_desc: [
+		"从黄金宝藏里拿一件。穿齐五件就不会着火，还能在熔岩里游泳。在水中或雨里待太久，它会变成黑曜石装备：更坚固，但失去这项能力。"
+	]
+	quest.4E06F5FA9B768138.quest_subtitle: "时代5"
+	quest.4E06F5FA9B768138.title: "浴火不侵"
+	quest.4E5EB30987C01B65.quest_desc: [
+		"可容纳三只蜜蜂，并在界面里显示一切。可以连蜂一起打掉，收获也不需要营火。"
+	]
+	quest.4E5EB30987C01B65.quest_subtitle: "时代3"
+	quest.4E9A53EC182BECF3.quest_desc: [
+		"又一个由二十七块砖组成的方块。铁和焦煤慢慢炼成钢：去探险时就让它工作吧。"
+	]
+	quest.4E9A53EC182BECF3.quest_subtitle: "时代3"
+	quest.4E9A53EC182BECF3.title: "高炉"
+	quest.4EA5AB7F94CDD919.quest_desc: [
+		"你离开后让这里继续运转，代价是灵气。"
+	]
+	quest.4EA5AB7F94CDD919.quest_subtitle: "时代3"
+	quest.4ECFB295CE027169.quest_desc: [
+		"转化的最后一步：硝石变成目标基座上那种硫的样子。铁终于变成了金。"
+	]
+	quest.4ECFB295CE027169.quest_subtitle: "时代4"
+	quest.4ED4287651338FE7.quest_desc: [
+		"真正能坐的椅子。各种木材的沙发、桌子、床和架子都有。"
+	]
+	quest.4ED4287651338FE7.quest_subtitle: "时代1"
+	quest.4ED97B3867B8FAEF.quest_desc: [
+		"一次对周围所有人施法。吹得越久，范围越远。"
+	]
+	quest.4ED97B3867B8FAEF.quest_subtitle: "时代2"
+	quest.4F03F19A9363CBB6.quest_desc: [
+		"时代7：四种元素合一。在附魔装置中合并两个双元素法器，任意学派皆可施展。"
+	]
+	quest.4F03F19A9363CBB6.quest_subtitle: "时代7"
+	quest.4F0FC374CFDF7839.quest_desc: [
+		"烈阳巨灵倒下后，太阳会重新落山，这里的一天是主世界的三倍长。天黑后，在天根木床上睡一觉。"
+	]
+	quest.4F0FC374CFDF7839.quest_subtitle: "时代5"
+	quest.4F0FC374CFDF7839.title: "终于入夜"
+	quest.4F47AFF573017FC1.quest_desc: [
+		"虚空黏液，用于钻石块。"
+	]
+	quest.4F47AFF573017FC1.quest_subtitle: "时代6"
+	quest.4F552BA78B191FBB.quest_desc: [
+		"大多数反应所用的液体。由水和量子粉制成。"
+	]
+	quest.4F552BA78B191FBB.quest_subtitle: "时代7"
+	quest.4F5AAA8013177A00.quest_desc: [
+		"凝成固体的痛苦与悲伤。复仇之魂会掉落精华，剩下的交给灌注器。封印需要四个。"
+	]
+	quest.4F5AAA8013177A00.title: "痛苦之源"
+	quest.4F5C712AFAF2D62E.quest_desc: [
+		"把相邻的箱子和木桶合成一个仓库。管道接到它就能访问全部。"
+	]
+	quest.4F5C712AFAF2D62E.quest_subtitle: "时代1"
+	quest.4F79474D2229894F.quest_desc: [
+		"埋在作物耕地下方，作物生长更快。等级越高，作用距离越远。"
+	]
+	quest.4F79474D2229894F.quest_subtitle: "时代3"
+	quest.4F830C1B22AA5DE6.quest_desc: [
+		"潜行打开抽屉界面并装入。铜、金、钻石和下界合金会成倍增加容量。"
+	]
+	quest.4F830C1B22AA5DE6.quest_subtitle: "时代1"
+	quest.4F8E488FCA29D8B9.quest_desc: [
+		"本模组的线缆，共四级。手持合金右键已铺好的线缆即可升级。"
+	]
+	quest.4F8E488FCA29D8B9.quest_subtitle: "时代4"
+	quest.4F934DD53B680AEE.quest_desc: [
+		"探测脚下的石油。先带着它走一圈，再决定抽油机建在哪里。"
+	]
+	quest.4F934DD53B680AEE.quest_subtitle: "时代3"
+	quest.4FD1B44197DDAEC3.quest_desc: [
+		"拆解不要的装备并返还材料。有名字的装备千万别扔。"
+	]
+	quest.4FD1B44197DDAEC3.quest_subtitle: "时代1"
+	quest.505E48794A4E04E7.quest_desc: [
+		"种下它，精华就会在田里长出来。从这里开始：其他一切都由精华构成。"
+	]
+	quest.505E48794A4E04E7.quest_subtitle: "时代3"
+	quest.50A973C7E8558DDA.quest_desc: [
+		"时代6。从这里开始，祭坛需要更好的符文和更多的血：生物农场会很有用。"
+	]
+	quest.50A973C7E8558DDA.quest_subtitle: "时代6"
+	quest.50ACEC4F83199704.quest_desc: [
+		"背在身后的箱子。放在饰品栏里，按键打开，不占护甲位。"
+	]
+	quest.50ACEC4F83199704.quest_subtitle: "时代1"
+	quest.50DCFFA115FD3EFA.quest_desc: [
+		"先右键一个接线器，再右键另一个。别碰通电的线：会触电。"
+	]
+	quest.50DCFFA115FD3EFA.quest_subtitle: "时代3"
+	quest.50DCFFA115FD3EFA.title: "低压线"
+	quest.50E99D13B236DCCC.quest_desc: [
+		"几秒炼钢，合金也不用等。会消耗石墨电极和大量电力。"
+	]
+	quest.50E99D13B236DCCC.quest_subtitle: "时代3"
+	quest.50E99D13B236DCCC.title: "电弧炉"
+	quest.519364198BC5E1CD.quest_desc: [
+		"在加热的工作盆里混合铜和锌。有了它才有会“思考”的机器：过滤器、机械臂和装配线。"
+	]
+	quest.519364198BC5E1CD.title: "黄铜"
+	quest.51E8F22BAB5A4C78.quest_desc: [
+		"工厂的内存：制作时保存计划。大订单需要大内存。"
+	]
+	quest.51E8F22BAB5A4C78.quest_subtitle: "时代5"
+	quest.52002D592CBEFF98.quest_desc: [
+		"便宜的一次性物品：回到最后触碰的石碑。打首领前带上一张。"
+	]
+	quest.52002D592CBEFF98.quest_subtitle: "时代1"
+	quest.522A84F9006D6B20.quest_desc: [
+		"带过滤功能的无底洞。放在农场末端，箱子就不会堵塞。"
+	]
+	quest.522A84F9006D6B20.quest_subtitle: "时代1"
+	quest.522F032270AF872F.quest_desc: [
+		"高级聚焦强化你的元素而不削弱其他系，在特定环境还会恢复魔力。每种元素都有一个。"
+	]
+	quest.522F032270AF872F.quest_subtitle: "时代4"
+	quest.522F35AD29CE1EF9.quest_desc: [
+		"可以原地旋转零件。潜行使用则直接收回机器，不会损坏。"
+	]
+	quest.522F35AD29CE1EF9.quest_subtitle: "时代1"
+	quest.523DEDAE81F0B01D.quest_desc: [
+		"天境的烈阳巨灵必定交出一只。也可以合成：末影之眼、荧光墨囊和四种活珊瑚。"
+	]
+	quest.523DEDAE81F0B01D.quest_subtitle: "时代3"
+	quest.5246EEF10804AAE8.quest_desc: [
+		"把所有装有打包机的箱子合并成一个库存。在柜台下单，包裹就会经传送带或蛙港送到。"
+	]
+	quest.5246EEF10804AAE8.quest_subtitle: "时代1"
+	quest.5255633BB4C88BBC.quest_desc: [
+		"在祭坛周围低一格处放八个符文，祭坛就会升级。中间四个可换成特殊符文：更快或容量更大。"
+	]
+	quest.5255633BB4C88BBC.quest_subtitle: "时代3"
+	quest.52D8C7F8D2EA6CAE.quest_desc: [
+		"走进天蓝境云，它会把你高高弹起。潜行时则只会缓冲下落。不用搭方块也能上到高处。"
+	]
+	quest.52D8C7F8D2EA6CAE.quest_subtitle: "时代5"
+	quest.52D8C7F8D2EA6CAE.title: "飞向无限"
+	quest.52F8CD2BE1A15DBB.quest_desc: [
+		"从白银宝藏里拿一件。这套工具够得很远；盔甲连护手穿齐后，按住跳跃键可以短暂飞行。"
+	]
+	quest.52F8CD2BE1A15DBB.quest_subtitle: "时代5"
+	quest.52F8CD2BE1A15DBB.title: "赢得双翼"
+	quest.5302624B86E53D7F.quest_desc: [
+		"把法术书装备到专用栏位，在铭刻台上写入卷轴。面对天空的首领，治疗和护盾比伤害更重要。"
+	]
+	quest.5302624B86E53D7F.title: "战斗魔法"
+	quest.53CF87EACDC89DD2.quest_desc: [
+		"先标记装置，再把发射器放到催化器上：远程供热，不需要火盆和煤。"
+	]
+	quest.53CF87EACDC89DD2.quest_subtitle: "时代4"
+	quest.53D07F7D72781738.quest_desc: [
+		"打开来组装钓竿：鱼钩、鱼饵、鱼线。也能存放所有钓具。"
+	]
+	quest.53D07F7D72781738.quest_subtitle: "时代1"
+	quest.5429B4F4680B64D7.quest_desc: [
+		"用圣石围住一颗紫晶石。以神能晶片为燃料，它能修理装备、转化物品，比如把圣石变成治愈之石。"
+	]
+	quest.5429B4F4680B64D7.quest_subtitle: "时代5"
+	quest.544130DCF85DB29F.quest_desc: [
+		"时代3，出自堡垒遗迹。猪灵不会先动手，会保护佩戴者，以物易物时也给得更多。"
+	]
+	quest.544130DCF85DB29F.quest_subtitle: "时代3"
+	quest.545A939F8E72E9EB.quest_desc: [
+		"幻影骑士在要塞里成群作战。攻击正冲向你的那个，其余的防御高得多。打败它们后才能进黑暗高塔。"
+	]
+	quest.545A939F8E72E9EB.quest_subtitle: "时代2"
+	quest.54672AAB0936A900.quest_desc: [
+		"把装满的箱子打包带走，到了新地方原样打开。"
+	]
+	quest.54672AAB0936A900.quest_subtitle: "时代1"
+	quest.5470646EE09F0523.quest_desc: [
+		"魔精是最弱但最有用的灵体。用词典把它的名字写进书里，它就会回应。"
+	]
+	quest.5470646EE09F0523.quest_subtitle: "时代3"
+	quest.547BF9DD0201D1E5.quest_desc: [
+		"输入旋转，输出电力。接上水车或蒸汽引擎，就能给其他模组的机器供电。"
+	]
+	quest.547BF9DD0201D1E5.quest_subtitle: "时代3"
+	quest.54ACB0901065DA20.quest_desc: [
+		"看向另一个旅行锚并跳跃，就会出现在它上面。"
+	]
+	quest.54ACB0901065DA20.quest_subtitle: "时代4"
+	quest.55B52DAC42F01A44.quest_desc: [
+		"储存电能。蓝色面输入，橙色面输出：用锤子敲击可以切换。"
+	]
+	quest.55B52DAC42F01A44.quest_subtitle: "时代3"
+	quest.55BD975B438AB32F.quest_desc: [
+		"一个界面查看所有箱子，还带合成功能。适合喜欢魔法胜过线缆的人。"
+	]
+	quest.55BD975B438AB32F.quest_subtitle: "时代1"
+	quest.55C085B1076FAE4F.quest_desc: [
+		"充入氢气就能飞。悬停模式可以让你停在空中建造。"
+	]
+	quest.55C085B1076FAE4F.quest_subtitle: "时代4"
+	quest.55DD33BA3C73D619.quest_desc: [
+		"可能出现在白银地牢的宝藏里。装在饰品栏中会缓慢治疗你，挑战最后的首领时很有用。"
+	]
+	quest.55DD33BA3C73D619.quest_subtitle: "时代5"
+	quest.5653A5C57F3C5CE9.quest_desc: [
+		"熔炉使用Spiritus，也就是怪物死后留下的意志。它能制作宝石和有灵武器。"
+	]
+	quest.5653A5C57F3C5CE9.quest_subtitle: "时代3"
+	quest.56B5BAB4162556A1.quest_desc: [
+		"每一格能放下不止一组。装两个时效果相乘。"
+	]
+	quest.56B5BAB4162556A1.quest_subtitle: "时代1"
+	quest.56E2AAE208A6E97C.quest_desc: [
+		"比黄色燃料更强。再处理器用废料和水制成，一点都不浪费。"
+	]
+	quest.56E2AAE208A6E97C.quest_subtitle: "时代6"
+	quest.57000757B74FEAEA.quest_desc: [
+		"种子从草丛中掉落。吃下果实，短时间内能看见异界的矿石和树木。"
+	]
+	quest.57000757B74FEAEA.quest_subtitle: "时代3"
+	quest.5719445CED375528.quest_desc: [
+		"放得越高发电越多，昼夜不停。山顶上放几台就能支撑整个基地。"
+	]
+	quest.5719445CED375528.quest_subtitle: "时代4"
+	quest.57619303888165A7.quest_desc: [
+		"把卷轴写进书里，想换时再取出来。也可以直接用卷轴，但会消耗掉。"
+	]
+	quest.57619303888165A7.quest_subtitle: "时代5"
+	quest.57B6BF0CC5C6F891.quest_desc: [
+		"用末地龙皮装订。凡人之手能做出的最强法术书。"
+	]
+	quest.57B6BF0CC5C6F891.quest_subtitle: "时代7"
+	quest.57D99CAD5A494EA0.quest_desc: [
+		"把煤放进熔炉。放在反应堆内部能减速中子、提高效率。"
+	]
+	quest.57D99CAD5A494EA0.quest_subtitle: "时代6"
+	quest.57DC501B09B83451.quest_desc: [
+		"消耗液态经验来复制附魔书和成书。一本好书就够整个基地用了。"
+	]
+	quest.57DC501B09B83451.quest_subtitle: "时代2"
+	quest.5843F96D74F6F944.quest_desc: [
+		"捡到的东西直接进背包。加上过滤，只收你要的。"
+	]
+	quest.5843F96D74F6F944.quest_subtitle: "时代1"
+	quest.5862D5BA36CE719E.quest_desc: [
+		"用来装瓶。上方加一个活塞，就成了提取蜜蜂基因的残忍办法。"
+	]
+	quest.5862D5BA36CE719E.quest_subtitle: "时代3"
+	quest.58639776B847F528.quest_desc: [
+		"所有会转的零件都从它开始。搅拌器可以批量制作：让一台一直运转吧。"
+	]
+	quest.58639776B847F528.quest_subtitle: "时代1"
+	quest.586D70994652BE9D.quest_desc: [
+		"所有奇点、用一切可食之物炖成的菜，再加一块基岩。做四个：每块锭需要两个。炖菜要用瓶子草荚果，只有嗅探兽才能挖出来。"
+	]
+	quest.586D70994652BE9D.title: "无尽催化剂"
+	quest.58ACBB86A10B3B0E.quest_desc: [
+		"像拼图一样拼接：区域、物品、动作。无人机会种地、挖矿、战斗和搬货。"
+	]
+	quest.58ACBB86A10B3B0E.quest_subtitle: "时代4"
+	quest.59549DC50FE76554.quest_desc: [
+		"给它锄头和斧头，就会照看一块方形区域：播种、收割、砍树。"
+	]
+	quest.59549DC50FE76554.quest_subtitle: "时代4"
+	quest.59675E8391DD2E7D.quest_desc: [
+		"更多魔力和二阶法术，值得在挑战九头蛇之前做好。"
+	]
+	quest.59675E8391DD2E7D.title: "学徒法术书"
+	quest.597983808F75E1F3.quest_desc: [
+		"量子护甲各种卡的基础：飞行、力量、幸运、触及距离等等。"
+	]
+	quest.597983808F75E1F3.quest_subtitle: "时代7"
+	quest.599E1FD441C6A30C.quest_desc: [
+		"一共需要四个：富集仓一个，培养器一个，封印两个。每个都要用掉一个下界核心。"
+	]
+	quest.599E1FD441C6A30C.title: "深暗之园核心"
+	quest.59A2974BD062D8F7.quest_desc: [
+		"放上书或地图，大家远远就能看到。适合写团队任务清单。"
+	]
+	quest.59A2974BD062D8F7.quest_subtitle: "时代1"
+	quest.59CF6A4C86E79C51.quest_desc: [
+		"用它割草来收集稻草。用刀击杀的动物掉落更多：火腿、皮革、羽毛。"
+	]
+	quest.59CF6A4C86E79C51.quest_subtitle: "时代1"
+	quest.59D074B3ADC4393E.quest_desc: [
+		"把地上的物品直接吸入网络。挖矿再也不会塞满背包。"
+	]
+	quest.59D074B3ADC4393E.quest_subtitle: "时代5"
+	quest.59FA3F494D60EF10.quest_desc: [
+		"指向最近的陨石。中心有个箱子，里面是压印器的模板。"
+	]
+	quest.59FA3F494D60EF10.quest_subtitle: "时代5"
+	quest.5A27B9F018B9CA85.quest_desc: [
+		"金与草编成的纤维。对树叶使用，叶子就会一片片变成金色。"
+	]
+	quest.5A27B9F018B9CA85.quest_subtitle: "时代2"
+	quest.5A3B13F442F66A57.quest_desc: [
+		"完整的重铸台：支持所有稀有度，并显示三个选项。"
+	]
+	quest.5A3B13F442F66A57.quest_subtitle: "时代3"
+	quest.5A5B4A1B9BBC2EBE.quest_desc: [
+		"两张相同的卷轴可以合成更强的一张。挑战烈阳巨灵之前先强化你的魔法。"
+	]
+	quest.5A5B4A1B9BBC2EBE.title: "奥术铁砧"
+	quest.5A654C606FD6D1D3.quest_desc: [
+		"石材的数百种花样。Chipped的每种工作台负责一类材料。"
+	]
+	quest.5A654C606FD6D1D3.quest_subtitle: "时代1"
+	quest.5A732CCD7E47485A.quest_desc: [
+		"把曼陀罗扔进火里，火焰会变成紫色。再把钻石扔进去，就会得到核心所需的宝石。其余的请看灵魂辞典。"
+	]
+	quest.5A732CCD7E47485A.title: "灵火"
+	quest.5A871484D0FD0E22.quest_desc: [
+		"八十一个格子。这是最后一张工作台，剩下的一切都要经过它。"
+	]
+	quest.5A871484D0FD0E22.title: "9×9工作台"
+	quest.5AB81B9227C13168.quest_desc: [
+		"充能后的铁和金。开启后续等级，已建好的设备都能升级。"
+	]
+	quest.5AB81B9227C13168.quest_subtitle: "时代4"
+	quest.5ABD2DE7E8C62A00.quest_desc: [
+		"打开包裹，把每个零件放进机器正确的位置。"
+	]
+	quest.5ABD2DE7E8C62A00.quest_subtitle: "时代5"
+	quest.5AE62F1311079784.quest_desc: [
+		"给水晶充能。需要线缆供电，或者手摇曲柄。"
+	]
+	quest.5AE62F1311079784.quest_subtitle: "时代5"
+	quest.5B1BC86CE64830C0.quest_desc: [
+		"接上拉杆：没有信号时反应堆就会停机。首次启动前务必先装好。"
+	]
+	quest.5B1BC86CE64830C0.quest_subtitle: "时代4"
+	quest.5B2005579B6EA234.quest_desc: [
+		"收获铁精华，在工作台拼成铁锭。更高级的作物需要更好的耕地才会产出种子。"
+	]
+	quest.5B2005579B6EA234.quest_subtitle: "时代3"
+	quest.5B35017D21F2744E.quest_desc: [
+		"选定物品和数量：库存不足时，网络会自动补做。"
+	]
+	quest.5B35017D21F2744E.quest_subtitle: "时代5"
+	quest.5B510C4804A7628B.quest_desc: [
+		"亡灵树会流血。在下面放个储罐，是最平和的血源。"
+	]
+	quest.5B510C4804A7628B.quest_subtitle: "时代6"
+	quest.5B939B752BF96058.quest_desc: [
+		"能量、物品、流体和红石共用一个方块。右键端口即可设定输入和输出。"
+	]
+	quest.5B939B752BF96058.quest_subtitle: "时代4"
+	quest.5BE65025A640EB56.quest_desc: [
+		"用本模组的扳手，在连接模式下把每根棒与充能球相连。棒越多，等待越短。"
+	]
+	quest.5BE65025A640EB56.quest_subtitle: "时代4"
+	quest.5C1F4D5293E60507.quest_desc: [
+		"与果实相同的视野，而且没有时限。和灌注镐搭配使用。"
+	]
+	quest.5C1F4D5293E60507.quest_subtitle: "时代3"
+	quest.5C2C4E016F10F5A9.quest_desc: [
+		"本模组最强的金属。工具能清出大片区域，护甲可以飞行。"
+	]
+	quest.5C2C4E016F10F5A9.quest_subtitle: "时代6"
+	quest.5C3EFE5351554CE2.quest_desc: [
+		"在充气站充气。可以旋转和回收本模组及其他模组的机器。"
+	]
+	quest.5C3EFE5351554CE2.quest_subtitle: "时代4"
+	quest.5C76CBCC4FA7FFDE.quest_desc: [
+		"穿齐一套，飞吧。再没有什么能伤到你：九道门都已在身后。"
+	]
+	quest.5C76CBCC4FA7FFDE.quest_subtitle: "时代8"
+	quest.5C7DEB25A8DE5E05.quest_desc: [
+		"接下来的两道封印各有四十九个部件，只有这里放得下。"
+	]
+	quest.5C7DEB25A8DE5E05.title: "7×7工作台"
+	quest.5C81BCA320B9AF40.quest_desc: [
+		"能把整条龙收进去。带着它去下界或远方吧。"
+	]
+	quest.5C81BCA320B9AF40.quest_subtitle: "时代1"
+	quest.5CAA46F71330EA21.quest_desc: [
+		"佩戴后能看到周围有多少灵气。如果降得太低，大地就会生病。"
+	]
+	quest.5CAA46F71330EA21.quest_subtitle: "时代3"
+	quest.5D2E1D3ED709D20A.quest_desc: [
+		"燃烧木头和煤炭，用本模组的木头效果好得多。一个就能供应整个房间。"
+	]
+	quest.5D2E1D3ED709D20A.quest_subtitle: "时代1"
+	quest.5D2F0389017072F6.quest_desc: [
+		"可以拼成任何形状的电池。方块相邻就合为一体。"
+	]
+	quest.5D2F0389017072F6.quest_subtitle: "时代4"
+	quest.5D31E8DC0EE471C6.quest_desc: [
+		"你的物品会留在倒下处的坟墓里。每次死亡失去一颗心，最多四颗。金苹果可以恢复一颗。"
+	]
+	quest.5D31E8DC0EE471C6.title: "死亡代价高昂"
+	quest.5D37CA5736072FF3.quest_desc: [
+		"每份矿石变成两份。还能压缩红石、煤炭和钻石，放进灌注机里更耐用。"
+	]
+	quest.5D37CA5736072FF3.quest_subtitle: "时代4"
+	quest.5D42FFB58EDF2B5A.quest_desc: [
+		"小精灵会抢走你手里的东西。装进罐子会掉落粉尘；用蛋糕驯服后会跟随你。"
+	]
+	quest.5D42FFB58EDF2B5A.quest_subtitle: "时代1"
+	quest.5D506976AA580248.quest_desc: [
+		"带工作台的网络界面。JEI会用库存自动填入配方。"
+	]
+	quest.5D506976AA580248.quest_subtitle: "时代5"
+	quest.5D744C390A96EA18.quest_desc: [
+		"轻薄又安静。需要露天，每一级都比上一级强得多。"
+	]
+	quest.5D744C390A96EA18.quest_subtitle: "时代4"
+	quest.5DD1D781B25209A1.quest_desc: [
+		"对受伤的女巫施放驱散即可获得信物。薇克精在炼药锅里会自动合成物品和药水。"
+	]
+	quest.5DD1D781B25209A1.quest_subtitle: "时代3"
+	quest.5DE86759675D03C4.quest_desc: [
+		"投入生物燃料、水和氢气，得到基质和乙烯。本模组的塑料就从这里开始。"
+	]
+	quest.5DE86759675D03C4.quest_subtitle: "时代4"
+	quest.5E2257CE1AABBF41.quest_desc: [
+		"下界仍然关闭，所以由核心来点燃燃烧室。空燃烧室需要一块下界岩，主世界的废弃传送门旁就有。把它放在工作盆下面，并喂入煤炭。"
+	]
+	quest.5E2257CE1AABBF41.title: "没有烈焰人的火"
+	quest.5E2DDA6FDEBC6FB1.quest_desc: [
+		"在开阔处对地面使用：门户会放出限时的怪物波次。每一波结束后都会掉落奖励。"
+	]
+	quest.5E2DDA6FDEBC6FB1.quest_subtitle: "时代1"
+	quest.5E3A44AF2222DE7C.quest_desc: [
+		"教网络一个配方：从JEI拖过来再编码。有合成模式和处理模式。"
+	]
+	quest.5E3A44AF2222DE7C.quest_subtitle: "时代5"
+	quest.5E6BF9CC20B11788.quest_desc: [
+		"粗铁和黑曜石放入窑炉，再加工匠遗物。这是龙之武器的金属。"
+	]
+	quest.5E6BF9CC20B11788.quest_subtitle: "时代6"
+	quest.5EA53AEF1090CEC9.quest_desc: [
+		"用大量能量把物品和液体结合。一切量子之物都从这里开始。它不用物质聚合器也能制造奇点。"
+	]
+	quest.5EA53AEF1090CEC9.quest_subtitle: "时代7"
+	quest.5ED6099879471951.quest_desc: [
+		"用来压制金属板。下一时代的封印需要两台，请多做一些。"
+	]
+	quest.5ED6099879471951.title: "辊压机"
+	quest.5EFE462A23618210.quest_desc: [
+		"一个输入燃料，一个输出废料。右键切换方向。"
+	]
+	quest.5EFE462A23618210.quest_subtitle: "时代6"
+	quest.5F472636ED82BE78.quest_desc: [
+		"有了它，掉在地上的背包永远不会消失。物有所值。"
+	]
+	quest.5F472636ED82BE78.quest_subtitle: "时代6"
+	quest.5F8EC48389EEE56E.quest_desc: [
+		"他的奖励。对着传送门框架使用球体即可开启。"
+	]
+	quest.5F8EC48389EEE56E.quest_subtitle: "时代6"
+	quest.5F93D9FC1369BA35.quest_desc: [
+		"把注入器对准聚变核心，中间留空。每个放一种材料，并消耗能量。"
+	]
+	quest.5F93D9FC1369BA35.quest_subtitle: "时代7"
+	quest.5FF322A0F9070C31.quest_desc: [
+		"把材料打成包裹，网络运输的就是包裹而不是散货。"
+	]
+	quest.5FF322A0F9070C31.quest_subtitle: "时代5"
+	quest.600EE987D349A7CC.quest_desc: [
+		"在蓝图桌保存建筑后，大炮会用旁边箱子里的材料逐块重建。尚未开启的时代的方块会被跳过。"
+	]
+	quest.600EE987D349A7CC.quest_subtitle: "时代1"
+	quest.6047F562A8ABB3ED.quest_desc: [
+		"来自村庄的箱子。戴着它击杀敌人有几率掉落肉丸：战斗中的现成食物。"
+	]
+	quest.6047F562A8ABB3ED.quest_subtitle: "时代1"
+	quest.605239E9E12DE53D.quest_desc: [
+		"在悬崖和海滩上空滑翔并喷吐毒液。用弓射落后就好对付多了。"
+	]
+	quest.605239E9E12DE53D.quest_subtitle: "时代1"
+	quest.605239E9E12DE53D.title: "飞蛇"
+	quest.60CFE42BAE99C324.quest_desc: [
+		"一百万字节。种类上限仍是六十三：适合大量存放少数物品。"
+	]
+	quest.60CFE42BAE99C324.quest_subtitle: "时代6"
+	quest.60D4088C18668D3C.quest_desc: [
+		"饥渴行者住在结晶沙漠，从背后咬人后逃跑。击杀它或格挡它的撕咬都能得到牙齿。"
+	]
+	quest.60D4088C18668D3C.quest_subtitle: "时代6"
+	quest.60EC69AE463AFC49.quest_desc: [
+		"放入蓝图后，它能制作普通工作台做不出的零件：组件、电路和电子管。"
+	]
+	quest.60EC69AE463AFC49.title: "工程师工作台"
+	quest.60EF8F3E94A551A7.quest_desc: [
+		"空框架：用任意方块右键，它就变成那种外观。还有斜坡、转角和曲面。"
+	]
+	quest.60EF8F3E94A551A7.quest_subtitle: "时代1"
+	quest.610A3FB130568976.quest_desc: [
+		"八个物品加一种液体，制成更好的机壳和升级。这才是本模组真正的工作台。"
+	]
+	quest.610A3FB130568976.quest_subtitle: "时代4"
+	quest.612DEF0AF49C9DF6.quest_desc: [
+		"接在电缆中间，就能看到流过的能量。能很快找出缺电的机器。"
+	]
+	quest.612DEF0AF49C9DF6.quest_subtitle: "时代1"
+	quest.61ACDAE11984E52C.quest_desc: [
+		"兽角、电子元件与巨灵合而为一。使用它，通往地底的道路便会开启，Mekanism的机器也随之解锁。"
+	]
+	quest.61ACDAE11984E52C.title: "深暗之园封印"
+	quest.61BD0A4D6EDAD802.quest_desc: [
+		"和其他处理器一样用压印器制作，只是把金属换成合金。"
+	]
+	quest.61BD0A4D6EDAD802.quest_subtitle: "时代7"
+	quest.61C9FA7D26723661.quest_desc: [
+		"胸甲和护腿共需十五片娜迦鳞片，得打不止一只娜迦。做好就自带附魔。这套护甲没有头盔和靴子。"
+	]
+	quest.61C9FA7D26723661.quest_subtitle: "时代2"
+	quest.6267CE0776C2B780.quest_desc: [
+		"显示所在地的温度。沙漠和下界酷热，雪地和高处严寒：出发前先看看。"
+	]
+	quest.6267CE0776C2B780.quest_subtitle: "时代1"
+	quest.628857922C815E41.quest_desc: [
+		"唤醒事物的粉末。留一份：锻炉要靠它点燃。"
+	]
+	quest.628857922C815E41.quest_subtitle: "时代6"
+	quest.6299368F3771C252.quest_desc: [
+		"更大的空间、更多魔力和二级符文。配方需要暮色森林核心。"
+	]
+	quest.6299368F3771C252.quest_subtitle: "时代2"
+	quest.62B4D3F7CCB1646E.quest_desc: [
+		"代码相同的两个抽屉共享内容，无论放在世界哪里。"
+	]
+	quest.62B4D3F7CCB1646E.quest_subtitle: "时代3"
+	quest.62C4D549559D74BA.quest_desc: [
+		"伤害踩上去的生物，但不伤你，掉落物如同你亲手击杀。"
+	]
+	quest.62C4D549559D74BA.quest_subtitle: "时代6"
+	quest.62CD14996EA1CE1F.quest_desc: [
+		"新手法术书可以把形态和效果组合成你自己的法术。一个带伤害的弹射物就能帮你战斗。"
+	]
+	quest.62CD14996EA1CE1F.title: "第一个法术"
+	quest.62E182AA0F5FB138.quest_desc: [
+		"接收戴森球的光束并输送给线缆。同样只在白天、露天时工作。"
+	]
+	quest.62E182AA0F5FB138.quest_subtitle: "时代8"
+	quest.62E783D7A4D417AD.quest_desc: [
+		"升级不止二级：3、4级在时代5，5、6级在时代6，7、8级在时代7。"
+	]
+	quest.62E783D7A4D417AD.quest_subtitle: "时代5"
+	quest.63619F7CF0479A55.quest_desc: [
+		"用焦炉砖搭成3×3的立方体，用工程师锤激活。产出炼钢用的焦煤和处理木材用的杂酚油。"
+	]
+	quest.63619F7CF0479A55.title: "焦炉"
+	quest.6367ED9B0357D1AD.quest_desc: [
+		"同样的管道，用来输送水、熔岩和燃料。"
+	]
+	quest.6367ED9B0357D1AD.quest_subtitle: "时代1"
+	quest.639477B6744C3506.quest_desc: [
+		"潜行右键记录当前位置。之后可在同一维度内传送回来一次。"
+	]
+	quest.639477B6744C3506.quest_subtitle: "时代1"
+	quest.63A58D348CD2A091.quest_desc: [
+		"回到主世界，用罗盘搜索Cursed Pyramid。用刷子清扫里面的可疑的沙子，直到找到它。"
+	]
+	quest.63A58D348CD2A091.title: "沙漠项链"
+	quest.63ACDDDAEE53A9E0.quest_desc: [
+		"时代7，最高级的书架。整合包对附魔设了上限：锋利最高7级，保护仍为4级。"
+	]
+	quest.63ACDDDAEE53A9E0.quest_subtitle: "时代7"
+	quest.63B4AAB1D68F1048.quest_desc: [
+		"固定在水和熔岩交汇处，就有无尽的石头。装在带箱子的矿车上，还能替你挖隧道。"
+	]
+	quest.63B4AAB1D68F1048.quest_subtitle: "时代1"
+	quest.63B9ACFA7104EAD2.quest_desc: [
+		"魔力恢复更快。可与其他魔力饰品一起放进饰品栏。"
+	]
+	quest.63B9ACFA7104EAD2.quest_subtitle: "时代1"
+	quest.63CB1EB79F618BCA.quest_desc: [
+		"进入蛇发女妖神庙前先戴上：与她对视就会石化。"
+	]
+	quest.63CB1EB79F618BCA.quest_subtitle: "时代1"
+	quest.63F5AC9287CB2CD1.quest_desc: [
+		"插得深省燃料，拔出来功率高。百分之八十左右通常比较省。"
+	]
+	quest.63F5AC9287CB2CD1.quest_subtitle: "时代6"
+	quest.64C363AAFF81CB56.quest_desc: [
+		"把所有附魔书存进一个方块，并按你要的等级取出附魔。"
+	]
+	quest.64C363AAFF81CB56.quest_subtitle: "时代3"
+	quest.64DF25A4DE179815.quest_desc: [
+		"巫师和施法者会掉落奥术精华。用八份围住一块锭就能做成。除了核心，封印还需要八块。"
+	]
+	quest.64DF25A4DE179815.title: "奥术金属"
+	quest.64FB0F22E303C7CF.quest_desc: [
+		"它沉睡在灵魂锻炉的岩浆里。用结构罗盘搜索Soul Black Smith。必须有抗火效果，也别站在它脚下。"
+	]
+	quest.64FB0F22E303C7CF.title: "下界合金巨兽"
+	quest.650114C65B59BA1C.quest_desc: [
+		"把冰箱、橱柜、水槽和烤箱挨在一起：相连的都属于同一个厨房。"
+	]
+	quest.650114C65B59BA1C.quest_subtitle: "时代1"
+	quest.6503A322BAA7515D.quest_desc: [
+		"把多余的种子还原成精华。"
+	]
+	quest.6503A322BAA7515D.quest_subtitle: "时代3"
+	quest.664DC38525E659DA.quest_desc: [
+		"在下方加热时，把原油分离成各种燃料。塔的每一层收集一种。"
+	]
+	quest.664DC38525E659DA.quest_subtitle: "时代3"
+	quest.665DD5E93B745BCC.quest_desc: [
+		"在锻造台与工具结合后，工具永不损坏。需要三级锻炉。"
+	]
+	quest.665DD5E93B745BCC.quest_subtitle: "时代6"
+	quest.6662A2C491CFFF9F.quest_desc: [
+		"可存放多种箭矢，持弓时随时切换。"
+	]
+	quest.6662A2C491CFFF9F.quest_subtitle: "时代1"
+	quest.668DD802430451DC.quest_desc: [
+		"冬天连平原都会冻人，反季节的植物几乎停止生长。秋天要给衣服加衬里并储存食物。玻璃下或地下深处的植物不受季节影响。"
+	]
+	quest.668DD802430451DC.quest_subtitle: "时代1"
+	quest.668DD802430451DC.title: "入冬之前"
+	quest.66B400FBE003BC1E.quest_desc: [
+		"把最多三种材料熔成一种。本模组的所有合金都出自这里。"
+	]
+	quest.66B400FBE003BC1E.quest_subtitle: "时代4"
+	quest.66F01F69760A6A43.quest_desc: [
+		"时代5：把铁剑和宝石放入熔炉。你携带的Spiritus越多，它就越锋利。"
+	]
+	quest.66F01F69760A6A43.quest_subtitle: "时代5"
+	quest.66FBA8AED931FD9D.quest_desc: [
+		"与护甲同穿，用来安装模块。没有能量和护盾就毫无防护。"
+	]
+	quest.66FBA8AED931FD9D.quest_subtitle: "时代7"
+	quest.66FE7248F24B287A.quest_desc: [
+		"可以装满带走的储罐。几个放在工作台合成更大的；潜行右键可为手持容器灌注。"
+	]
+	quest.66FE7248F24B287A.quest_subtitle: "时代6"
+	quest.670815B2E3531BAE.quest_desc: [
+		"等叶子完全变金再敲下。磨碎后就是绘制仪式的粉末。"
+	]
+	quest.670815B2E3531BAE.quest_subtitle: "时代2"
+	quest.6728267BA189D7C5.quest_desc: [
+		"先点来源，再点目标：罐子、中继器和帮手生物都是这样连接的。"
+	]
+	quest.6728267BA189D7C5.quest_subtitle: "时代1"
+	quest.676E15C406BE9343.quest_desc: [
+		"口渴会让你虚弱，最终致命。静止的水很脏，喝了会生病：把水瓶或水碗放到营火或熔炉上加热。河流、高山和洞穴里的水更干净。"
+	]
+	quest.676E15C406BE9343.title: "干净的水"
+	quest.68048F331D05CDCA.quest_desc: [
+		"森林精灵。她的花周围自然景物越丰富，带来的木头、水果和种子就越多。"
+	]
+	quest.68048F331D05CDCA.quest_subtitle: "时代1"
+	quest.68573540FBCE49DC.quest_desc: [
+		"他的护盾打不破。等他过热停下时，关掉周围的能量方块：护盾就会消失，这时再攻击。"
+	]
+	quest.68573540FBCE49DC.quest_subtitle: "时代6"
+	quest.68573540FBCE49DC.title: "星光傀儡"
+	quest.6861D44DB09E1BAA.quest_desc: [
+		"能存一百份同种药水。配合扩散器，房间里会一直有药效。"
+	]
+	quest.6861D44DB09E1BAA.quest_subtitle: "时代3"
+	quest.686294161838BB72.quest_desc: [
+		"发射部件的大炮。只在白天、无雨、露天时工作。通电后会越来越快。"
+	]
+	quest.686294161838BB72.quest_subtitle: "时代8"
+	quest.6881E1CB8F8349D4.quest_desc: [
+		"飞天猪可以装上用皮革和线做的鞍。骑上它能起跳并缓缓滑翔下落：从高处下来很稳妥。"
+	]
+	quest.6881E1CB8F8349D4.quest_subtitle: "时代5"
+	quest.6881E1CB8F8349D4.title: "飞天猪"
+	quest.68C1DBAE49E65B10.quest_desc: [
+		"从任何东西中提取盐。盐是躯体：金属、宝石、植物各有一种。"
+	]
+	quest.68C1DBAE49E65B10.quest_subtitle: "时代4"
+	quest.68CCC8F7692323F0.quest_desc: [
+		"在高塔顶端。用剑把他的法球打回去，以击破他的护盾。火焰炸弹要躲开：一打就炸，盾牌也挡不住。"
+	]
+	quest.68CCC8F7692323F0.title: "巫妖"
+	quest.68CD59CCBD60AEDC.quest_desc: [
+		"压缩机把一千份材料压成一颗球。催化剂每种都要一颗。把压缩机接入AE2网络吧。"
+	]
+	quest.68CD59CCBD60AEDC.title: "奇点"
+	quest.68EFA3EE7F56F9EE.quest_desc: [
+		"踩上去就传送。把一块的碎片放进另一块，两者便永久相连。"
+	]
+	quest.68EFA3EE7F56F9EE.quest_subtitle: "时代1"
+	quest.68FE4E8F683975F3.quest_desc: [
+		"在机器之间输送空气。每根管最多承受5巴：超过就会爆炸。"
+	]
+	quest.68FE4E8F683975F3.quest_subtitle: "时代4"
+	quest.68FE4F1DD33CCD59.quest_desc: [
+		"海之金属，藏在从海里钓起的箱子中。坚持下去：值得等待。"
+	]
+	quest.68FE4F1DD33CCD59.quest_subtitle: "时代1"
+	quest.69048EA06E668A60.quest_desc: [
+		"击杀前方的一切，并收集掉落物和经验。放在刷怪笼旁边吧。"
+	]
+	quest.69048EA06E668A60.quest_subtitle: "时代4"
+	quest.691280408D46C189.quest_desc: [
+		"它住在迷宫尽头。外壳几乎能挡住一切攻击：先点燃它，并准备好解毒手段。"
+	]
+	quest.691280408D46C189.quest_subtitle: "时代6"
+	quest.691280408D46C189.title: "月藤巨物"
+	quest.6958659AD4B88795.quest_desc: [
+		"把粒、锭和块当成同一种东西存放。需要哪种就取哪种。"
+	]
+	quest.6958659AD4B88795.quest_subtitle: "时代1"
+	quest.696654AD3619075A.quest_desc: [
+		"强力机器的机壳：激光、怪物粉碎机和生物复制机。"
+	]
+	quest.696654AD3619075A.quest_subtitle: "时代4"
+	quest.6980732F71ADE83E.quest_desc: [
+		"从虚无中缓慢收集中子粉。早点多造几台，让时间替你干活。"
+	]
+	quest.6980732F71ADE83E.quest_subtitle: "时代8"
+	quest.69C0B380D915844D.quest_desc: [
+		"硫加糖和水变成硝石：不再是铁或铜，只是普通金属。转化从这里开始。"
+	]
+	quest.69C0B380D915844D.quest_subtitle: "时代4"
+	quest.69F1CF222CDB4FDA.quest_desc: [
+		"圣石、冰石和天根木板制成。燃烧冰石，它能把水桶变成冰、把熔岩桶变成黑曜石、把寒风境云变成天蓝境云。"
+	]
+	quest.69F1CF222CDB4FDA.quest_subtitle: "时代5"
+	quest.69F209B833EF4204.quest_desc: [
+		"用一个右键物品排水口，再把另一个放在上面并转动。物品会失去附魔，经验则变成液体。"
+	]
+	quest.69F209B833EF4204.quest_subtitle: "时代2"
+	quest.6A0AA88204F8589B.quest_desc: [
+		"村民、豹猫、狼、羊、鸡、苦力怕和守卫者：每种都要两部分。"
+	]
+	quest.6A0AA88204F8589B.quest_subtitle: "时代1"
+	quest.6A0AA88204F8589B.title: "全套收藏"
+	quest.6A30563669DD3FED.quest_desc: [
+		"第三枚宝珠，属于时代5。仪式随之而来。"
+	]
+	quest.6A30563669DD3FED.quest_subtitle: "时代5"
+	quest.6A3E451CCB36657C.quest_desc: [
+		"路灯、吊灯和灯具。有光的地方不会刷怪：让村庄既漂亮又安全。"
+	]
+	quest.6A3E451CCB36657C.quest_subtitle: "时代1"
+	quest.6A7A346389076BCA.quest_desc: [
+		"破坏前方区域。装上作物过滤组件后，只收成熟的植物。"
+	]
+	quest.6A7A346389076BCA.quest_subtitle: "时代6"
+	quest.6A8C76BAE73B3CCB.quest_desc: [
+		"一个方块里可以放三种“花”。适合住着不同蜜蜂的蜂箱。"
+	]
+	quest.6A8C76BAE73B3CCB.quest_subtitle: "时代3"
+	quest.6A980A473DACC3C6.quest_desc: [
+		"随身储存灵气，用来修复和驱动魔法工具。"
+	]
+	quest.6A980A473DACC3C6.quest_subtitle: "时代2"
+	quest.6A9B212CE11082E5.quest_desc: [
+		"龙金属能承受高温。天上的每面帆每刻产出200 FE，永不停止。"
+	]
+	quest.6A9B212CE11082E5.quest_subtitle: "时代8"
+	quest.6B1B905DC9210E80.quest_desc: [
+		"最高等级。需要下界之星和装满充能棒的充能球：稀有，但已是本模组的顶点。"
+	]
+	quest.6B1B905DC9210E80.quest_subtitle: "时代6"
+	quest.6B3AB760B6E69E2A.quest_desc: [
+		"配合绑定卡，无论多远、哪怕跨维度，都能给你身上的物品充电。"
+	]
+	quest.6B3AB760B6E69E2A.quest_subtitle: "时代4"
+	quest.6B494DF04FD4C5CE.quest_desc: [
+		"可在水下呼吸。穿齐一套，海底就像自己家，利维坦也没那么可怕了。"
+	]
+	quest.6B494DF04FD4C5CE.quest_subtitle: "时代1"
+	quest.6B4DD1202C26728B.quest_desc: [
+		"末地的紫色矿石。见到就挖：这里每件东西都要吃掉几十个锭。"
+	]
+	quest.6B4DD1202C26728B.quest_subtitle: "时代7"
+	quest.6B61D6F7641C3201.quest_desc: [
+		"刻入法术并给它红石脉冲。可以当自动门、收割机或陷阱。"
+	]
+	quest.6B61D6F7641C3201.quest_subtitle: "时代1"
+	quest.6BA2FDDE95647183.quest_desc: [
+		"研磨矿石。放入研磨球能提高产量并节省能量。"
+	]
+	quest.6BA2FDDE95647183.quest_subtitle: "时代4"
+	quest.6BC8AE6FF27C3E1E.quest_desc: [
+		"时代5：一个法器容纳两种元素。这个结合水与风，每对元素各有一个。"
+	]
+	quest.6BC8AE6FF27C3E1E.quest_subtitle: "时代5"
+	quest.6BDCD625442F69CE.quest_desc: [
+		"由Sludge掉落。四块加上四片犰狳或海龟鳞甲做成一块板。每个核心需要两块。"
+	]
+	quest.6BDCD625442F69CE.title: "Resonarium"
+	quest.6C0845105D1DDEC6.quest_desc: [
+		"最后一级。用它制作的武器和护甲，在无尽之前无可匹敌。"
+	]
+	quest.6C0845105D1DDEC6.quest_subtitle: "时代7"
+	quest.6C26D2C16F45BA9E.quest_desc: [
+		"两个轮子相对旋转。矿石产出比石磨更多，还会掉落经验。"
+	]
+	quest.6C26D2C16F45BA9E.quest_subtitle: "时代2"
+	quest.6C607D58360267DC.quest_desc: [
+		"制作工作台配方。多放几台在样板供应器旁边，它们会分担工作。"
+	]
+	quest.6C607D58360267DC.quest_subtitle: "时代5"
+	quest.6C769CF41698BCC8.quest_desc: [
+		"会飞的帮手。它自己什么都不会：要靠编程台来教。"
+	]
+	quest.6C769CF41698BCC8.quest_subtitle: "时代4"
+	quest.6C7DD89E4C255C4F.quest_desc: [
+		"八个环绕一个链接仓，再配一对奇点，就能跨距离、跨维度连接两个网络。"
+	]
+	quest.6C7DD89E4C255C4F.quest_subtitle: "时代5"
+	quest.6C8771C277E6EF97.quest_desc: [
+		"反复右键龙的尸体：骨头、鳞片和肉。用空瓶则能取血。"
+	]
+	quest.6C8771C277E6EF97.quest_subtitle: "时代1"
+	quest.6C9D127068CC7256.quest_desc: [
+		"挖穿深暗之园底部的Dreadrock，到深层寻找Rogdorium。带回十三个：一个用来制作Infuser，之后每颗水晶再消耗一个。"
+	]
+	quest.6C9D127068CC7256.title: "Infuser"
+	quest.6CD10AD5ABF0CA20.quest_desc: [
+		"在前方区域播种。旁边放上收割机并用管道连接，农田就能自动运转。"
+	]
+	quest.6CD10AD5ABF0CA20.quest_subtitle: "时代4"
+	quest.6D0D0A15930958E5.quest_desc: [
+		"锭变成粉，植物变成生物燃料。它是其他机器之间缺少的一环。"
+	]
+	quest.6D0D0A15930958E5.quest_subtitle: "时代4"
+	quest.6D0F990A74CB7BD6.quest_desc: [
+		"用镐击败滑行魔石。它的钥匙能打开藏宝箱，里面一定有一件海皇装备。小心：有些箱子会咬人。"
+	]
+	quest.6D0F990A74CB7BD6.quest_subtitle: "时代5"
+	quest.6D0F990A74CB7BD6.title: "青铜地牢"
+	quest.6D37E6327E620E76.quest_desc: [
+		"住在海底的城市里。只有在水中才会受伤，所以带上水肺和迅捷药水。"
+	]
+	quest.6D37E6327E620E76.quest_subtitle: "时代3"
+	quest.6D37E6327E620E76.title: "利维坦"
+	quest.6D3FBC1BE7A562C1.quest_desc: [
+		"初到天境时你会得到天境传说。把天境的物品放进去，就能读到它的用途。弄丢了？用一本书和一枚神能晶片再做一本。"
+	]
+	quest.6D3FBC1BE7A562C1.quest_subtitle: "时代1"
+	quest.6D3FBC1BE7A562C1.title: "天空之书"
+	quest.6D433585E1DBB3C0.quest_desc: [
+		"把暗黑宝石扔进由五格血液组成的血池中央。让怪物死在黑暗尖刺上就能收集血液。"
+	]
+	quest.6D433585E1DBB3C0.title: "暗黑充能宝石"
+	quest.6D4F59653963B3F3.quest_desc: [
+		"它守护着远离龙岛的废弃城塞。用结构罗盘搜索Ruined Citadel。它会瞬移并把你拉过去：不要停下脚步。"
+	]
+	quest.6D4F59653963B3F3.title: "末影守卫"
+	quest.6D98AE4B2AAAB393.quest_desc: [
+		"在最深处的基岩上点火，等它熄灭。留下的黑色粉末就是本模组的基础。"
+	]
+	quest.6D98AE4B2AAAB393.quest_subtitle: "时代4"
+	quest.6DCA8EE7C45FE469.quest_desc: [
+		"需要钢，但不依赖风。周围水流越多越好。最多三个排成一列带动同一台发电机。"
+	]
+	quest.6DCA8EE7C45FE469.quest_subtitle: "时代3"
+	quest.6E241DDAFD344130.quest_desc: [
+		"把配方写入样板，网络就会自动制作。从现在起，下单就好，不必手工组装：封印里藏着二十四个1k组件。"
+	]
+	quest.6E241DDAFD344130.title: "按需合成"
+	quest.6E3D77BE223EDE13.quest_desc: [
+		"用堆肥喂养的蚯蚓箱会自动产出。有了鱼饵，鱼咬钩快得多。"
+	]
+	quest.6E3D77BE223EDE13.quest_subtitle: "时代1"
+	quest.6E5F85C21674C177.quest_desc: [
+		"弹药在工作台制作：银弹、火焰弹、爆炸弹。不想靠近首领时，这是不错的选择。"
+	]
+	quest.6E5F85C21674C177.quest_subtitle: "时代3"
+	quest.6EB1F7762A326692.quest_desc: [
+		"放在热源上并注水。热源不会被消耗：岩浆块、熔岩或更热的方块都行。"
+	]
+	quest.6EB1F7762A326692.quest_subtitle: "时代4"
+	quest.6EB35748481EFD9F.quest_desc: [
+		"像储罐一样可以扩大的电池。方块越多，储能越多。"
+	]
+	quest.6EB35748481EFD9F.quest_subtitle: "时代3"
+	quest.6ED6A2E6DE656AF1.quest_desc: [
+		"末地传送门不再接受普通的末影之眼。它需要十二只各不相同的眼睛。七只来自主线首领，另外五只由你挑选。早点开始收集！"
+	]
+	quest.6ED6A2E6DE656AF1.quest_subtitle: "时代1"
+	quest.6ED6A2E6DE656AF1.title: "十二只不同的眼睛"
+	quest.6EDD9843CD5FB0DB.quest_desc: [
+		"随处可睡，且不会改变床的重生点。白天用吊床则能快进到夜晚。"
+	]
+	quest.6EDD9843CD5FB0DB.quest_subtitle: "时代1"
+	quest.6F45C9BADDE87021.quest_desc: [
+		"导管的粘合剂。多做一些：你的基地会铺满导管。"
+	]
+	quest.6F45C9BADDE87021.quest_subtitle: "时代4"
+	quest.6F513EFD7E3DEF79.quest_desc: [
+		"真正的屋顶，有屋檐、屋脊和排水槽。构件会根据相邻方块调整。"
+	]
+	quest.6F513EFD7E3DEF79.quest_subtitle: "时代1"
+	quest.6F752270058A76AC.quest_desc: [
+		"同样的原理，放进背包。点击箱子即可复制它的颜色。"
+	]
+	quest.6F752270058A76AC.quest_subtitle: "时代4"
+	quest.6F85B84D9593544E.quest_desc: [
+		"主世界的陨石中心藏有压印器用的模板。顺便收集它的深色石头：封印需要二十块。"
+	]
+	quest.6F85B84D9593544E.title: "陨石"
+	quest.6F98F6B57D26B905.quest_desc: [
+		"用花让两只蜜蜂繁殖，或给其中一只喂正确的方块。JEI会显示每种蜜蜂的亲代。"
+	]
+	quest.6F98F6B57D26B905.quest_subtitle: "时代3"
+	quest.6F98F6B57D26B905.title: "资源蜜脾"
+	quest.6FA5F5BF72B8E803.quest_desc: [
+		"把生物的灵魂与物品结合。制作控制方尖碑所需的水晶。"
+	]
+	quest.6FA5F5BF72B8E803.quest_subtitle: "时代4"
+	quest.6FAB842B72B3A5AE.quest_desc: [
+		"炼金术的最后一步：盐、硫和汞会变成你选择的物质。地图上缺什么都可以靠它补上。"
+	]
+	quest.6FAB842B72B3A5AE.title: "培养器"
+	quest.6FB34D0B8A11A965.quest_desc: [
+		"用结构罗盘搜索Catacombs。里面有Forgotten游荡，宝箱里装着各种金属粒和武器，有时还有锻造模板。"
+	]
+	quest.6FB34D0B8A11A965.quest_subtitle: "时代4"
+	quest.6FB34D0B8A11A965.title: "遗忆的厅堂"
+	quest.6FB54543F6477E23.quest_desc: [
+		"每只蜜蜂工作时附近都要有自己的“花”。铁蜂要铁，钻石蜂要钻石。所以蜜蜂只能让你已经得到的东西变多。"
+	]
+	quest.6FB54543F6477E23.quest_subtitle: "时代3"
+	quest.6FB54543F6477E23.title: "每只蜜蜂都有自己的花"
+	quest.6FD34D0123864C0B.quest_desc: [
+		"把平滑石头放进祭坛会变成石板，它是符文和印记的基础。"
+	]
+	quest.6FD34D0123864C0B.quest_subtitle: "时代3"
+	quest.70701F6A3097D0B3.quest_desc: [
+		"收纳一只使魔：蝙蝠给予夜视，鹿给予跳跃，铁匠会修理。它在戒指里也能帮忙。"
+	]
+	quest.70701F6A3097D0B3.quest_subtitle: "时代3"
+	quest.70712173684CBEEF.quest_desc: [
+		"每个元件最多存六十三种物品。独一无二的附魔装备还是放箱子里好。"
+	]
+	quest.70712173684CBEEF.quest_subtitle: "时代5"
+	quest.70BF19FCD2421DB2.quest_desc: [
+		"朝上时，把原木切成比手工更多的木板；朝侧面时，能砍倒碰到的整棵树。"
+	]
+	quest.70BF19FCD2421DB2.quest_subtitle: "时代1"
+	quest.70D8222B0C7DF54A.quest_desc: [
+		"能储存能量的宝石。它的工具消耗电量而不是耐久。"
+	]
+	quest.70D8222B0C7DF54A.quest_subtitle: "时代6"
+	quest.7136CF909F975002.quest_desc: [
+		"所有仪式的中心。周围的小碗放材料，这里放灵体之书。"
+	]
+	quest.7136CF909F975002.quest_subtitle: "时代3"
+	quest.71C99E53860F61E5.quest_desc: [
+		"被囚禁在冰封监狱。每次击中你都会让他更狂怒：闪避比硬拼更好。"
+	]
+	quest.71C99E53860F61E5.quest_subtitle: "时代3"
+	quest.71C99E53860F61E5.title: "咒翼灵骸"
+	quest.71EE04257663C05C.quest_desc: [
+		"给成年居存者装上鞍，骑上去并拿着这根木棍来控制方向。使用木棍可以让它加速冲刺。"
+	]
+	quest.71EE04257663C05C.quest_subtitle: "时代4"
+	quest.71FA63D3DF993E2E.quest_desc: [
+		"两颗水晶加一根木棍。对腐衰生物伤害更高，御腐斧也一样。"
+	]
+	quest.71FA63D3DF993E2E.quest_subtitle: "时代4"
+	quest.724E8AF44E022FDE.quest_desc: [
+		"箭毒花有毒，打掉它会掉落花瓣。幼鸟饿了就喂一片：喂满三片便长大，可以装鞍。黑色恐鸟空中跳得最多。"
+	]
+	quest.724E8AF44E022FDE.quest_subtitle: "时代5"
+	quest.729B6B0366553485.quest_desc: [
+		"浅色矿石，深处很常见。种子和本模组几乎所有机器都要用它。"
+	]
+	quest.729B6B0366553485.quest_subtitle: "时代3"
+	quest.729C44FDA4288991.quest_desc: [
+		"需要露天，只在白天工作。适合放在偏远机器旁边。"
+	]
+	quest.729C44FDA4288991.quest_subtitle: "时代4"
+	quest.72B47B459954952A.quest_desc: [
+		"取消终端的距离限制：配合量子桥，在任何维度都能用。"
+	]
+	quest.72B47B459954952A.quest_subtitle: "时代5"
+	quest.731C44BC14503977.quest_desc: [
+		"用陨石里的模板压印电路。四台并排接上管道，就能自动制作处理器。"
+	]
+	quest.731C44BC14503977.quest_subtitle: "时代5"
+	quest.7334FBCE42EBE948.quest_desc: [
+		"把钻石和硅压印后用红石结合。每个核心需要两个，整个网络也离不开它。"
+	]
+	quest.7334FBCE42EBE948.title: "工程处理器"
+	quest.7352E5A278777BF3.quest_desc: [
+		"深处稀有的金色矿石。每个核心需要两颗水晶。顺便收集十二个Utheric Cluster：之后的封印需要它们。"
+	]
+	quest.7352E5A278777BF3.title: "贵豪水晶"
+	quest.736E40DF8DEB191B.quest_desc: [
+		"蒸汽涡轮的外壳。一开始可以造小一点：之后加高、加叶片就能提升发电量。"
+	]
+	quest.736E40DF8DEB191B.quest_subtitle: "时代4"
+	quest.7379CD215E8882DC.quest_desc: [
+		"下界燃烧竞技场之主。击破他的盾，远离发光的地面。他的金属能做最强的火焰护甲。"
+	]
+	quest.7379CD215E8882DC.quest_subtitle: "时代3"
+	quest.7379CD215E8882DC.title: "焰魔"
+	quest.737B5706866AFACF.quest_desc: [
+		"使用封印来开启暮色森林。它不会消耗：传给队伍里的其他人吧。"
+	]
+	quest.737B5706866AFACF.title: "第一道封印"
+	quest.73B0CB69DF3C29D4.quest_desc: [
+		"把烈阳巨灵的冰晶打回去冻住它，然后再攻击。宝藏里有凤凰装备，有时还有能增加生命的生命补片。"
+	]
+	quest.73B0CB69DF3C29D4.quest_subtitle: "时代5"
+	quest.73B0CB69DF3C29D4.title: "熄灭烈阳"
+	quest.73DE81D20D649786.quest_desc: [
+		"两个相连就是一根隐形线缆，带满三十二个频道。距离越远耗能越多。"
+	]
+	quest.73DE81D20D649786.quest_subtitle: "时代5"
+	quest.73E10BC69ABCCDAF.quest_desc: [
+		"主世界的陨石里会长出水晶。只敲大的那颗：下面的方块会再长一颗。"
+	]
+	quest.73E10BC69ABCCDAF.quest_subtitle: "时代5"
+	quest.73E90B48B2755776.quest_desc: [
+		"能装物品的麻袋，敲掉后里面的东西还在。带太多会让你变慢。"
+	]
+	quest.73E90B48B2755776.quest_subtitle: "时代1"
+	quest.73EC6D8243020C65.quest_desc: [
+		"现代厨房的中心。放上食谱后，只显示用橱柜里的材料能做的菜。"
+	]
+	quest.73EC6D8243020C65.quest_subtitle: "时代1"
+	quest.740EBC6474925366.quest_desc: [
+		"每个维度都是一个时代，起初都是关闭的，只有封印才能开启。封印由首领的战利品、机器部件和魔法材料合成。"
+	]
+	quest.740EBC6474925366.title: "诸门"
+	quest.7432B56B27DC15D4.quest_desc: [
+		"魔法花制成纤维，纤维织成法师袍：魔力更多，还能用魔力自我修复。"
+	]
+	quest.7432B56B27DC15D4.quest_subtitle: "时代1"
+	quest.74354B8520BE50D0.quest_desc: [
+		"压缩空气护甲。升级可以带来喷气靴、磁铁、敌人追踪等功能。用头盔按键打开菜单。"
+	]
+	quest.74354B8520BE50D0.quest_subtitle: "时代4"
+	quest.747088E56F56141A.quest_desc: [
+		"一个核心、一个开口、八块龙骨块和十七块砖。驯服或用锁链拴住的龙必须正对开口。"
+	]
+	quest.747088E56F56141A.quest_subtitle: "时代1"
+	quest.750EFD396C3F28A0.quest_desc: [
+		"渡鸦羽毛、火炬浆果和荧石粉可做出地图核心。用纸围住它合成地图，使用后就会显示结构。游魂会掉落荧石粉。"
+	]
+	quest.750EFD396C3F28A0.quest_subtitle: "时代2"
+	quest.750EFD396C3F28A0.title: "魔法地图"
+	quest.7566334BA9FF81B3.quest_desc: [
+		"把物品吸入网络。它的兄弟负责输出：两者配合可以喂熔炉并取回成品。"
+	]
+	quest.7566334BA9FF81B3.quest_subtitle: "时代5"
+	quest.759AFE8F9C53CA46.quest_desc: [
+		"收割并补种前方区域。下面放上加速器，矿井就可以退休了。"
+	]
+	quest.759AFE8F9C53CA46.quest_subtitle: "时代3"
+	quest.75A051D915A3A8E2.quest_desc: [
+		"放进旧工具，拿出新工具。偶尔会带诅咒：用净化器去除。"
+	]
+	quest.75A051D915A3A8E2.quest_subtitle: "时代6"
+	quest.75A5DEB65B3DC3E2.quest_desc: [
+		"提升或降低硝石的等级。大量普通的可换少量稀有的。空手潜行右键开合。"
+	]
+	quest.75A5DEB65B3DC3E2.quest_subtitle: "时代4"
+	quest.75A84B929D0F3D10.quest_desc: [
+		"把紫水晶或青金石转化为魔源宝石。单独工作很慢，靠近装满的魔源罐则很快。"
+	]
+	quest.75A84B929D0F3D10.title: "灌注室"
+	quest.760BB432AD821DFB.quest_desc: [
+		"它的心脏能开启远古城市的传送门：对强化深板岩拱门使用。它的音波能穿透墙壁和盔甲，所以要贴身作战。"
+	]
+	quest.760BB432AD821DFB.title: "监守者之心"
+	quest.761A772209AC00A2.quest_desc: [
+		"点击墙面或地面，它会用背包里的方块继续铺。铜、铁、钻石的范围更大。"
+	]
+	quest.761A772209AC00A2.quest_subtitle: "时代1"
+	quest.761A772209AC00A2.title: "建筑棒"
+	quest.7661AB78BB9C423D.quest_desc: [
+		"摔死的生物会在地上留下血迹。用抽取器右键血迹。深坑是个好办法。"
+	]
+	quest.7661AB78BB9C423D.quest_subtitle: "时代6"
+	quest.767330353DFF252B.quest_desc: [
+		"把食物放上去，用刀右键。肉切成片，原木削出树皮，花朵产出双倍染料。"
+	]
+	quest.767330353DFF252B.quest_subtitle: "时代1"
+	quest.7687C15331E4AC1F.quest_desc: [
+		"只放一种物品，但容量巨大。左键取一个，潜行左键取一组，双击右键存入身上所有同类物品。"
+	]
+	quest.7687C15331E4AC1F.quest_subtitle: "时代1"
+	quest.7687C15331E4AC1F.title: "抽屉"
+	quest.768A1D2DB0AD60EE.quest_desc: [
+		"一颗龙之心能同时唤醒四块。整道封印只需要一颗。"
+	]
+	quest.768A1D2DB0AD60EE.title: "觉醒龙锭"
+	quest.76C96E4D92E1F254.quest_desc: [
+		"法师布料。用来制作各学派法袍，增加魔力并强化该系法术。"
+	]
+	quest.76C96E4D92E1F254.quest_subtitle: "时代5"
+	quest.76D0C41CC56A5188.quest_desc: [
+		"铁轨、车站再加一点强力胶：列车就是你自己造的会动的建筑。有了时刻表，它会自动跑完全程。"
+	]
+	quest.76D0C41CC56A5188.quest_subtitle: "时代2"
+	quest.772B665468C8711F.quest_desc: [
+		"简单的管道。用扳手右键端口，它就从箱子里抽取，其余端口接收。"
+	]
+	quest.772B665468C8711F.quest_subtitle: "时代1"
+	quest.77566B9B99927FED.quest_desc: [
+		"把预测变成真正的物品。坐在椅子上就能得到稀有掉落。"
+	]
+	quest.77566B9B99927FED.quest_subtitle: "时代7"
+	quest.776F817092E056DE.quest_desc: [
+		"无论身在何处，都能传送到已知的石碑。每次使用后需要冷却。"
+	]
+	quest.776F817092E056DE.quest_subtitle: "时代1"
+	quest.777199FF9DAD3B80.quest_desc: [
+		"金属放在传送带上，装入模具：板、棒、线和齿轮，损耗更少。每种模具配一台。"
+	]
+	quest.777199FF9DAD3B80.quest_subtitle: "时代3"
+	quest.777199FF9DAD3B80.title: "金属冲压机"
+	quest.77791F41544AE394.quest_desc: [
+		"带着刷子把它放到桌上。会得到一本别处没有的附魔书，比如一次挖两格的附魔。"
+	]
+	quest.77791F41544AE394.quest_subtitle: "时代1"
+	quest.77AFA565B251567A.quest_desc: [
+		"右键地面就能知道下面有没有石油。边走边试，尤其是沙漠。"
+	]
+	quest.77AFA565B251567A.quest_subtitle: "时代4"
+	quest.78070F7FA4C2FAAA.quest_desc: [
+		"这里最好的合金融合了两个首领：傀儡的钢和巨物的灵魂露珠。"
+	]
+	quest.78070F7FA4C2FAAA.quest_subtitle: "时代6"
+	quest.7814DD1F18CDF42B.quest_desc: [
+		"它会减少Eterna和Arcana，而不是增加，用来凑出注魔配方要求的精确数值。"
+	]
+	quest.7814DD1F18CDF42B.quest_subtitle: "时代2"
+	quest.781F4C4B5BF09090.quest_desc: [
+		"能制作的最快升级，所有过滤功能都开放。留给主干管道吧。"
+	]
+	quest.781F4C4B5BF09090.quest_subtitle: "时代3"
+	quest.7825B199772B224B.quest_desc: [
+		"监守者必定交出一只。除此之外，只有在附魔台附魔时碰运气才能得到。"
+	]
+	quest.7825B199772B224B.quest_subtitle: "时代1"
+	quest.784205C798DF7FC9.quest_desc: [
+		"每个核心需要两个。Mekanism的其他机器也都用得上。"
+	]
+	quest.784205C798DF7FC9.title: "基础电路"
+	quest.78460A4DA80D6C26.quest_desc: [
+		"在任何地方输出能量，跨维度也行。选择同一个网络即可。"
+	]
+	quest.78460A4DA80D6C26.quest_subtitle: "时代6"
+	quest.785DA6E673C2B22C.quest_desc: [
+		"更多页数和魔力。箱子和首领产出的稀有书籍带有无法制作的法术。"
+	]
+	quest.785DA6E673C2B22C.quest_subtitle: "时代5"
+	quest.788A91E8779A13B1.quest_desc: [
+		"把御腐破片装在木棍上。它会伤害附近的腐衰生物，破片正是它们掉落的。小心：它们的攻击会传染御腐感染。"
+	]
+	quest.788A91E8779A13B1.quest_subtitle: "时代4"
+	quest.788ACA3EEDFFDF80.quest_desc: [
+		"这里有森林、蘑菇塘沼、寒霜之地和海洋，各有各的生物。用Nature's Compass可以找到还没去过的群系。"
+	]
+	quest.788ACA3EEDFFDF80.quest_subtitle: "时代4"
+	quest.788ACA3EEDFFDF80.title: "不见天日的花园"
+	quest.78CBC2D8501B479B.quest_desc: [
+		"周围放置基座，每个放一件物品，最后一件放在中间。可制作护甲、戒指、附魔和生物。"
+	]
+	quest.78CBC2D8501B479B.quest_subtitle: "时代1"
+	quest.78FAAAEA7F665A46.quest_desc: [
+		"山羊掉落。它是应对雪地和高处的最佳内衬。"
+	]
+	quest.78FAAAEA7F665A46.quest_subtitle: "时代1"
+	quest.792C83B90EFB7DA6.quest_desc: [
+		"铁、煤和黑曜石。可制作能充能和升级的工具与护甲。"
+	]
+	quest.792C83B90EFB7DA6.quest_subtitle: "时代4"
+	quest.795C82AAF0C3FAEF.quest_desc: [
+		"通电的离心机：速度是原来的三倍。"
+	]
+	quest.795C82AAF0C3FAEF.quest_subtitle: "时代4"
+	quest.79DE38A84C551CE5.quest_desc: [
+		"下界合金巨兽必定交出一只。下界要塞的箱子里也有。"
+	]
+	quest.79DE38A84C551CE5.quest_subtitle: "时代3"
+	quest.79E425FD009131B4.quest_desc: [
+		"金板要多次经过机械手，有时会失败。下一道封印需要四个。"
+	]
+	quest.79E425FD009131B4.title: "精密构件"
+	quest.79FE2C452AD94CCF.quest_desc: [
+		"世界中的宝箱对每位玩家都有不同的战利品。即使别人开过，你也可以再开。"
+	]
+	quest.79FE2C452AD94CCF.quest_subtitle: "时代1"
+	quest.79FE2C452AD94CCF.title: "人人有份"
+	quest.7A091822DAFBCCE0.quest_desc: [
+		"藏在下界、无人看见的金属。用它做的镐能采集一切异界之物。"
+	]
+	quest.7A091822DAFBCCE0.quest_subtitle: "时代3"
+	quest.7A15FB7FA27649EB.quest_desc: [
+		"神能炉能把寒风境云变成金黄境云。四块可以再做一个落伞，和你初到时得到的一样：放在物品栏里，坠落时会自动打开。"
+	]
+	quest.7A15FB7FA27649EB.quest_subtitle: "时代5"
+	quest.7A202F930E41A2F6.quest_desc: [
+		"现在你的农场终于派上用场：成千上万的铁、金、青金石、红石和石英。"
+	]
+	quest.7A202F930E41A2F6.quest_subtitle: "时代8"
+	quest.7A2D753ABB8AC9EB.quest_desc: [
+		"里面有每台机器的立体图纸，可以逐层查看。放在快捷栏吧，你会经常打开它。"
+	]
+	quest.7A2D753ABB8AC9EB.quest_subtitle: "时代3"
+	quest.7A352451F25822C9.quest_desc: [
+		"你做过的一切，凝成一件。用网络下单吧：清单长得记不住。"
+	]
+	quest.7A352451F25822C9.quest_subtitle: "时代8"
+	quest.7A630A21003707CD.quest_desc: [
+		"有机会在青铜藏宝箱里开出。它能发射沉重的弹丸。用它击落一只西风啸云，把挨过的雪球还回去。"
+	]
+	quest.7A630A21003707CD.quest_subtitle: "时代5"
+	quest.7A73886BDA6E18A2.quest_desc: [
+		"尝试不同的食物会永久增加生命值。厨锅能做出比烤肉更有价值的菜肴。"
+	]
+	quest.7A73886BDA6E18A2.title: "什么都吃"
+	quest.7A95191326A2B384.quest_desc: [
+		"附魔台现在显示Eterna、Quanta和Arcana。Eterna提高等级，Quanta带来运气与风险，Arcana改善结果。每种书架各有加成。"
+	]
+	quest.7A95191326A2B384.quest_subtitle: "时代1"
+	quest.7A95191326A2B384.title: "三个新数值"
+	quest.7AC7DA2ED6D1B97F.quest_desc: [
+		"大型机器周围都需要核心。右键机器，缺少的位置会高亮显示。"
+	]
+	quest.7AC7DA2ED6D1B97F.quest_subtitle: "时代6"
+	quest.7B301DEB933F0683.quest_desc: [
+		"Oritech能成批生产零件。用AE2网络供料，让它自己运转。"
+	]
+	quest.7B301DEB933F0683.title: "装配器"
+	quest.7B9F25A0CE0BCABA.quest_desc: [
+		"用剪刀在废弃矿井里剪蛛网，裂纹石砖用熔炉烧制。在罗盘里搜索Wrought Chamber，那是第一个首领的密室。"
+	]
+	quest.7B9F25A0CE0BCABA.title: "结构罗盘"
+	quest.7BE00E8F5A04AB6A.quest_desc: [
+		"从底到顶的一整列。正上方的顶盖处放控制棒。"
+	]
+	quest.7BE00E8F5A04AB6A.quest_subtitle: "时代6"
+	quest.7BE797CD7AB3DD6F.quest_desc: [
+		"使用由盐和硫制成的氯化氢，每份矿石产出四份。比较费事，留给最缺的金属吧。"
+	]
+	quest.7BE797CD7AB3DD6F.quest_subtitle: "时代4"
+	quest.7C443D1E5CD6C6FA.quest_desc: [
+		"把周围的血吸进相邻储罐。上面放尖刺板，就是完整的农场。"
+	]
+	quest.7C443D1E5CD6C6FA.quest_subtitle: "时代6"
+	quest.7C46B5CBA5716AF5.quest_desc: [
+		"聚变也能自动合成。把标记注入器放在三格以外，正对它，接上能源，中间不要有阻挡。"
+	]
+	quest.7C46B5CBA5716AF5.quest_subtitle: "时代7"
+	quest.7C482CB362683F42.quest_desc: [
+		"潜行点击方块进行选择，站起来就能远距离建造。需要能量，不接受之后时代的方块。"
+	]
+	quest.7C482CB362683F42.quest_subtitle: "时代4"
+	quest.7C4CDC3EBB8B2CAA.quest_desc: [
+		"专门放戒指、护符和聚焦的小袋。换装时不用翻箱子。"
+	]
+	quest.7C4CDC3EBB8B2CAA.quest_subtitle: "时代2"
+	quest.7C5E402C006C95BE.quest_desc: [
+		"抽屉会自动从旁边的箱子里拉取。推送升级则相反，收集升级能捡起地上的物品。"
+	]
+	quest.7C5E402C006C95BE.quest_subtitle: "时代1"
+	quest.7C5EA2B2C9E131BD.quest_desc: [
+		"河水能喝，但可能让你生病。先把装满的碗放进熔炉烧开。"
+	]
+	quest.7C5EA2B2C9E131BD.quest_subtitle: "时代1"
+	quest.7C8A468503C6F5A1.quest_desc: [
+		"有人游玩时，游戏每小时会把世界备份到simplebackups文件夹，保留最近八份。"
+	]
+	quest.7C8A468503C6F5A1.quest_subtitle: "时代1"
+	quest.7C8A468503C6F5A1.title: "世界备份"
+	quest.7D3FC0B693060909.quest_desc: [
+		"神明的馈赠。用来制作更好的工具和本模组的大型装置。"
+	]
+	quest.7D3FC0B693060909.quest_subtitle: "时代3"
+	quest.7D430CF331635EF2.quest_desc: [
+		"Ars Nouveau的魔源也能存进网络，就像物品和流体一样。"
+	]
+	quest.7D430CF331635EF2.quest_subtitle: "时代5"
+	quest.7D767DF39F857C45.quest_desc: [
+		"用石砖搭一个和下界传送门一样大的框架，再对它使用催化剂。地底一片漆黑，怪物的攻击也更猛烈。"
+	]
+	quest.7D767DF39F857C45.title: "向下"
+	quest.7D8E0D9A56E5578C.quest_desc: [
+		"能装曲奇、液体、一条鱼或萤火虫，从外面看得见。"
+	]
+	quest.7D8E0D9A56E5578C.quest_subtitle: "时代1"
+	quest.7DA106FF43A9E6FA.quest_desc: [
+		"把其他模组的能量引入网络。贴着控制器或线缆放置。"
+	]
+	quest.7DA106FF43A9E6FA.quest_subtitle: "时代5"
+	quest.7DAC7C51CD8BCE31.quest_desc: [
+		"储存能量并给工具充电。正面输出，其余各面输入。"
+	]
+	quest.7DAC7C51CD8BCE31.quest_subtitle: "时代4"
+	quest.7E03185985163277.quest_desc: [
+		"在高温和气压下混合液体与物品。液化气加煤炭就成了熔融塑料。"
+	]
+	quest.7E03185985163277.quest_subtitle: "时代4"
+	quest.7E0FB8D75B6300FD.quest_desc: [
+		"拿在手里的旅行锚。潜行右键即可向前瞬移，不消耗珍珠。"
+	]
+	quest.7E0FB8D75B6300FD.quest_subtitle: "时代4"
+	quest.7E14F6D2C333D329.quest_desc: [
+		"机器太吵？背包界面里的声音按钮只会调低你选中的声音。"
+	]
+	quest.7E14F6D2C333D329.quest_subtitle: "时代1"
+	quest.7E14F6D2C333D329.title: "请安静"
+	quest.7E1EEA422E7C5633.quest_desc: [
+		"能放三十六个样板，而不是九个。一台机器，几十种配方。"
+	]
+	quest.7E1EEA422E7C5633.quest_subtitle: "时代5"
+	quest.7E96F0E95B9AA488.quest_desc: [
+		"放在水源和下方容器之间：滴下来的水是干净的，还不费煤。"
+	]
+	quest.7E96F0E95B9AA488.quest_subtitle: "时代1"
+	quest.7ED2ED5E489EF7F9.quest_desc: [
+		"他沉睡在地下的密室中，高度在20到50之间。盔甲刀枪不入：等斧头卡在地上时攻击他的背部。"
+	]
+	quest.7ED2ED5E489EF7F9.title: "钢铁守护者"
+	quest.7F19E1FC4E676B14.quest_desc: [
+		"暮色森林的九头蛇必定交出一只。唤魔者和林地府邸有时也会有。"
+	]
+	quest.7F19E1FC4E676B14.quest_subtitle: "时代1"
+	quest.7F1EEEB770E5DD12.quest_desc: [
+		"用荧石搭一个传送门框架，再往里面倒一桶水。在天上，从岛屿边缘掉下去就会直接坠回主世界。"
+	]
+	quest.7F1EEEB770E5DD12.title: "向上"
+	quest.7F2919F24D9082D0.quest_desc: [
+		"每位首领的一件战利品，每个时代的一颗核心，中间是混沌。握住它，使用它，旅程就此结束。感谢游玩。"
+	]
+	quest.7F2919F24D9082D0.title: "九门之心"
+	quest.7F5A29658C055FA1.quest_desc: [
+		"把两种金属熔成合金。钢、琥珀金、精金和生物钢都出自这里。"
+	]
+	quest.7F5A29658C055FA1.quest_subtitle: "时代6"
+	quest.7F8B269EE350B7D3.quest_desc: [
+		"自动吃背包里的食物。本整合包中饮食多样能增加生命，多放几种菜吧。"
+	]
+	quest.7F8B269EE350B7D3.quest_subtitle: "时代1"
+	quest.7F93B15929F3025F.quest_desc: [
+		"能破坏基岩。潜行右键切换成锤子，连山都能带走。"
+	]
+	quest.7F93B15929F3025F.quest_subtitle: "时代8"
+	quest.7FA560B70D48510F.quest_desc: [
+		"抽油机的核心，还需要曲柄和机头。只要转动，就会从地下抽油。"
+	]
+	quest.7FA560B70D48510F.quest_subtitle: "时代3"
+	quest.7FA84F3CF83F4C35.quest_desc: [
+		"不会被熔岩烧毁，用它做的工具也一样，还能装更好的升级。"
+	]
+	quest.7FA84F3CF83F4C35.quest_subtitle: "时代6"
+	quest.7FF2D890B9A68AB8.quest_desc: [
+		"潜行点击你想找的蜂巢所在的方块类型，再点击一次，它就会指向最近的巢。"
+	]
+	quest.7FF2D890B9A68AB8.quest_subtitle: "时代3"
+	reward_table.02472FF785ED5EB2.title: "选择奖励：时代3"
+	reward_table.1C49EADF034F8689.title: "选择奖励：时代6"
+	reward_table.2557E8602253503A.title: "选择奖励：时代8"
+	reward_table.3249CB7D177402E6.title: "选择奖励：时代1"
+	reward_table.390752F28F780BCC.title: "选择奖励：时代7"
+	reward_table.6567C81C5E85B494.title: "选择奖励：时代2"
+	reward_table.717D89AD5E4029E3.title: "选择奖励：时代5"
+	reward_table.7B2825F03463F452.title: "选择奖励：时代4"
+}

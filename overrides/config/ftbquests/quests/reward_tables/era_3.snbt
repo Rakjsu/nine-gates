@@ -1,0 +1,49 @@
+{
+	id: "02472FF785ED5EB2"
+	loot_size: 1
+	order_index: 2
+	icon: {
+		count: 1
+		id: "minecraft:chest"
+	}
+	rewards: [
+		{
+			id: "3DA0A3DE2BCF9A5F"
+			item: {
+				count: 1
+				id: "minecraft:golden_apple"
+			}
+			count: 2
+		}
+		{
+			id: "503E5DCCA6C9795E"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			count: 4
+		}
+		{
+			id: "31AFBA74ED5E7D08"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			count: 16
+		}
+		{
+			id: "74C523FDBEB526E9"
+			item: {
+				count: 1
+				id: "minecraft:netherite_scrap"
+			}
+		}
+		{
+			id: "5662E60095C2713A"
+			item: {
+				count: 1
+				id: "apotheosis:sigil_of_socketing"
+			}
+		}
+	]
+}

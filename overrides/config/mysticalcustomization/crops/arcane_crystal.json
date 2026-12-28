@@ -1,0 +1,13 @@
+{
+  "tier": "mysticalagriculture:4",
+  "type": "mysticalagriculture:resource",
+  "ingredient": {
+    "item": "forbidden_arcanus:arcane_crystal"
+  },
+  "color": "#777FF0",
+  "textures": {
+    "flower": "mysticalagriculture:block/flower_rock",
+    "essence": "mysticalagriculture:item/essence_gem",
+    "seeds": "mysticalagriculture:item/mystical_seeds"
+  }
+}

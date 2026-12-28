@@ -1,0 +1,13 @@
+{
+  "tier": "mysticalagriculture:4",
+  "type": "mysticalagriculture:resource",
+  "ingredient": {
+    "item": "undergarden:regalium_crystal"
+  },
+  "color": "#CF8C39",
+  "textures": {
+    "flower": "mysticalagriculture:block/flower_rock",
+    "essence": "mysticalagriculture:item/essence_gem",
+    "seeds": "mysticalagriculture:item/mystical_seeds"
+  }
+}

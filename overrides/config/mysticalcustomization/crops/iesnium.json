@@ -1,0 +1,13 @@
+{
+  "tier": "mysticalagriculture:3",
+  "type": "mysticalagriculture:resource",
+  "ingredient": {
+    "item": "occultism:iesnium_ingot"
+  },
+  "color": "#75A1B4",
+  "textures": {
+    "flower": "mysticalagriculture:block/flower_ingot",
+    "essence": "mysticalagriculture:item/essence_ingot",
+    "seeds": "mysticalagriculture:item/mystical_seeds"
+  }
+}

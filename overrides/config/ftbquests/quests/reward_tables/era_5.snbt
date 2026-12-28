@@ -1,0 +1,49 @@
+{
+	id: "717D89AD5E4029E3"
+	loot_size: 1
+	order_index: 4
+	icon: {
+		count: 1
+		id: "minecraft:chest"
+	}
+	rewards: [
+		{
+			id: "6F3367A909C7BA56"
+			item: {
+				count: 1
+				id: "minecraft:golden_apple"
+			}
+			count: 2
+		}
+		{
+			id: "090627F485B19213"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			count: 6
+		}
+		{
+			id: "2AF4FB78FED453DC"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			count: 32
+		}
+		{
+			id: "7E3210F412CD1D45"
+			item: {
+				count: 1
+				id: "ae2:advanced_card"
+			}
+		}
+		{
+			id: "218F19AABAA1AE95"
+			item: {
+				count: 1
+				id: "irons_spellbooks:rare_ink"
+			}
+		}
+	]
+}

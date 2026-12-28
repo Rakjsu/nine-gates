@@ -1,0 +1,13 @@
+{
+  "tier": "mysticalagriculture:4",
+  "type": "mysticalagriculture:resource",
+  "ingredient": {
+    "item": "evilcraft:dark_gem"
+  },
+  "color": "#999999",
+  "textures": {
+    "flower": "mysticalagriculture:block/flower_rock",
+    "essence": "mysticalagriculture:item/essence_gem",
+    "seeds": "mysticalagriculture:item/mystical_seeds"
+  }
+}

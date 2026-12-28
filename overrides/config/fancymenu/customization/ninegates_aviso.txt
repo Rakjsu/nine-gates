@@ -1,0 +1,67 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = generic_dirt_message_screen
+  render_custom_elements_behind_vanilla = false
+  last_edited_time = 1798243200000
+  is_enabled = true
+  randommode = false
+  layout_index = 0
+}
+
+menu_background {
+  instance_identifier = ninegates-portoes
+  background_type = image
+  show_background = true
+  image_path = [source:local]/config/fancymenu/assets/ninegates/portoes.afma
+  slide = false
+  repeat_texture = false
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+element {
+  element_type = image
+  source = [source:local]/config/fancymenu/assets/ninegates/nome.png
+  instance_identifier = ninegates-nome-aviso
+  anchor_point = mid-left
+  x = 14
+  y = -32
+  width = 146
+  height = 40
+  stay_on_screen = true
+}
+
+element {
+  element_type = text_v2
+  source = {"placeholder":"vanillabuttonlabel","values":{"locator":"generic_dirt_message_screen:message"}}
+  source_mode = direct
+  shadow = true
+  scale = 1.0
+  base_color = #F5EFFFFF
+  auto_line_wrapping = true
+  enable_scrolling = false
+  interactable = false
+  instance_identifier = ninegates-texto-message
+  anchor_point = mid-left
+  x = 13
+  y = 14
+  width = 166
+  height = 24
+  stay_on_screen = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = message
+  anchor_point = vanilla
+  x = 0
+  y = 0
+  width = 10
+  height = 10
+  stay_on_screen = true
+  is_hidden = true
+}

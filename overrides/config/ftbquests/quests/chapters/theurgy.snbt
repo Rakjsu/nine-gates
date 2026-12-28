@@ -1,0 +1,506 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "theurgy"
+	group: "3170999D2AD2D7FA"
+	icon: {
+		count: 1
+		id: "theurgy:incubator"
+	}
+	id: "0DEDD3D51CD1E40B"
+	order_index: 34
+	quest_links: [ ]
+	quests: [
+		{
+			id: "0AF3D36884920AB7"
+			x: 0.0d
+			y: 1.0d
+			icon: {
+				count: 1
+				id: "theurgy:pyromantic_brazier"
+			}
+			tasks: [
+				{
+					id: "6361E12E953B16CE"
+					type: "item"
+					item: {
+						count: 1
+						id: "theurgy:pyromantic_brazier"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "483BBE7CC8840809"
+					type: "xp"
+					xp: 280
+				}
+				{
+					id: "28AA846F26BF8A5F"
+					type: "choice"
+					table_id: 8874384779334906962L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"61ACDAE11984E52C"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "68C1DBAE49E65B10"
+			x: 2.0d
+			y: -2.25d
+			icon: {
+				count: 1
+				id: "theurgy:calcination_oven"
+			}
+			tasks: [
+				{
+					id: "5FE03A9DEB1329C1"
+					type: "item"
+					item: {
+						count: 1
+						id: "theurgy:calcination_oven"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6AF5E95A4A5C2F0B"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "24F340B2E148F8A5"
+					type: "item"
+					item: {
+						count: 1
+						id: "theurgy:sal_ammoniac_crystal"
+					}
+				}
+			]
+			dependencies: [
+				"0AF3D36884920AB7"
+			]
+		}
+		{
+			id: "45676F0F3A9A8A63"
+			x: 2.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "theurgy:sal_ammoniac_accumulator"
+			}
+			tasks: [
+				{
+					id: "6EAAFE03251C9825"
+					type: "item"
+					item: {
+						count: 1
+						id: "theurgy:sal_ammoniac_accumulator"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4D64AD89857A0B70"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "463D3B3F733FF2CE"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:glowstone_dust"
+					}
+					count: 12
+				}
+			]
+			dependencies: [
+				"0AF3D36884920AB7"
+			]
+		}
+		{
+			id: "13D70CB915B0C732"
+			x: 4.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "theurgy:liquefaction_cauldron"
+			}
+			tasks: [
+				{
+					id: "3AB139408A3C285E"
+					type: "item"
+					item: {
+						count: 1
+						id: "theurgy:liquefaction_cauldron"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "51991851D1CD6869"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "0616B20A46C3B44C"
+					type: "item"
+					item: {
+						count: 1
+						id: "ars_nouveau:magebloom_fiber"
+					}
+					count: 8
+				}
+			]
+			dependencies: [
+				"45676F0F3A9A8A63"
+			]
+		}
+		{
+			id: "3DCA7A99656FBBAE"
+			x: 2.0d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "theurgy:distiller"
+			}
+			tasks: [
+				{
+					id: "06E53CC9781A3A99"
+					type: "item"
+					item: {
+						count: 1
+						id: "theurgy:distiller"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "710336D7275C0215"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "4CE197C840470561"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					count: 8
+				}
+			]
+			dependencies: [
+				"0AF3D36884920AB7"
+			]
+		}
+		{
+			id: "0B35AC6D273B4A73"
+			x: 6.0d
+			y: -2.25d
+			icon: {
+				count: 1
+				id: "theurgy:incubator"
+			}
+			tasks: [
+				{
+					id: "1E6A36917DCEDED6"
+					type: "item"
+					item: {
+						count: 1
+						id: "theurgy:incubator"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1168A9C73C78804D"
+					type: "xp"
+					xp: 280
+				}
+				{
+					id: "0575674CAAFC584E"
+					type: "choice"
+					table_id: 8874384779334906962L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"68C1DBAE49E65B10"
+				"13D70CB915B0C732"
+				"3DCA7A99656FBBAE"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "1D79C0D5CCEF99D0"
+			x: 2.0d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "theurgy:divination_rod_t1"
+			}
+			tasks: [
+				{
+					id: "095985ED6EB6013D"
+					type: "item"
+					item: {
+						count: 1
+						id: "theurgy:divination_rod_t1"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4A99FB5A3095D125"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "64BE7A8FE0469CEB"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					count: 8
+				}
+			]
+			dependencies: [
+				"0AF3D36884920AB7"
+			]
+		}
+		{
+			id: "69C0B380D915844D"
+			x: 8.0d
+			y: -3.75d
+			icon: {
+				count: 1
+				id: "theurgy:fermentation_vat"
+			}
+			tasks: [
+				{
+					id: "0C650CB5A3C0BA66"
+					type: "item"
+					item: {
+						count: 1
+						id: "theurgy:fermentation_vat"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2D125E6D75D409CB"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "50E3935E129763DE"
+					type: "item"
+					item: {
+						count: 1
+						id: "theurgy:sal_ammoniac_crystal"
+					}
+				}
+			]
+			dependencies: [
+				"0B35AC6D273B4A73"
+			]
+		}
+		{
+			id: "75A5DEB65B3DC3E2"
+			x: 10.0d
+			y: -4.5d
+			icon: {
+				count: 1
+				id: "theurgy:digestion_vat"
+			}
+			tasks: [
+				{
+					id: "2FF18924519C7FFB"
+					type: "item"
+					item: {
+						count: 1
+						id: "theurgy:digestion_vat"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "699744CAD076C5B6"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "247728778DBC5245"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:glowstone_dust"
+					}
+					count: 12
+				}
+			]
+			dependencies: [
+				"69C0B380D915844D"
+			]
+		}
+		{
+			id: "4ECFB295CE027169"
+			x: 10.0d
+			y: -3.0d
+			icon: {
+				count: 1
+				id: "theurgy:reformation_source_pedestal"
+			}
+			tasks: [
+				{
+					id: "3C74CE5EFDF45923"
+					type: "item"
+					item: {
+						count: 1
+						id: "theurgy:reformation_source_pedestal"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0B3CF71FAD2BA7B6"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "26648526C007BBE6"
+					type: "item"
+					item: {
+						count: 1
+						id: "ars_nouveau:magebloom_fiber"
+					}
+					count: 8
+				}
+			]
+			dependencies: [
+				"69C0B380D915844D"
+			]
+		}
+		{
+			id: "2B21DE8CB143ED63"
+			x: 8.0d
+			y: -0.75d
+			icon: {
+				count: 1
+				id: "theurgy:mercury_catalyst"
+			}
+			tasks: [
+				{
+					id: "5D1B6A6AECC31C2D"
+					type: "item"
+					item: {
+						count: 1
+						id: "theurgy:mercury_catalyst"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "511097F11DF82BD5"
+					type: "xp"
+					xp: 280
+				}
+				{
+					id: "1CA186446F2AD106"
+					type: "choice"
+					table_id: 8874384779334906962L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"0B35AC6D273B4A73"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "53CF87EACDC89DD2"
+			x: 10.0d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "theurgy:caloric_flux_emitter"
+			}
+			tasks: [
+				{
+					id: "6C71DA1729F0E79F"
+					type: "item"
+					item: {
+						count: 1
+						id: "theurgy:caloric_flux_emitter"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "02D7E58AB31F01B4"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "50AA81E183A80F8D"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					count: 8
+				}
+			]
+			dependencies: [
+				"2B21DE8CB143ED63"
+			]
+		}
+		{
+			id: "0BC31387D9FBE0FE"
+			x: 10.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "theurgy:logistics_item_extractor"
+			}
+			tasks: [
+				{
+					id: "535D3747011A511A"
+					type: "item"
+					item: {
+						count: 1
+						id: "theurgy:logistics_item_extractor"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0AF2869BA2BA4ED6"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "3DB1A056D85DB17F"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					count: 8
+				}
+			]
+			dependencies: [
+				"2B21DE8CB143ED63"
+			]
+		}
+	]
+}

@@ -1,0 +1,776 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mekanism"
+	group: "39FAB863C9772799"
+	icon: {
+		count: 1
+		id: "mekanism:digital_miner"
+	}
+	id: "1BCB7278C5CD2D7E"
+	order_index: 14
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2E6A53926214D0B0"
+			x: 0.0d
+			y: -3.0d
+			icon: {
+				count: 1
+				id: "mekanism:ingot_osmium"
+			}
+			tasks: [
+				{
+					id: "04234194A83F7582"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:ingot_osmium"
+					}
+					count: 16
+				}
+			]
+			rewards: [
+				{
+					id: "6AD68EA2D0F3322E"
+					type: "xp"
+					xp: 280
+				}
+				{
+					id: "726A2BC5D271D100"
+					type: "choice"
+					table_id: 8874384779334906962L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"61ACDAE11984E52C"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "00BECEABB9B10FA9"
+			x: 2.0d
+			y: -6.75d
+			icon: {
+				count: 1
+				id: "mekanism:configurator"
+			}
+			tasks: [
+				{
+					id: "041C6188CBC8CC49"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:configurator"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5398F1D80B0B0117"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "73BD5D9CFBF6B2E7"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:redstone"
+					}
+					count: 24
+				}
+			]
+			dependencies: [
+				"2E6A53926214D0B0"
+			]
+		}
+		{
+			id: "7DAC7C51CD8BCE31"
+			x: 2.0d
+			y: 0.75d
+			icon: {
+				count: 1
+				id: "mekanism:basic_energy_cube"
+			}
+			tasks: [
+				{
+					id: "56552D680EDC9ADC"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:basic_energy_cube"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "129C631790A2EF96"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "5478EA3E1438F70F"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:enriched_redstone"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"2E6A53926214D0B0"
+			]
+		}
+		{
+			id: "4F8E488FCA29D8B9"
+			x: 4.0d
+			y: -5.25d
+			icon: {
+				count: 1
+				id: "mekanism:basic_universal_cable"
+			}
+			tasks: [
+				{
+					id: "40449BAC4049AD1B"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:basic_universal_cable"
+					}
+					count: 8
+				}
+			]
+			rewards: [
+				{
+					id: "25A8A40CE0E20806"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "7EC2AB4B1E1B0BB3"
+					type: "item"
+					item: {
+						count: 1
+						id: "powah:dielectric_paste"
+					}
+					count: 8
+				}
+			]
+			dependencies: [
+				"7DAC7C51CD8BCE31"
+			]
+		}
+		{
+			id: "5D37CA5736072FF3"
+			x: 4.0d
+			y: 2.0d
+			icon: {
+				count: 1
+				id: "mekanism:enrichment_chamber"
+			}
+			tasks: [
+				{
+					id: "64C055A3C68B4D0D"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:enrichment_chamber"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0336BA680E9DEB70"
+					type: "xp"
+					xp: 280
+				}
+				{
+					id: "3C71504B12B0682C"
+					type: "choice"
+					table_id: 8874384779334906962L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"7DAC7C51CD8BCE31"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "6D0D0A15930958E5"
+			x: 6.0d
+			y: -0.75d
+			icon: {
+				count: 1
+				id: "mekanism:crusher"
+			}
+			tasks: [
+				{
+					id: "756856B482120634"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:crusher"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "264B87216589C052"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "595337A60CC99EF8"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:enriched_carbon"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"5D37CA5736072FF3"
+			]
+		}
+		{
+			id: "11F826F4AC48C190"
+			x: 6.0d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "mekanism:upgrade_speed"
+			}
+			tasks: [
+				{
+					id: "21C80904FB4F381B"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:upgrade_speed"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "18FF69452B3B246A"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "0174F5208BF88B2D"
+					type: "item"
+					item: {
+						count: 1
+						id: "enderio:grains_of_infinity"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"5D37CA5736072FF3"
+			]
+		}
+		{
+			id: "48374507D116E4F0"
+			x: 6.0d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "mekanism:basic_tier_installer"
+			}
+			tasks: [
+				{
+					id: "3CA571A1555D66F8"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:basic_tier_installer"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "322968579F0D9B99"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "7994F875216C613C"
+					type: "item"
+					item: {
+						count: 1
+						id: "industrialforegoing:plastic"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"5D37CA5736072FF3"
+			]
+		}
+		{
+			id: "42E3EDB99E5B593D"
+			x: 8.0d
+			y: -2.25d
+			icon: {
+				count: 1
+				id: "mekanism:electrolytic_separator"
+			}
+			tasks: [
+				{
+					id: "54FA53C50AC4E3D1"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:electrolytic_separator"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "37C7BEF4FB955E1B"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "744963C36B542B7B"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:redstone"
+					}
+					count: 24
+				}
+			]
+			dependencies: [
+				"6D0D0A15930958E5"
+			]
+		}
+		{
+			id: "2841A8F2DCCB757A"
+			x: 10.0d
+			y: -3.75d
+			icon: {
+				count: 1
+				id: "mekanism:purification_chamber"
+			}
+			tasks: [
+				{
+					id: "4BD2DC2BAE8621EE"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:purification_chamber"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7D09394313F1A415"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "18B856AA7CC1A36E"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:enriched_redstone"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"42E3EDB99E5B593D"
+			]
+		}
+		{
+			id: "7BE797CD7AB3DD6F"
+			x: 12.0d
+			y: -3.75d
+			icon: {
+				count: 1
+				id: "mekanism:chemical_injection_chamber"
+			}
+			tasks: [
+				{
+					id: "5AD9941978D448ED"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:chemical_injection_chamber"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "20D208158667D058"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "1814A9B0743086EB"
+					type: "item"
+					item: {
+						count: 1
+						id: "powah:dielectric_paste"
+					}
+					count: 8
+				}
+			]
+			dependencies: [
+				"2841A8F2DCCB757A"
+			]
+		}
+		{
+			id: "43AA985E09A404E8"
+			x: 8.0d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "mekanism:digital_miner"
+			}
+			tasks: [
+				{
+					id: "6A247892543C28D8"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:digital_miner"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2010E7682C7A6290"
+					type: "xp"
+					xp: 280
+				}
+				{
+					id: "51596DBEF72EDFC4"
+					type: "choice"
+					table_id: 8874384779334906962L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"48374507D116E4F0"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "4B5B5660486B9055"
+			x: 4.0d
+			y: 6.75d
+			icon: {
+				count: 1
+				id: "mekanism:atomic_disassembler"
+			}
+			tasks: [
+				{
+					id: "550574B33391CB28"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:atomic_disassembler"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2161C5D9F9BFDA27"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "6BA854BAD7FF3DA2"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:enriched_carbon"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"7DAC7C51CD8BCE31"
+			]
+		}
+		{
+			id: "55C085B1076FAE4F"
+			x: 10.0d
+			y: -2.25d
+			icon: {
+				count: 1
+				id: "mekanism:jetpack"
+			}
+			tasks: [
+				{
+					id: "7435B5FA3EAE2E2C"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:jetpack"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "65358422D7F58987"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "7E0AA84D8B0306D0"
+					type: "item"
+					item: {
+						count: 1
+						id: "enderio:grains_of_infinity"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"42E3EDB99E5B593D"
+			]
+		}
+		{
+			id: "166A2CC05A3168F5"
+			x: 8.0d
+			y: 0.75d
+			icon: {
+				count: 1
+				id: "mekanism:cardboard_box"
+			}
+			tasks: [
+				{
+					id: "5E43504E875A871D"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:cardboard_box"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6B327869E0887D44"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "144530D307B9EE80"
+					type: "item"
+					item: {
+						count: 1
+						id: "industrialforegoing:plastic"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"6D0D0A15930958E5"
+			]
+		}
+		{
+			id: "5DE86759675D03C4"
+			x: 10.0d
+			y: -0.75d
+			icon: {
+				count: 1
+				id: "mekanism:pressurized_reaction_chamber"
+			}
+			tasks: [
+				{
+					id: "4D5ED0D3E467C828"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:pressurized_reaction_chamber"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2BE9E3F2EA53FCB8"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "2034444AE1B4E2F7"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:redstone"
+					}
+					count: 24
+				}
+			]
+			dependencies: [
+				"42E3EDB99E5B593D"
+			]
+		}
+		{
+			id: "4B5A6DD468986EC1"
+			x: 12.0d
+			y: -0.75d
+			icon: {
+				count: 1
+				id: "mekanism:hdpe_sheet"
+			}
+			tasks: [
+				{
+					id: "1D28B9B7E5400FB5"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:hdpe_sheet"
+					}
+					count: 8
+				}
+			]
+			rewards: [
+				{
+					id: "24ADE33D179EABE7"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "7323897F5B84E333"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:enriched_redstone"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"5DE86759675D03C4"
+			]
+		}
+		{
+			id: "0EFB56B82FECEADE"
+			x: 10.0d
+			y: 3.75d
+			icon: {
+				count: 1
+				id: "mekanism:quantum_entangloporter"
+			}
+			tasks: [
+				{
+					id: "0957F3730E3F1394"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:quantum_entangloporter"
+					}
+					count: 2
+				}
+			]
+			rewards: [
+				{
+					id: "60888562206FC84D"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "3FC0B6B45D9EB59F"
+					type: "item"
+					item: {
+						count: 1
+						id: "powah:dielectric_paste"
+					}
+					count: 8
+				}
+			]
+			dependencies: [
+				"43AA985E09A404E8"
+			]
+		}
+		{
+			id: "2CD9D90F6207187B"
+			x: 10.0d
+			y: 5.25d
+			icon: {
+				count: 1
+				id: "mekanism:teleporter"
+			}
+			tasks: [
+				{
+					id: "126B7EE0525DB974"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:teleporter"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "00AB105484567650"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "60425D2853CA7FA6"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:enriched_carbon"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"43AA985E09A404E8"
+			]
+		}
+		{
+			id: "2492AF07EE9AD3D2"
+			x: 14.0d
+			y: -0.75d
+			icon: {
+				count: 1
+				id: "mekanism:mekasuit_bodyarmor"
+			}
+			tasks: [
+				{
+					id: "53450D8CB0D7EC16"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:mekasuit_bodyarmor"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7091D56F11B3EF1B"
+					type: "xp"
+					xp: 280
+				}
+				{
+					id: "5BF42B05EEC38CC2"
+					type: "choice"
+					table_id: 8874384779334906962L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"4B5A6DD468986EC1"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+	]
+}

@@ -1,0 +1,317 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "pesca"
+	group: "3C06CA7592CF94C9"
+	icon: {
+		count: 1
+		id: "aquaculture:iron_fishing_rod"
+	}
+	id: "22E4EEF5EFF876D5"
+	order_index: 53
+	quest_links: [ ]
+	quests: [
+		{
+			id: "42CBBB2FCFD10415"
+			x: 0.0d
+			y: 0.5d
+			icon: {
+				count: 1
+				id: "aquaculture:iron_fishing_rod"
+			}
+			tasks: [
+				{
+					id: "62D11DBAA8481E61"
+					type: "item"
+					item: {
+						count: 1
+						id: "aquaculture:iron_fishing_rod"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "384FACC24ADCF0E0"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "73968A8EC75EE62F"
+					type: "choice"
+					table_id: 3623651113321104102L
+					exclude_from_claim_all: true
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "53D07F7D72781738"
+			x: 2.0d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "aquaculture:tackle_box"
+			}
+			tasks: [
+				{
+					id: "25B247251DE2F25C"
+					type: "item"
+					item: {
+						count: 1
+						id: "aquaculture:tackle_box"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "41D23095E6660AF2"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "0703E87CA1554ACE"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					count: 16
+				}
+			]
+			dependencies: [
+				"42CBBB2FCFD10415"
+			]
+		}
+		{
+			id: "6E3D77BE223EDE13"
+			x: 4.0d
+			y: -2.25d
+			icon: {
+				count: 1
+				id: "aquaculture:worm"
+			}
+			tasks: [
+				{
+					id: "0C5F5A9F86D9DABB"
+					type: "item"
+					item: {
+						count: 1
+						id: "aquaculture:worm"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "127E3FC1B50CA3BF"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "46F484069DE4D211"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:canvas"
+					}
+					count: 2
+				}
+			]
+			dependencies: [
+				"53D07F7D72781738"
+			]
+		}
+		{
+			id: "064BF5F330CBC579"
+			x: 4.0d
+			y: -0.75d
+			icon: {
+				count: 1
+				id: "aquaculture:double_hook"
+			}
+			tasks: [
+				{
+					id: "7FF08640E0A639B5"
+					type: "item"
+					item: {
+						count: 1
+						id: "aquaculture:double_hook"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6B9257580D9E69FE"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "53AAC2C2610CB678"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:glass"
+					}
+					count: 16
+				}
+			]
+			dependencies: [
+				"53D07F7D72781738"
+			]
+		}
+		{
+			id: "39FD892F3B7A2961"
+			x: 2.0d
+			y: 0.75d
+			icon: {
+				count: 1
+				id: "aquaculture:fish_fillet_raw"
+			}
+			tasks: [
+				{
+					id: "1F39AF15AF1B5148"
+					type: "item"
+					item: {
+						count: 1
+						id: "aquaculture:fish_fillet_raw"
+					}
+					count: 8
+				}
+			]
+			rewards: [
+				{
+					id: "305B5CB76E90DCA9"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "44557862CAF62D9C"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:apple_cider"
+					}
+					count: 2
+				}
+			]
+			dependencies: [
+				"42CBBB2FCFD10415"
+			]
+		}
+		{
+			id: "4883E18B84CAB2A2"
+			x: 2.0d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "aquaculture:tuna"
+			}
+			tasks: [
+				{
+					id: "637410E15317D57E"
+					type: "item"
+					item: {
+						count: 1
+						id: "aquaculture:tuna"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7897F5CA0E588B75"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "08ECC29BC4A7C702"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:honeycomb"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"42CBBB2FCFD10415"
+			]
+		}
+		{
+			id: "68FE4F1DD33CCD59"
+			x: 4.0d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "aquaculture:neptunium_ingot"
+			}
+			tasks: [
+				{
+					id: "1EE7EAB247458270"
+					type: "item"
+					item: {
+						count: 1
+						id: "aquaculture:neptunium_ingot"
+					}
+					count: 2
+				}
+			]
+			rewards: [
+				{
+					id: "27718623DA288199"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "72DCDBA77BB63F17"
+					type: "choice"
+					table_id: 3623651113321104102L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"4883E18B84CAB2A2"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "6B494DF04FD4C5CE"
+			x: 6.0d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "aquaculture:neptunium_chestplate"
+			}
+			tasks: [
+				{
+					id: "07240D880E1DC885"
+					type: "item"
+					item: {
+						count: 1
+						id: "aquaculture:neptunium_chestplate"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1B08769D1548A2F9"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "1F2FB75CFAA994A1"
+					type: "item"
+					item: {
+						count: 1
+						id: "cold_sweat:goat_fur"
+					}
+					count: 2
+				}
+			]
+			dependencies: [
+				"68FE4F1DD33CCD59"
+			]
+		}
+	]
+}

@@ -1,0 +1,776 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "pneumatic"
+	group: "39FAB863C9772799"
+	icon: {
+		count: 1
+		id: "pneumaticcraft:pressure_chamber_valve"
+	}
+	id: "0EE43D7262AC2DBA"
+	order_index: 16
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3DD90504D785EDB9"
+			x: 0.0d
+			y: -0.75d
+			icon: {
+				count: 1
+				id: "pneumaticcraft:ingot_iron_compressed"
+			}
+			tasks: [
+				{
+					id: "18AE7CE43AC0D5CE"
+					type: "item"
+					item: {
+						count: 1
+						id: "pneumaticcraft:ingot_iron_compressed"
+					}
+					count: 16
+				}
+			]
+			rewards: [
+				{
+					id: "29A1A935AF0B5408"
+					type: "xp"
+					xp: 280
+				}
+				{
+					id: "06AB06362CF76AA8"
+					type: "choice"
+					table_id: 8874384779334906962L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"61ACDAE11984E52C"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "68FE4E8F683975F3"
+			x: 2.0d
+			y: -0.75d
+			icon: {
+				count: 1
+				id: "pneumaticcraft:pressure_tube"
+			}
+			tasks: [
+				{
+					id: "01F89BAC83678855"
+					type: "item"
+					item: {
+						count: 1
+						id: "pneumaticcraft:pressure_tube"
+					}
+					count: 8
+				}
+			]
+			rewards: [
+				{
+					id: "0F9ADF1EFB2C0CEF"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "05D71452C4848849"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:enriched_redstone"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"3DD90504D785EDB9"
+			]
+		}
+		{
+			id: "2ACF55EB956AA9E1"
+			x: 4.0d
+			y: -0.75d
+			icon: {
+				count: 1
+				id: "pneumaticcraft:air_compressor"
+			}
+			tasks: [
+				{
+					id: "75E9C0C511B499F9"
+					type: "item"
+					item: {
+						count: 1
+						id: "pneumaticcraft:air_compressor"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "50419F069751F0EC"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "01C3AE05801A7BAE"
+					type: "item"
+					item: {
+						count: 1
+						id: "powah:dielectric_paste"
+					}
+					count: 8
+				}
+			]
+			dependencies: [
+				"68FE4E8F683975F3"
+			]
+		}
+		{
+			id: "3D53553F1507E93B"
+			x: 6.0d
+			y: -4.5d
+			icon: {
+				count: 1
+				id: "pneumaticcraft:safety_tube_module"
+			}
+			tasks: [
+				{
+					id: "7880FCA54005E379"
+					type: "item"
+					item: {
+						count: 1
+						id: "pneumaticcraft:safety_tube_module"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "53099D8959735457"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "1D4EF3120EA2D90B"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:enriched_carbon"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"2ACF55EB956AA9E1"
+			]
+		}
+		{
+			id: "1B66379B32788FAC"
+			x: 6.0d
+			y: -0.5d
+			icon: {
+				count: 1
+				id: "pneumaticcraft:pressure_chamber_wall"
+			}
+			tasks: [
+				{
+					id: "4BB00D7BC9C6DDA1"
+					type: "item"
+					item: {
+						count: 1
+						id: "pneumaticcraft:pressure_chamber_wall"
+					}
+					count: 16
+				}
+			]
+			rewards: [
+				{
+					id: "7E7DECAA5E0081D5"
+					type: "xp"
+					xp: 280
+				}
+				{
+					id: "49DC6595F2AA676C"
+					type: "choice"
+					table_id: 8874384779334906962L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"2ACF55EB956AA9E1"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "5C3EFE5351554CE2"
+			x: 6.0d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "pneumaticcraft:pneumatic_wrench"
+			}
+			tasks: [
+				{
+					id: "0DCF3522EE8FA998"
+					type: "item"
+					item: {
+						count: 1
+						id: "pneumaticcraft:pneumatic_wrench"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4AA1AB8EDF5C4322"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "33EF379B3DEAA8DC"
+					type: "item"
+					item: {
+						count: 1
+						id: "enderio:grains_of_infinity"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"2ACF55EB956AA9E1"
+			]
+		}
+		{
+			id: "3EADE3895C5AF576"
+			x: 8.0d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "pneumaticcraft:charging_station"
+			}
+			tasks: [
+				{
+					id: "1F0468DA13B7C699"
+					type: "item"
+					item: {
+						count: 1
+						id: "pneumaticcraft:charging_station"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "479B915B51B89B30"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "23202EB4E4DE5389"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:ingot_osmium"
+					}
+					count: 6
+				}
+			]
+			dependencies: [
+				"5C3EFE5351554CE2"
+			]
+		}
+		{
+			id: "77AFA565B251567A"
+			x: 8.0d
+			y: -0.5d
+			icon: {
+				count: 1
+				id: "pneumaticcraft:seismic_sensor"
+			}
+			tasks: [
+				{
+					id: "39452BC26BF8AE1C"
+					type: "item"
+					item: {
+						count: 1
+						id: "pneumaticcraft:seismic_sensor"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "09ED21D15A4F36D2"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "0D8F1AC8C6DC4989"
+					type: "item"
+					item: {
+						count: 1
+						id: "industrialforegoing:plastic"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"1B66379B32788FAC"
+			]
+		}
+		{
+			id: "0D1363901EFE51CF"
+			x: 10.0d
+			y: -0.5d
+			icon: {
+				count: 1
+				id: "pneumaticcraft:gas_lift"
+			}
+			tasks: [
+				{
+					id: "01DA3A2DEA7B1284"
+					type: "item"
+					item: {
+						count: 1
+						id: "pneumaticcraft:gas_lift"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2111AA11E8173A44"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "5478058D0A9BD5D1"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:redstone"
+					}
+					count: 24
+				}
+			]
+			dependencies: [
+				"77AFA565B251567A"
+			]
+		}
+		{
+			id: "48417CD2633175F6"
+			x: 12.0d
+			y: -0.5d
+			icon: {
+				count: 1
+				id: "pneumaticcraft:refinery"
+			}
+			tasks: [
+				{
+					id: "52FE110A4E1287EF"
+					type: "item"
+					item: {
+						count: 1
+						id: "pneumaticcraft:refinery"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "564172AC0B7926BE"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "45E154FB8F09EA9D"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:enriched_redstone"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"0D1363901EFE51CF"
+			]
+		}
+		{
+			id: "7E03185985163277"
+			x: 14.0d
+			y: -0.5d
+			icon: {
+				count: 1
+				id: "pneumaticcraft:thermopneumatic_processing_plant"
+			}
+			tasks: [
+				{
+					id: "519297E12E52B756"
+					type: "item"
+					item: {
+						count: 1
+						id: "pneumaticcraft:thermopneumatic_processing_plant"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0E57BF35A6BFA34D"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "7EEF0A2BD6FAFE1E"
+					type: "item"
+					item: {
+						count: 1
+						id: "powah:dielectric_paste"
+					}
+					count: 8
+				}
+			]
+			dependencies: [
+				"48417CD2633175F6"
+			]
+		}
+		{
+			id: "49ECC96DAEB183DA"
+			x: 16.0d
+			y: -0.5d
+			icon: {
+				count: 1
+				id: "pneumaticcraft:plastic"
+			}
+			tasks: [
+				{
+					id: "4EEFFDFC0B42F65D"
+					type: "item"
+					item: {
+						count: 1
+						id: "pneumaticcraft:plastic"
+					}
+					count: 8
+				}
+			]
+			rewards: [
+				{
+					id: "14A60B0C19802842"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "546E07EA91DADAEA"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:enriched_carbon"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"7E03185985163277"
+			]
+		}
+		{
+			id: "2545594FCB1E61E3"
+			x: 18.0d
+			y: -0.5d
+			icon: {
+				count: 1
+				id: "pneumaticcraft:printed_circuit_board"
+			}
+			tasks: [
+				{
+					id: "0F11445699C14F1C"
+					type: "item"
+					item: {
+						count: 1
+						id: "pneumaticcraft:printed_circuit_board"
+					}
+					count: 2
+				}
+			]
+			rewards: [
+				{
+					id: "12B731BFB63B70AB"
+					type: "xp"
+					xp: 280
+				}
+				{
+					id: "475A1857D1C504CC"
+					type: "choice"
+					table_id: 8874384779334906962L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"49ECC96DAEB183DA"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "6C769CF41698BCC8"
+			x: 20.0d
+			y: -2.25d
+			icon: {
+				count: 1
+				id: "pneumaticcraft:drone"
+			}
+			tasks: [
+				{
+					id: "3DF882A5C6E2A9ED"
+					type: "item"
+					item: {
+						count: 1
+						id: "pneumaticcraft:drone"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6C44B27805D1CA2F"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "3B2F61413024D8BA"
+					type: "item"
+					item: {
+						count: 1
+						id: "enderio:grains_of_infinity"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"2545594FCB1E61E3"
+			]
+		}
+		{
+			id: "58ACBB86A10B3B0E"
+			x: 22.0d
+			y: -3.0d
+			icon: {
+				count: 1
+				id: "pneumaticcraft:programmer"
+			}
+			tasks: [
+				{
+					id: "2D18DEB9A85C2D46"
+					type: "item"
+					item: {
+						count: 1
+						id: "pneumaticcraft:programmer"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4AB2D9F1F60E7CE6"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "38CC135C657101F3"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:ingot_osmium"
+					}
+					count: 6
+				}
+			]
+			dependencies: [
+				"6C769CF41698BCC8"
+			]
+		}
+		{
+			id: "00675C7D6654E2D7"
+			x: 22.0d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "pneumaticcraft:amadron_tablet"
+			}
+			tasks: [
+				{
+					id: "28EB2078A986FD94"
+					type: "item"
+					item: {
+						count: 1
+						id: "pneumaticcraft:amadron_tablet"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1FD806F19D9B79D5"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "7D36C967750B8CCD"
+					type: "item"
+					item: {
+						count: 1
+						id: "industrialforegoing:plastic"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"6C769CF41698BCC8"
+			]
+		}
+		{
+			id: "74354B8520BE50D0"
+			x: 20.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "pneumaticcraft:pneumatic_chestplate"
+			}
+			tasks: [
+				{
+					id: "7688149ECF42B43A"
+					type: "item"
+					item: {
+						count: 1
+						id: "pneumaticcraft:pneumatic_chestplate"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4402BFAB8951E7D4"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "06E23D00A2045E64"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:redstone"
+					}
+					count: 24
+				}
+			]
+			dependencies: [
+				"2545594FCB1E61E3"
+			]
+		}
+		{
+			id: "179B9C0B3E2F2826"
+			x: 20.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "pneumaticcraft:assembly_controller"
+			}
+			tasks: [
+				{
+					id: "57844FF1639B753E"
+					type: "item"
+					item: {
+						count: 1
+						id: "pneumaticcraft:assembly_controller"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6EF41880723F8383"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "68C1D29A56070149"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:enriched_redstone"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"2545594FCB1E61E3"
+			]
+		}
+		{
+			id: "20F5C759229B631F"
+			x: 0.0d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "appliedpneumatics:me_pressure_interface_block"
+			}
+			tasks: [
+				{
+					id: "4805529A7D8CE20B"
+					type: "item"
+					item: {
+						count: 1
+						id: "appliedpneumatics:me_pressure_interface_block"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1EA6E04E400689A3"
+					type: "xp"
+					xp: 340
+				}
+				{
+					id: "274F6519145EC0C8"
+					type: "choice"
+					table_id: 8177843876078299619L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"163AA28FAC53B7ED"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "178309A8B7E380FE"
+			x: 2.0d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "appliedpneumatics:me_amadron_process_station"
+			}
+			tasks: [
+				{
+					id: "5DC4DD4D28658380"
+					type: "item"
+					item: {
+						count: 1
+						id: "appliedpneumatics:me_amadron_process_station"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "64B516B807658908"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "529638C2DF88A6CF"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:enriched_redstone"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"20F5C759229B631F"
+			]
+		}
+	]
+}

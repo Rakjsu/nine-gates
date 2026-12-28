@@ -1,0 +1,471 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mekgeradores"
+	group: "39FAB863C9772799"
+	icon: {
+		count: 1
+		id: "mekanismgenerators:wind_generator"
+	}
+	id: "05878A3B7B41FB1E"
+	order_index: 15
+	quest_links: [ ]
+	quests: [
+		{
+			id: "44392F9BCE37855C"
+			x: 0.0d
+			y: -1.0d
+			icon: {
+				count: 1
+				id: "mekanismgenerators:heat_generator"
+			}
+			tasks: [
+				{
+					id: "21F9D5975B66B6C5"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanismgenerators:heat_generator"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "68650272DBC7A426"
+					type: "xp"
+					xp: 280
+				}
+				{
+					id: "78BEEFB2D69E8F95"
+					type: "choice"
+					table_id: 8874384779334906962L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"61ACDAE11984E52C"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "5719445CED375528"
+			x: 2.0d
+			y: -3.0d
+			icon: {
+				count: 1
+				id: "mekanismgenerators:wind_generator"
+			}
+			tasks: [
+				{
+					id: "512BDF86DB5DE1FE"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanismgenerators:wind_generator"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0C5E7F90AC9A69C5"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "73EE380C0DB2F486"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:redstone"
+					}
+					count: 24
+				}
+			]
+			dependencies: [
+				"44392F9BCE37855C"
+			]
+		}
+		{
+			id: "729C44FDA4288991"
+			x: 2.0d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "mekanismgenerators:solar_generator"
+			}
+			tasks: [
+				{
+					id: "0238A786B5B6D92D"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanismgenerators:solar_generator"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "409012DE41793DD3"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "1DAD092C3B49DFA2"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:enriched_redstone"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"44392F9BCE37855C"
+			]
+		}
+		{
+			id: "202F303CA646FD8A"
+			x: 4.0d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "mekanismgenerators:advanced_solar_generator"
+			}
+			tasks: [
+				{
+					id: "7C8E3443BF8BFA46"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanismgenerators:advanced_solar_generator"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "321A175D002E6488"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "29937A9BB12BDF18"
+					type: "item"
+					item: {
+						count: 1
+						id: "powah:dielectric_paste"
+					}
+					count: 8
+				}
+			]
+			dependencies: [
+				"729C44FDA4288991"
+			]
+		}
+		{
+			id: "35EA33B94611492E"
+			x: 2.0d
+			y: 1.0d
+			icon: {
+				count: 1
+				id: "mekanismgenerators:bio_generator"
+			}
+			tasks: [
+				{
+					id: "64006AB4E4BF990E"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanismgenerators:bio_generator"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6B7C6F195E8A3DE5"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "7CD5E89247190EE8"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:enriched_carbon"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"44392F9BCE37855C"
+			]
+		}
+		{
+			id: "0024CE79E3D79CDD"
+			x: 4.0d
+			y: 1.0d
+			icon: {
+				count: 1
+				id: "mekanismgenerators:gas_burning_generator"
+			}
+			tasks: [
+				{
+					id: "309A71790B8B445A"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanismgenerators:gas_burning_generator"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "423D813E99B97B7A"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "2551056A64C66AA6"
+					type: "item"
+					item: {
+						count: 1
+						id: "enderio:grains_of_infinity"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"35EA33B94611492E"
+			]
+		}
+		{
+			id: "736E40DF8DEB191B"
+			x: 6.0d
+			y: 1.0d
+			icon: {
+				count: 1
+				id: "mekanismgenerators:turbine_casing"
+			}
+			tasks: [
+				{
+					id: "50E7FCFFBB6FC2BB"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanismgenerators:turbine_casing"
+					}
+					count: 32
+				}
+			]
+			rewards: [
+				{
+					id: "16326BFBBB593A51"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "342416C0A7F89207"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:ingot_osmium"
+					}
+					count: 6
+				}
+			]
+			dependencies: [
+				"0024CE79E3D79CDD"
+			]
+		}
+		{
+			id: "1BEEAE4EE9BA500B"
+			x: 8.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "mekanismgenerators:turbine_rotor"
+			}
+			tasks: [
+				{
+					id: "0E4C7F9027D06D40"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanismgenerators:turbine_rotor"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "0EACDD5D027964D1"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "31AA3F5BA2E1D080"
+					type: "item"
+					item: {
+						count: 1
+						id: "industrialforegoing:plastic"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"736E40DF8DEB191B"
+			]
+		}
+		{
+			id: "3A1D78BA650E13A0"
+			x: 8.0d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "mekanismgenerators:fission_reactor_casing"
+			}
+			tasks: [
+				{
+					id: "104FDCA5A5C8BC04"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanismgenerators:fission_reactor_casing"
+					}
+					count: 32
+				}
+			]
+			rewards: [
+				{
+					id: "1B711BD2AE2C12EE"
+					type: "xp"
+					xp: 280
+				}
+				{
+					id: "09D1CA52AFDAFE92"
+					type: "choice"
+					table_id: 8874384779334906962L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"736E40DF8DEB191B"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "5B1BC86CE64830C0"
+			x: 10.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "mekanismgenerators:fission_reactor_logic_adapter"
+			}
+			tasks: [
+				{
+					id: "34D4F46476A92B7D"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanismgenerators:fission_reactor_logic_adapter"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7B33F12F9A747821"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "75FBB375309841FB"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:redstone"
+					}
+					count: 24
+				}
+			]
+			dependencies: [
+				"3A1D78BA650E13A0"
+			]
+		}
+		{
+			id: "41343FF1BD6BEDDE"
+			x: 10.0d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "mekanismgenerators:hohlraum"
+			}
+			tasks: [
+				{
+					id: "1EE45E864135998C"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanismgenerators:hohlraum"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1479F5B24DE46D97"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "1CDB9CBA8C479D67"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:enriched_redstone"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"3A1D78BA650E13A0"
+			]
+		}
+		{
+			id: "2FF52B27BD38F6C8"
+			x: 12.0d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "mekanismgenerators:fusion_reactor_controller"
+			}
+			tasks: [
+				{
+					id: "1AB1CC16D651D998"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanismgenerators:fusion_reactor_controller"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6DFC19375D2CD391"
+					type: "xp"
+					xp: 280
+				}
+				{
+					id: "15A6571A3EAC377D"
+					type: "choice"
+					table_id: 8874384779334906962L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"41343FF1BD6BEDDE"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+	]
+}

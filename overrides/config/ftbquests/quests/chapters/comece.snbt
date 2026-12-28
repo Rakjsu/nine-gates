@@ -1,0 +1,265 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "comece"
+	group: ""
+	icon: {
+		count: 1
+		id: "ftbquests:book"
+	}
+	id: "0DCF4AFAD5186EC9"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "740EBC6474925366"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "ninegates:twilight_seal"
+			}
+			tasks: [
+				{
+					id: "09BEB8ED87D02C52"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "6FA8760A827F3230"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "71E4D408751DF256"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:arrow"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "1F9757DE1B6A3C5C"
+			x: 2.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "minecraft:iron_bars"
+			}
+			tasks: [
+				{
+					id: "05FCE16B52C62109"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "099EB8B93E8D257A"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "3A174C5246CE234B"
+					type: "item"
+					item: {
+						count: 1
+						id: "waystones:return_scroll"
+					}
+				}
+			]
+			dependencies: [
+				"740EBC6474925366"
+			]
+		}
+		{
+			id: "0353683FCE4E8DCF"
+			x: 2.0d
+			y: -2.0d
+			icon: {
+				count: 1
+				id: "ftbquests:book"
+			}
+			tasks: [
+				{
+					id: "01F395583D1E613E"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "46629A822C1FD19C"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "18D963F07FE400DE"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:vegetable_soup"
+					}
+					count: 2
+				}
+			]
+			dependencies: [
+				"740EBC6474925366"
+			]
+		}
+		{
+			id: "5D31E8DC0EE471C6"
+			x: 4.0d
+			y: -1.0d
+			icon: {
+				count: 1
+				id: "minecraft:golden_apple"
+			}
+			tasks: [
+				{
+					id: "79DBE143AFE16F23"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5A4E39F24F06E153"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "12DF90F45C99473B"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"1F9757DE1B6A3C5C"
+			]
+		}
+		{
+			id: "7A73886BDA6E18A2"
+			x: 4.0d
+			y: 1.0d
+			icon: {
+				count: 1
+				id: "farmersdelight:cooking_pot"
+			}
+			tasks: [
+				{
+					id: "32FC79A0C170F9C9"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:cooking_pot"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1EFC6CFB015140DF"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "38B50C5CEFE2AA5C"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					count: 16
+				}
+			]
+			dependencies: [
+				"1F9757DE1B6A3C5C"
+			]
+		}
+		{
+			id: "676E15C406BE9343"
+			x: 2.0d
+			y: 2.0d
+			icon: {
+				count: 1
+				id: "thirst:terracotta_water_bowl"
+			}
+			tasks: [
+				{
+					id: "45EF90ED3AD21EA3"
+					type: "item"
+					item: {
+						count: 1
+						id: "thirst:terracotta_water_bowl"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "598C98611D442C03"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "37ADC2B7C586564E"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					count: 6
+				}
+			]
+			dependencies: [
+				"740EBC6474925366"
+			]
+		}
+		{
+			id: "3404AD2FED2AC381"
+			x: 0.0d
+			y: 2.0d
+			icon: {
+				count: 1
+				id: "cold_sweat:thermometer"
+			}
+			tasks: [
+				{
+					id: "2E8639E1B07B9551"
+					type: "item"
+					item: {
+						count: 1
+						id: "cold_sweat:thermometer"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "79BEE9E65F4E5613"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "1E8689CA5D069BF2"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:arrow"
+					}
+					count: 16
+				}
+			]
+			dependencies: [
+				"740EBC6474925366"
+			]
+		}
+	]
+}

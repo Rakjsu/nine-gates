@@ -1,0 +1,13 @@
+{
+  "tier": "mysticalagriculture:4",
+  "type": "mysticalagriculture:resource",
+  "ingredient": {
+    "item": "eternal_starlight:deepsilver_ingot"
+  },
+  "color": "#66699A",
+  "textures": {
+    "flower": "mysticalagriculture:block/flower_ingot",
+    "essence": "mysticalagriculture:item/essence_ingot",
+    "seeds": "mysticalagriculture:item/mystical_seeds"
+  }
+}

@@ -1,0 +1,317 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "encantar"
+	group: "3170999D2AD2D7FA"
+	icon: {
+		count: 1
+		id: "apothic_enchanting:hellshelf"
+	}
+	id: "669C24881522EE86"
+	order_index: 32
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7A95191326A2B384"
+			x: 0.0d
+			y: -0.75d
+			icon: {
+				count: 1
+				id: "minecraft:enchanting_table"
+			}
+			tasks: [
+				{
+					id: "5E8A681DBE130E25"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "518090361458A4FB"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "02B0D42B24003B8D"
+					type: "choice"
+					table_id: 3623651113321104102L
+					exclude_from_claim_all: true
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "7814DD1F18CDF42B"
+			x: 2.0d
+			y: -2.25d
+			icon: {
+				count: 1
+				id: "apothic_enchanting:stoneshelf"
+			}
+			tasks: [
+				{
+					id: "3E19AC3AA49EA2AA"
+					type: "item"
+					item: {
+						count: 1
+						id: "apothic_enchanting:stoneshelf"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7556AB32CFED3842"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "03CE8DC1C20CC483"
+					type: "item"
+					item: {
+						count: 1
+						id: "ars_nouveau:air_essence"
+					}
+				}
+			]
+			dependencies: [
+				"7A95191326A2B384"
+				"737B5706866AFACF"
+			]
+		}
+		{
+			id: "3D54DC15976C6637"
+			x: 2.0d
+			y: 0.75d
+			icon: {
+				count: 1
+				id: "apothic_enchanting:hellshelf"
+			}
+			tasks: [
+				{
+					id: "7E7BB1EC78BFA78A"
+					type: "item"
+					item: {
+						count: 1
+						id: "apothic_enchanting:hellshelf"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "2B32FAF8277FE5FD"
+					type: "xp"
+					xp: 220
+				}
+				{
+					id: "46C451277DD14E40"
+					type: "choice"
+					table_id: 164152651572666034L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"7A95191326A2B384"
+				"164069148918A3AE"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "16B7C3ED9C074E8F"
+			x: 4.0d
+			y: -0.75d
+			icon: {
+				count: 1
+				id: "apothic_enchanting:seashelf"
+			}
+			tasks: [
+				{
+					id: "7CCCA89C52D06D36"
+					type: "item"
+					item: {
+						count: 1
+						id: "apothic_enchanting:seashelf"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "6F398442E6F1C0D0"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "1D7AC24C35F8C2A3"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:lapis_lazuli"
+					}
+					count: 16
+				}
+			]
+			dependencies: [
+				"3D54DC15976C6637"
+			]
+		}
+		{
+			id: "64C363AAFF81CB56"
+			x: 6.0d
+			y: 0.75d
+			icon: {
+				count: 1
+				id: "apothic_enchanting:library"
+			}
+			tasks: [
+				{
+					id: "6F9405388C56C940"
+					type: "item"
+					item: {
+						count: 1
+						id: "apothic_enchanting:library"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3ABE8D250C14C56D"
+					type: "xp"
+					xp: 220
+				}
+				{
+					id: "18C9185D81868409"
+					type: "choice"
+					table_id: 164152651572666034L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"3D54DC15976C6637"
+				"16B7C3ED9C074E8F"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "3ED2C11481C3CF48"
+			x: 4.0d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "apothic_enchanting:deepshelf"
+			}
+			tasks: [
+				{
+					id: "1F0E4EDA1C5F2470"
+					type: "item"
+					item: {
+						count: 1
+						id: "apothic_enchanting:deepshelf"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "208BFC290AC0BA98"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "2CF3D9B96A4DD6F8"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					count: 8
+				}
+			]
+			dependencies: [
+				"3D54DC15976C6637"
+				"61ACDAE11984E52C"
+			]
+		}
+		{
+			id: "1AB86F6857047F41"
+			x: 6.0d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "apothic_enchanting:echoing_sculkshelf"
+			}
+			tasks: [
+				{
+					id: "1C81F79C0BA71C4D"
+					type: "item"
+					item: {
+						count: 1
+						id: "apothic_enchanting:echoing_sculkshelf"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "5DCDDDAB35F24265"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "2D34B0247FBA56DB"
+					type: "choice"
+					table_id: 2038418549916010121L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"3ED2C11481C3CF48"
+				"1B04BA1C1D3CC56D"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "63ACDDDAEE53A9E0"
+			x: 8.0d
+			y: 2.25d
+			icon: {
+				count: 1
+				id: "apothic_enchanting:draconic_endshelf"
+			}
+			tasks: [
+				{
+					id: "48369357A0A8EDDA"
+					type: "item"
+					item: {
+						count: 1
+						id: "apothic_enchanting:draconic_endshelf"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "7269D039AFC934E3"
+					type: "xp"
+					xp: 460
+				}
+				{
+					id: "6A70B385B385DB16"
+					type: "choice"
+					table_id: 4109344386741439436L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"1AB86F6857047F41"
+				"0635D2F3981013D8"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+	]
+}

@@ -1,0 +1,586 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "crepusculo"
+	group: ""
+	icon: {
+		count: 1
+		id: "ninegates:twilight_core"
+	}
+	id: "6B71AFA27C389D7D"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "31BA51CB4C3DEB47"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			tasks: [
+				{
+					id: "0686C31FC6B61064"
+					type: "dimension"
+					dimension: "twilightforest:twilight_forest"
+				}
+			]
+			rewards: [
+				{
+					id: "6FBE291B01553782"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "41A8C95A4757BF6F"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:arrow"
+					}
+					count: 24
+				}
+			]
+			dependencies: [
+				"737B5706866AFACF"
+			]
+		}
+		{
+			id: "48E6F07FB2C8463F"
+			x: 2.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "twilightforest:ironwood_ingot"
+			}
+			tasks: [
+				{
+					id: "0119FAACAFCA2CB9"
+					type: "item"
+					item: {
+						count: 1
+						id: "twilightforest:ironwood_ingot"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "24A99A263B619A34"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "43F0471C092D551B"
+					type: "item"
+					item: {
+						count: 1
+						id: "waystones:return_scroll"
+					}
+				}
+			]
+			dependencies: [
+				"31BA51CB4C3DEB47"
+			]
+		}
+		{
+			id: "15233D2C010BFD45"
+			x: 2.0d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "twilightforest:naga_trophy"
+			}
+			tasks: [
+				{
+					id: "1D91DAB20ADCD30B"
+					type: "item"
+					item: {
+						count: 1
+						id: "twilightforest:naga_scale"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "58C9621636C892AB"
+					type: "xp"
+					xp: 160
+				}
+				{
+					id: "019904BC4B0C65AE"
+					type: "choice"
+					table_id: 7307028944602379412L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"31BA51CB4C3DEB47"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "24BF39CBBF9E0722"
+			x: 4.5d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "ninegates:twilight_core"
+			}
+			tasks: [
+				{
+					id: "140EB8EDC9E16D71"
+					type: "item"
+					item: {
+						count: 1
+						id: "ninegates:twilight_core"
+					}
+					count: 2
+				}
+			]
+			rewards: [
+				{
+					id: "75469BC4DE4321C9"
+					type: "xp"
+					xp: 160
+				}
+				{
+					id: "602FF59FC4F487C3"
+					type: "choice"
+					table_id: 7307028944602379412L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"48E6F07FB2C8463F"
+				"15233D2C010BFD45"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "5E2257CE1AABBF41"
+			x: 6.5d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "create:blaze_burner"
+			}
+			tasks: [
+				{
+					id: "73E2E3514793E33E"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:blaze_burner"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7DDF857CA35FBF50"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "28376DB8B82FE56D"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"24BF39CBBF9E0722"
+			]
+		}
+		{
+			id: "519364198BC5E1CD"
+			x: 8.5d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "create:brass_ingot"
+			}
+			tasks: [
+				{
+					id: "7DDDEDE789A9A673"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:brass_ingot"
+					}
+					count: 16
+				}
+			]
+			rewards: [
+				{
+					id: "0DE254F0807F65E5"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "6D6D9CCAA4F9CF41"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:beef_stew"
+					}
+					count: 2
+				}
+			]
+			dependencies: [
+				"5E2257CE1AABBF41"
+			]
+		}
+		{
+			id: "43E5C45F12AFF5E9"
+			x: 8.5d
+			y: 3.5d
+			icon: {
+				count: 1
+				id: "minecraft:quartz"
+			}
+			tasks: [
+				{
+					id: "27C344594626EE19"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:quartz"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "67CE1E303D719E5A"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "343F676148152E7C"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:glowstone_dust"
+					}
+					count: 6
+				}
+			]
+			dependencies: [
+				"5E2257CE1AABBF41"
+			]
+		}
+		{
+			id: "48893E90B4498EC7"
+			x: 10.5d
+			y: 2.5d
+			icon: {
+				count: 1
+				id: "create:deployer"
+			}
+			tasks: [
+				{
+					id: "3879D3F35982D7D2"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:deployer"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7B4D02239DB241AE"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "668A1BD8762EA301"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:golden_carrot"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"519364198BC5E1CD"
+				"43E5C45F12AFF5E9"
+			]
+		}
+		{
+			id: "79E425FD009131B4"
+			x: 12.5d
+			y: 2.5d
+			icon: {
+				count: 1
+				id: "create:precision_mechanism"
+			}
+			tasks: [
+				{
+					id: "20ABC217F2DBA242"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:precision_mechanism"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "42D34F76DEDFE17A"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "1D373879037F7BCB"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:arrow"
+					}
+					count: 24
+				}
+			]
+			dependencies: [
+				"48893E90B4498EC7"
+			]
+		}
+		{
+			id: "59675E8391DD2E7D"
+			x: 6.5d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "ars_nouveau:apprentice_spell_book"
+			}
+			tasks: [
+				{
+					id: "38A722EABE6F7795"
+					type: "item"
+					item: {
+						count: 1
+						id: "ars_nouveau:apprentice_spell_book"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7DE9B595DB96CFB2"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "5C1496505A38D742"
+					type: "item"
+					item: {
+						count: 1
+						id: "waystones:return_scroll"
+					}
+				}
+			]
+			dependencies: [
+				"24BF39CBBF9E0722"
+			]
+		}
+		{
+			id: "44E83F633493B31E"
+			x: 8.5d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "ars_nouveau:manipulation_essence"
+			}
+			tasks: [
+				{
+					id: "5271D5E3A240CA3E"
+					type: "item"
+					item: {
+						count: 1
+						id: "ars_nouveau:manipulation_essence"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "6B249FAE30896ED2"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "35DC69CD712627C7"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"59675E8391DD2E7D"
+			]
+		}
+		{
+			id: "68CCC8F7692323F0"
+			x: 4.5d
+			y: -4.0d
+			icon: {
+				count: 1
+				id: "twilightforest:lich_trophy"
+			}
+			tasks: [
+				{
+					id: "491AE2BDF74C1A28"
+					type: "item"
+					item: {
+						count: 1
+						id: "twilightforest:lich_trophy"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "21326B125583BBFA"
+					type: "xp"
+					xp: 160
+				}
+				{
+					id: "1B63B02C19CAFE2A"
+					type: "choice"
+					table_id: 7307028944602379412L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"15233D2C010BFD45"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "1E325BA38FAFBFFE"
+			x: 7.0d
+			y: -4.0d
+			icon: {
+				count: 1
+				id: "twilightforest:minoshroom_trophy"
+			}
+			tasks: [
+				{
+					id: "610D68F08010C4D1"
+					type: "item"
+					item: {
+						count: 1
+						id: "twilightforest:minoshroom_trophy"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "182C873169B882B6"
+					type: "xp"
+					xp: 160
+				}
+				{
+					id: "1FC1209707277C6B"
+					type: "choice"
+					table_id: 7307028944602379412L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"68CCC8F7692323F0"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "43F89C3B7151D857"
+			x: 10.0d
+			y: -4.0d
+			icon: {
+				count: 1
+				id: "twilightforest:hydra_trophy"
+			}
+			tasks: [
+				{
+					id: "611246C5CE749E51"
+					type: "item"
+					item: {
+						count: 1
+						id: "twilightforest:hydra_trophy"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "280A5661FB9BEFB1"
+					type: "xp"
+					xp: 160
+				}
+				{
+					id: "081DB60B75D83EF1"
+					type: "choice"
+					table_id: 7307028944602379412L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"1E325BA38FAFBFFE"
+				"59675E8391DD2E7D"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "164069148918A3AE"
+			x: 14.5d
+			y: -1.0d
+			icon: {
+				count: 1
+				id: "ninegates:nether_seal"
+			}
+			tasks: [
+				{
+					id: "24A00D21B0337608"
+					type: "item"
+					item: {
+						count: 1
+						id: "ninegates:nether_seal"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "28BE004009E9FDA0"
+					type: "xp"
+					xp: 160
+				}
+				{
+					id: "458DA52022071909"
+					type: "choice"
+					table_id: 7307028944602379412L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"43F89C3B7151D857"
+				"79E425FD009131B4"
+				"44E83F633493B31E"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+	]
+}

@@ -1,0 +1,779 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "create"
+	group: "39FAB863C9772799"
+	icon: {
+		count: 1
+		id: "create:cogwheel"
+	}
+	id: "2D84889B9414629B"
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			id: "58639776B847F528"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "create:andesite_alloy"
+			}
+			tasks: [
+				{
+					id: "2F7AA9591988CFC3"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:andesite_alloy"
+					}
+					count: 32
+				}
+			]
+			rewards: [
+				{
+					id: "2F1C0E49FD3CB3A0"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "16C628E79CCD6FD0"
+					type: "choice"
+					table_id: 3623651113321104102L
+					exclude_from_claim_all: true
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "02F9F82FD2048165"
+			x: 2.0d
+			y: -8.25d
+			icon: {
+				count: 1
+				id: "create:goggles"
+			}
+			tasks: [
+				{
+					id: "6CFB5E0A613A64C8"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:goggles"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "079D40E354EF6CE9"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "709090CD1FF07643"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:iron_sheet"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"58639776B847F528"
+			]
+		}
+		{
+			id: "522F35AD29CE1EF9"
+			x: 2.0d
+			y: -6.0d
+			icon: {
+				count: 1
+				id: "create:wrench"
+			}
+			tasks: [
+				{
+					id: "6828CA97DB4D7B80"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:wrench"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "33B164F64EA3229C"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "71B44A14FFA187B4"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:copper_ingot"
+					}
+					count: 8
+				}
+			]
+			dependencies: [
+				"58639776B847F528"
+			]
+		}
+		{
+			id: "1631C3C6E9EB5FFA"
+			x: 2.0d
+			y: -4.5d
+			icon: {
+				count: 1
+				id: "create:windmill_bearing"
+			}
+			tasks: [
+				{
+					id: "2DB2CA9FAC703557"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:windmill_bearing"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2577E60D8A2BCB9C"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "2D10CBA7E4639C06"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:fluid_pipe"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"58639776B847F528"
+			]
+		}
+		{
+			id: "0A485574B2241AB8"
+			x: 2.0d
+			y: -2.25d
+			icon: {
+				count: 1
+				id: "create:belt_connector"
+			}
+			tasks: [
+				{
+					id: "34EBBD620C4DA27A"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:belt_connector"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "38C5E2F7CA1FE7DB"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "48BB77753604BCFE"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:coal"
+					}
+					count: 12
+				}
+			]
+			dependencies: [
+				"58639776B847F528"
+			]
+		}
+		{
+			id: "37F904BDE9904E84"
+			x: 4.0d
+			y: -3.0d
+			icon: {
+				count: 1
+				id: "create:andesite_funnel"
+			}
+			tasks: [
+				{
+					id: "3DBEBE6E5457A710"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:andesite_funnel"
+					}
+					count: 2
+				}
+			]
+			rewards: [
+				{
+					id: "320D8F95C23D2B99"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "1B1E895512196525"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:shaft"
+					}
+					count: 8
+				}
+			]
+			dependencies: [
+				"0A485574B2241AB8"
+			]
+		}
+		{
+			id: "470BDE88CC40808C"
+			x: 2.0d
+			y: 2.0d
+			icon: {
+				count: 1
+				id: "create:millstone"
+			}
+			tasks: [
+				{
+					id: "7E937CB44F4553D1"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:millstone"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6CE216043F66DB20"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "7CF530FA3E6649F0"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:redstone"
+					}
+					count: 8
+				}
+			]
+			dependencies: [
+				"58639776B847F528"
+			]
+		}
+		{
+			id: "0798DAC0CFACC826"
+			x: 4.0d
+			y: 2.0d
+			icon: {
+				count: 1
+				id: "create:encased_fan"
+			}
+			tasks: [
+				{
+					id: "7215878E025C87C7"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:encased_fan"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0492A2F6C542333A"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "473D6E46E4EE56EC"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:cogwheel"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"470BDE88CC40808C"
+			]
+		}
+		{
+			id: "70BF19FCD2421DB2"
+			x: 2.0d
+			y: 8.25d
+			icon: {
+				count: 1
+				id: "create:mechanical_saw"
+			}
+			tasks: [
+				{
+					id: "00F60F76C73954DD"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:mechanical_saw"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "03AFD4E257979893"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "6DC4E52239687186"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"58639776B847F528"
+			]
+		}
+		{
+			id: "01EFBB240EC91C83"
+			x: 4.0d
+			y: 7.5d
+			icon: {
+				count: 1
+				id: "create:mechanical_harvester"
+			}
+			tasks: [
+				{
+					id: "52E3BB3C27F5A857"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:mechanical_harvester"
+					}
+					count: 3
+				}
+			]
+			rewards: [
+				{
+					id: "530B5295914318FA"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "0E11EEF58FB8E53D"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:iron_sheet"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"70BF19FCD2421DB2"
+			]
+		}
+		{
+			id: "63B4AAB1D68F1048"
+			x: 4.0d
+			y: 9.0d
+			icon: {
+				count: 1
+				id: "create:mechanical_drill"
+			}
+			tasks: [
+				{
+					id: "19ACA1A9D0E5CCAC"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:mechanical_drill"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7F74A8196D6111CE"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "01CABBA5B745BB64"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:copper_ingot"
+					}
+					count: 8
+				}
+			]
+			dependencies: [
+				"70BF19FCD2421DB2"
+			]
+		}
+		{
+			id: "600EE987D349A7CC"
+			x: 4.0d
+			y: -9.0d
+			icon: {
+				count: 1
+				id: "create:schematicannon"
+			}
+			tasks: [
+				{
+					id: "71D5C3441F13E677"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:schematicannon"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4704BFA7DE13F7EF"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "379942B65CE6E767"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:fluid_pipe"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"02F9F82FD2048165"
+			]
+		}
+		{
+			id: "00442818BD0C9CC8"
+			x: 6.0d
+			y: 0.0d
+			icon: {
+				count: 1
+				id: "create:steam_engine"
+			}
+			tasks: [
+				{
+					id: "5C1B453004EA2F94"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:steam_engine"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "75914A5116A35646"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "43F290D488B54ABE"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:coal"
+					}
+					count: 12
+				}
+			]
+			dependencies: [
+				"0798DAC0CFACC826"
+			]
+		}
+		{
+			id: "24025DD2DE647FF3"
+			x: 4.0d
+			y: -7.5d
+			icon: {
+				count: 1
+				id: "create:copper_backtank"
+			}
+			tasks: [
+				{
+					id: "6E46CB2697FC4AD6"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:copper_backtank"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "34963CCE7DCF2418"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "380042B031BBD501"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:shaft"
+					}
+					count: 8
+				}
+			]
+			dependencies: [
+				"02F9F82FD2048165"
+			]
+		}
+		{
+			id: "3AD3B37B44405EF7"
+			x: 6.0d
+			y: 3.75d
+			icon: {
+				count: 1
+				id: "create:brass_casing"
+			}
+			tasks: [
+				{
+					id: "38F78037F9687866"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:brass_casing"
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "6932A8B927208F0A"
+					type: "xp"
+					xp: 160
+				}
+				{
+					id: "3146C9667ED5E6C8"
+					type: "choice"
+					table_id: 7307028944602379412L
+					exclude_from_claim_all: true
+				}
+			]
+			dependencies: [
+				"0798DAC0CFACC826"
+				"0A485574B2241AB8"
+				"737B5706866AFACF"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "6C26D2C16F45BA9E"
+			x: 8.0d
+			y: 1.5d
+			icon: {
+				count: 1
+				id: "create:crushing_wheel"
+			}
+			tasks: [
+				{
+					id: "7DCFEC8DEA1D739A"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:crushing_wheel"
+					}
+					count: 2
+				}
+			]
+			rewards: [
+				{
+					id: "254E02B2AD094E3E"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "64B3FBB4B34B1A9A"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:electron_tube"
+					}
+					count: 2
+				}
+			]
+			dependencies: [
+				"3AD3B37B44405EF7"
+			]
+		}
+		{
+			id: "0C68C9B9BFFC2C2C"
+			x: 8.0d
+			y: 3.0d
+			icon: {
+				count: 1
+				id: "create:mechanical_crafter"
+			}
+			tasks: [
+				{
+					id: "320C1A6040A8B898"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:mechanical_crafter"
+					}
+					count: 9
+				}
+			]
+			rewards: [
+				{
+					id: "46D21CDB4D3C1569"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "2B290F789CF13EC2"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					count: 4
+				}
+			]
+			dependencies: [
+				"3AD3B37B44405EF7"
+			]
+		}
+		{
+			id: "2DA44035C4829149"
+			x: 8.0d
+			y: 4.5d
+			icon: {
+				count: 1
+				id: "create:mechanical_arm"
+			}
+			tasks: [
+				{
+					id: "6ADE58A1D5F3A127"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:mechanical_arm"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "086523A136B1DD9C"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "6B6BF6E3D47F632D"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:golden_sheet"
+					}
+					count: 2
+				}
+			]
+			dependencies: [
+				"3AD3B37B44405EF7"
+			]
+		}
+		{
+			id: "76D0C41CC56A5188"
+			x: 8.0d
+			y: 6.0d
+			icon: {
+				count: 1
+				id: "create:track"
+			}
+			tasks: [
+				{
+					id: "3D1694762DE260DC"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:track"
+					}
+					count: 32
+				}
+			]
+			rewards: [
+				{
+					id: "6AB0358C6A0B864D"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "7048705492E1C257"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:redstone"
+					}
+					count: 12
+				}
+			]
+			dependencies: [
+				"3AD3B37B44405EF7"
+			]
+		}
+		{
+			id: "5246EEF10804AAE8"
+			x: 4.0d
+			y: -1.5d
+			icon: {
+				count: 1
+				id: "create:stock_ticker"
+			}
+			tasks: [
+				{
+					id: "58B2C01D01220862"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:stock_ticker"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7EFDE2A0E258F88B"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "096E5AF53A83151C"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:redstone"
+					}
+					count: 8
+				}
+			]
+			dependencies: [
+				"0A485574B2241AB8"
+			]
+		}
+	]
+}
