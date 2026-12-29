@@ -1,6 +1,6 @@
 # Mods
 
-Nine Gates 0.11.0 downloads these 240 mods from CurseForge. None of their files are stored here. All mods belong to their authors.
+Nine Gates 0.11.1 downloads these 240 mods from CurseForge. None of their files are stored here. All mods belong to their authors.
 
 | Mod | File |
 |---|---|
