@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.11.0
+
+- **New map:** Binnacle replaces FTB Chunks. Minimap, world map, cave maps, waypoints you can share, and protected land on servers. The map you explored and the land you claimed with FTB Chunks do not carry over.
+- **Lighter:** Unburden replaces six performance mods and fixes a freeze on “Saving worlds”.
+- Your world, items and quests stay as they are. Back up your world before updating.
+
 ## 0.10.4
 
 First public version.

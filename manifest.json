@@ -12,7 +12,7 @@
   "manifestType": "minecraftModpack",
   "manifestVersion": 1,
   "name": "Nine Gates",
-  "version": "0.10.4",
+  "version": "0.11.0",
   "author": "Rakjsu",
   "files": [
     {
@@ -166,6 +166,11 @@
       "required": true
     },
     {
+      "projectID": 1913167,
+      "fileID": 10692658,
+      "required": true
+    },
+    {
       "projectID": 228525,
       "fileID": 7606240,
       "required": true
@@ -188,11 +193,6 @@
     {
       "projectID": 348521,
       "fileID": 5729127,
-      "required": true
-    },
-    {
-      "projectID": 256717,
-      "fileID": 5623731,
       "required": true
     },
     {
@@ -386,11 +386,6 @@
       "required": true
     },
     {
-      "projectID": 448233,
-      "fileID": 9594031,
-      "required": true
-    },
-    {
       "projectID": 1080592,
       "fileID": 8931080,
       "required": true
@@ -446,26 +441,6 @@
       "required": true
     },
     {
-      "projectID": 299540,
-      "fileID": 6751551,
-      "required": true
-    },
-    {
-      "projectID": 475117,
-      "fileID": 7527945,
-      "required": true
-    },
-    {
-      "projectID": 288885,
-      "fileID": 6751534,
-      "required": true
-    },
-    {
-      "projectID": 429235,
-      "fileID": 7524151,
-      "required": true
-    },
-    {
       "projectID": 431430,
       "fileID": 7413025,
       "required": true
@@ -483,11 +458,6 @@
     {
       "projectID": 441647,
       "fileID": 9137677,
-      "required": true
-    },
-    {
-      "projectID": 314906,
-      "fileID": 9594476,
       "required": true
     },
     {
@@ -1173,6 +1143,11 @@
     {
       "projectID": 227639,
       "fileID": 7797302,
+      "required": true
+    },
+    {
+      "projectID": 1911958,
+      "fileID": 10701159,
       "required": true
     },
     {
