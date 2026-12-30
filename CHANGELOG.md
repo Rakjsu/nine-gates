@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.11.2
+
+- **Lighter terrain:** new terrain takes less processor time to generate, mostly in the End. The world comes out the same.
+- Unburden 0.5.1.
+
 ## 0.11.1
 
 - The game no longer opens on a warning about FerriteCore. Unburden already does its job.

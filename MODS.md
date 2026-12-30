@@ -1,6 +1,6 @@
 # Mods
 
-Nine Gates 0.11.1 downloads these 240 mods from CurseForge. None of their files are stored here. All mods belong to their authors.
+Nine Gates 0.11.2 downloads these 240 mods from CurseForge. None of their files are stored here. All mods belong to their authors.
 
 | Mod | File |
 |---|---|
@@ -231,7 +231,7 @@ Nine Gates 0.11.1 downloads these 240 mods from CurseForge. None of their files 
 | [Torchmaster](https://www.curseforge.com/minecraft/mc-mods/torchmaster) | `torchmaster-neoforge-1.21.1-21.1.13.jar` |
 | [Towns and Towers](https://www.curseforge.com/minecraft/mc-mods/towns-and-towers) | `t_and_t-fabric-neoforge-1.13.11.jar` |
 | [Trash Cans](https://www.curseforge.com/minecraft/mc-mods/trash-cans) | `trashcans-1.1.2-neoforge-mc1.21.jar` |
-| [Unburden](https://www.curseforge.com/minecraft/mc-mods/unburden) | `unburden-neoforge-1.21.1-0.4.1.jar` |
+| [Unburden](https://www.curseforge.com/minecraft/mc-mods/unburden) | `unburden-neoforge-1.21.1-0.5.1.jar` |
 | [Uranus](https://www.curseforge.com/minecraft/mc-mods/uranus) | `uranus-2.4.1-bugfix-1.21.1-neoforge.jar` |
 | [Valhelsia Core](https://www.curseforge.com/minecraft/mc-mods/valhelsia-core) | `valhelsia_core-neoforge-1.21.1-1.1.6.jar` |
 | [Waystones](https://www.curseforge.com/minecraft/mc-mods/waystones) | `waystones-neoforge-1.21.1-21.1.47.jar` |

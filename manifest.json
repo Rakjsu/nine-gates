@@ -12,7 +12,7 @@
   "manifestType": "minecraftModpack",
   "manifestVersion": 1,
   "name": "Nine Gates",
-  "version": "0.11.1",
+  "version": "0.11.2",
   "author": "Rakjsu",
   "files": [
     {
@@ -1147,7 +1147,7 @@
     },
     {
       "projectID": 1911958,
-      "fileID": 10701159,
+      "fileID": 10724875,
       "required": true
     },
     {
